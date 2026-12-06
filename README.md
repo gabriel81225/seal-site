@@ -1,5 +1,5 @@
 # seal-site
 
-Site da SEAL, empresa fictícia criada para um estudo de caso ambientado em 2035.
+Website for SEAL, a fictional company created for a case study set in 2035.
 
-Publicado em https://seal-antifraud.com
+Live at https://seal-antifraud.com

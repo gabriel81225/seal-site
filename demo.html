@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SEAL: console</title>
-<meta name="description" content="Console de demonstração da SEAL: contas suspeitas, diagnóstico de logs, laudos e licenças.">
+<meta name="description" content="SEAL demo console: suspicious accounts, log assessment, provenance reports and licenses.">
 <meta name="robots" content="noindex">
 <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <meta name="theme-color" content="#082620">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SEAL: console">
-<meta property="og:description" content="Console de demonstração da SEAL: contas suspeitas, diagnóstico de logs, laudos e licenças.">
+<meta property="og:description" content="SEAL demo console: suspicious accounts, log assessment, provenance reports and licenses.">
 <meta property="og:url" content="https://seal-antifraud.com/demo.html">
 <meta property="og:image" content="https://seal-antifraud.com/assets/seal-filme-capa.jpg">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -120,48 +120,48 @@ button.tr:hover{background:#F7F9F7}
 </head>
 <body>
 <div id="dc-root" style="display: contents"></div>
-<noscript><p style="font-family: system-ui, sans-serif; padding: 40px">Este site precisa de JavaScript ativado.</p></noscript>
+<noscript><p style="font-family: system-ui, sans-serif; padding: 40px">This site needs JavaScript enabled.</p></noscript>
 <template id="dc-tpl">
 <div id="app" class="app">
 
 <aside class="sb">
-<a class="sbl" href="./" aria-label="SEAL, voltar ao site" style="display: flex; align-items: center; gap: 10px; text-decoration: none; padding: 4px 8px">
+<a class="sbl" href="./" aria-label="SEAL, back to the site" style="display: flex; align-items: center; gap: 10px; text-decoration: none; padding: 4px 8px">
 <svg width="26" height="26" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #0C362C"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #0C362C"></path></g></svg>
 <span style="font-weight: 600; font-size: 19px; letter-spacing: 0.14em">SEAL</span>
 </a>
 <div class="org hidem"><i>{{ coIni }}</i><div style="min-width: 0"><div style="font-weight: 600; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ co }}</div><div class="sub" style="font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ model }}</div></div></div>
 <nav class="nvs" aria-label="Console">
-<button type="button" class="nv" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Visão geral</button>
-<button type="button" class="nv" aria-current="{{ nv6 }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"></circle><path d="M16 16l4.500 4.500M8.500 11h5M11 8.500v5"></path></svg>Diagnóstico</button>
-<button type="button" class="nv" aria-current="{{ nv1 }}" onClick="{{ go1 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6M16 5.200a3.400 3.400 0 0 1 0 5.600M18 14.600c1.800.9 3 2.900 3 5.400"></path></svg>Contas<span class="bdg" style="display: {{ bdgDisp }}">{{ bdg }}</span></button>
-<button type="button" class="nv" aria-current="{{ nv2 }}" onClick="{{ go2 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 14.500l2 2 4-4"></path></svg>Laudos</button>
-<button type="button" class="nv" aria-current="{{ nv3 }}" onClick="{{ go3 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M8 15h4"></path></svg>Licenças</button>
-<button type="button" class="nv" aria-current="{{ nv4 }}" onClick="{{ go4 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg>Política</button>
-<button type="button" class="nv" aria-current="{{ nv7 }}" onClick="{{ go7 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3M7.500 15h9"></path></svg>Laboratório</button>
+<button type="button" class="nv" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Overview</button>
+<button type="button" class="nv" aria-current="{{ nv6 }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"></circle><path d="M16 16l4.500 4.500M8.500 11h5M11 8.500v5"></path></svg>Assessment</button>
+<button type="button" class="nv" aria-current="{{ nv1 }}" onClick="{{ go1 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6M16 5.200a3.400 3.400 0 0 1 0 5.600M18 14.600c1.800.9 3 2.900 3 5.400"></path></svg>Accounts<span class="bdg" style="display: {{ bdgDisp }}">{{ bdg }}</span></button>
+<button type="button" class="nv" aria-current="{{ nv2 }}" onClick="{{ go2 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 14.500l2 2 4-4"></path></svg>Reports</button>
+<button type="button" class="nv" aria-current="{{ nv3 }}" onClick="{{ go3 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M8 15h4"></path></svg>Licenses</button>
+<button type="button" class="nv" aria-current="{{ nv4 }}" onClick="{{ go4 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg>Policy</button>
+<button type="button" class="nv" aria-current="{{ nv7 }}" onClick="{{ go7 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3M7.500 15h9"></path></svg>Lab</button>
 </nav>
 <div class="hidem" style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 14px; background: #0C362C; color: #F6F8F5">
-<div style="font-weight: 600">Ambiente de demonstração</div>
-<div style="font-size: 14px; color: #CFE5DC">Gostou do que viu? Leve a SEAL para o seu modelo.</div>
-<button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button>
+<div style="font-weight: 600">Demo environment</div>
+<div style="font-size: 14px; color: #CFE5DC">Like what you see? Bring SEAL to your model.</div>
+<button type="button" class="btn cta" onClick="{{ go5 }}">Get SEAL</button>
 </div>
-<div class="hidem" style="display: flex; justify-content: space-between; gap: 8px; padding: 0 8px; font-size: 14px"><a href="./" style="color: #5B6862; text-decoration: none">Voltar ao site</a><button type="button" onClick="{{ resetAll }}" style="border: 0; background: none; padding: 0; color: #5B6862; text-decoration: underline; font-size: 14px">Reiniciar</button></div>
+<div class="hidem" style="display: flex; justify-content: space-between; gap: 8px; padding: 0 8px; font-size: 14px"><a href="./" style="color: #5B6862; text-decoration: none">Back to the site</a><button type="button" onClick="{{ resetAll }}" style="border: 0; background: none; padding: 0; color: #5B6862; text-decoration: underline; font-size: 14px">Reset</button></div>
 </aside>
 
 <main class="mn">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap">
 <h1 style="margin: 0; font-weight: 500; font-size: 26px; letter-spacing: -0.02em">{{ title }}</h1>
-<div style="display: flex; align-items: center; gap: 16px; font-size: 14px; color: #5B6862"><span style="display: inline-flex; align-items: center; gap: 8px"><span class="live" aria-hidden="true"></span>Ao vivo, <span style="font-variant-numeric: tabular-nums; color: #121614">{{ clock }}</span></span><button type="button" class="btn cta" onClick="{{ go5 }}" style="min-height: 38px; padding: 0 14px; font-size: 14px">Contratar</button></div>
+<div style="display: flex; align-items: center; gap: 16px; font-size: 14px; color: #5B6862"><span style="display: inline-flex; align-items: center; gap: 8px"><span class="live" aria-hidden="true"></span>Live, <span style="font-variant-numeric: tabular-nums; color: #121614">{{ clock }}</span></span><button type="button" class="btn cta" onClick="{{ go5 }}" style="min-height: 38px; padding: 0 14px; font-size: 14px">Get SEAL</button></div>
 </div>
 
 <sc-if value="{{ vHome }}" hint-placeholder-val="{{ true }}">
 <div class="col">
 <sc-if value="{{ attack }}" hint-placeholder-val="{{ true }}">
-<div class="ban hot" role="status"><span class="pulse" aria-hidden="true"></span><div style="flex: 1 1 320px"><span style="font-weight: 600">Ataque de cópia em curso.</span> {{ banText }}</div><button type="button" class="btn pri" onClick="{{ openHot }}">Abrir a conta</button></div>
+<div class="ban hot" role="status"><span class="pulse" aria-hidden="true"></span><div style="flex: 1 1 320px"><span style="font-weight: 600">Copy attack in progress.</span> {{ banText }}</div><button type="button" class="btn pri" onClick="{{ openHot }}">Open the account</button></div>
 </sc-if>
 <sc-if value="{{ calm }}" hint-placeholder-val="{{ false }}">
-<div class="ban ok fade" role="status"><div style="flex: 1 1 320px"><span style="font-weight: 600">Nenhum ataque ativo.</span> Hoje, copiar o {{ model }} custa mais do que treinar um igual.</div><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></div>
+<div class="ban ok fade" role="status"><div style="flex: 1 1 320px"><span style="font-weight: 600">No active attack.</span> Today, copying {{ model }} costs more than training one like it.</div><button type="button" class="btn cta" onClick="{{ go5 }}">Get SEAL</button></div>
 </sc-if>
-<div class="card" style="flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px"><div style="flex: 1 1 340px"><div style="font-weight: 600">Teste com o seu tráfego</div><div class="sub" style="font-size: 15px">Cole um trecho do seu log e veja o risco de cada conta calculado na hora, no seu navegador.</div></div><button type="button" class="btn pri" onClick="{{ go6 }}">Fazer um diagnóstico</button></div>
+<div class="card" style="flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px"><div style="flex: 1 1 340px"><div style="font-weight: 600">Test with your own traffic</div><div class="sub" style="font-size: 15px">Paste an excerpt of your log and see each account's risk calculated on the spot, in your browser.</div></div><button type="button" class="btn pri" onClick="{{ go6 }}">Run an assessment</button></div>
 <div class="k4">
 <sc-for list="{{ kpis }}" as="k" hint-placeholder-count="4">
 <div class="card" style="gap: 8px"><div class="lbl">{{ k.l }}</div><div class="kv">{{ k.v }}</div><div class="sub" style="color: {{ k.c }}">{{ k.s }}</div></div>
@@ -169,20 +169,20 @@ button.tr:hover{background:#F7F9F7}
 </div>
 <div class="g21">
 <div class="card">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><div style="font-weight: 600">Tráfego do {{ model }}</div><div class="sub">chamadas por segundo, último minuto</div></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><div style="font-weight: 600">{{ model }} traffic</div><div class="sub">calls per second, last minute</div></div>
 <div class="bars" aria-hidden="true">
 <sc-for list="{{ bars }}" as="b" hint-placeholder-count="40">
 <span style="height: {{ b.h }}"><i style="height: {{ b.o }}"></i></span>
 </sc-for>
 </div>
-<div style="display: flex; gap: 6px 18px; flex-wrap: wrap; font-size: 14px; color: #5B6862"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #8FD3BF; display: inline-block"></span>clientes</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #F26B1D; display: inline-block"></span>cópia sem defesa</span></div>
+<div style="display: flex; gap: 6px 18px; flex-wrap: wrap; font-size: 14px; color: #5B6862"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #8FD3BF; display: inline-block"></span>customers</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #F26B1D; display: inline-block"></span>undefended copying</span></div>
 </div>
 <div class="card" style="padding: 0; gap: 0">
-<div style="font-weight: 600; padding: 18px 18px 10px">Contas para olhar agora</div>
+<div style="font-weight: 600; padding: 18px 18px 10px">Accounts to look at now</div>
 <sc-for list="{{ watch }}" as="r" hint-placeholder-count="3">
 <button type="button" onClick="{{ r.open }}" style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; padding: 12px 18px; border: 0; border-top: 1px solid #EEF2EE; background: transparent; text-align: left"><span style="font-weight: 600; font-size: 15px">{{ r.name }}</span><span style="font-size: 20px; font-variant-numeric: tabular-nums; color: {{ r.rc }}">{{ r.risk }}</span><span class="sub">{{ r.note }}</span><span class="pl" style="background: {{ r.pb }}; color: {{ r.pf }}; justify-self: end">{{ r.st }}</span></button>
 </sc-for>
-<div style="padding: 12px 18px 16px; border-top: 1px solid #EEF2EE; margin-top: auto"><button type="button" class="btn" onClick="{{ go1 }}" style="width: 100%">Ver todas as contas</button></div>
+<div style="padding: 12px 18px 16px; border-top: 1px solid #EEF2EE; margin-top: auto"><button type="button" class="btn" onClick="{{ go1 }}" style="width: 100%">See all accounts</button></div>
 </div>
 </div>
 </div>
@@ -192,29 +192,29 @@ button.tr:hover{background:#F7F9F7}
 <div class="col fade">
 <div class="g21 g21a">
 <div class="card">
-<div><div style="font-weight: 600; font-size: 18px">Cole um trecho do seu log</div><div class="sub">Uma chamada por linha, no formato conta; hora; pergunta. A hora é opcional.</div></div>
-<textarea class="inp ta" value="{{ logText }}" onChange="{{ onLog }}" aria-label="Trecho do log" placeholder="conta-17; 14:07:02; Qual a taxa do consignado hoje?" spellcheck="false"></textarea>
+<div><div style="font-weight: 600; font-size: 18px">Paste an excerpt of your log</div><div class="sub">One call per line, in the format account; time; question. Time is optional.</div></div>
+<textarea class="inp ta" value="{{ logText }}" onChange="{{ onLog }}" aria-label="Log excerpt" placeholder="acct-17; 14:07:02; What is today's payroll loan rate?" spellcheck="false"></textarea>
 <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
-<button type="button" class="btn pri" onClick="{{ runDiag }}">Analisar</button>
-<button type="button" class="btn" onClick="{{ loadAtk }}">Exemplo com ataque</button>
-<button type="button" class="btn" onClick="{{ loadOk }}">Exemplo só de clientes</button>
-<label class="btn" style="position: relative; cursor: pointer">Enviar arquivo<input type="file" accept=".csv,.txt,.log" onChange="{{ onFile }}" aria-label="Enviar arquivo de log" style="position: absolute; inset: 0; opacity: 0; cursor: pointer"></label>
+<button type="button" class="btn pri" onClick="{{ runDiag }}">Analyze</button>
+<button type="button" class="btn" onClick="{{ loadAtk }}">Sample with an attack</button>
+<button type="button" class="btn" onClick="{{ loadOk }}">Sample with customers only</button>
+<label class="btn" style="position: relative; cursor: pointer">Upload a file<input type="file" accept=".csv,.txt,.log" onChange="{{ onFile }}" aria-label="Upload a log file" style="position: absolute; inset: 0; opacity: 0; cursor: pointer"></label>
 </div>
 <div aria-live="polite" class="sub" style="color: {{ diagMsgC }}; font-size: 15px">{{ diagMsg }}</div>
 </div>
 <div class="col">
 <div class="card">
-<div style="font-weight: 600">Seu console</div>
-<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Empresa<input class="inp" type="text" value="{{ co }}" onChange="{{ onCoName }}"></label>
-<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Modelo protegido<input class="inp" type="text" value="{{ model }}" onChange="{{ onModel }}"></label>
+<div style="font-weight: 600">Your console</div>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Company<input class="inp" type="text" value="{{ co }}" onChange="{{ onCoName }}"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Protected model<input class="inp" type="text" value="{{ model }}" onChange="{{ onModel }}"></label>
 </div>
 <div class="card" style="gap: 8px">
-<div style="font-weight: 600">O que a análise mede</div>
-<div style="font-size: 15px">Quão parecidas as perguntas de uma conta são entre si.</div>
-<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Se a mesma abertura e o pedido de raciocínio se repetem.</div>
-<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Se os intervalos são regulares, como os de um robô.</div>
-<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Se o mesmo padrão aparece em outra conta.</div>
-<div class="sub" style="border-top: 1px solid #EEF2EE; padding-top: 8px">Roda no seu navegador. O texto não é enviado nem guardado: a conta usa a distância entre as perguntas, não o conteúdo.</div>
+<div style="font-weight: 600">What the analysis measures</div>
+<div style="font-size: 15px">How similar an account's questions are to each other.</div>
+<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Whether the same opening and the request for reasoning repeat.</div>
+<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Whether the intervals are regular, like a bot's.</div>
+<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Whether the same pattern shows up in another account.</div>
+<div class="sub" style="border-top: 1px solid #EEF2EE; padding-top: 8px">Runs in your browser. The text is not sent or stored: the math uses the distance between questions, not the content.</div>
 </div>
 </div>
 </div>
@@ -227,15 +227,15 @@ button.tr:hover{background:#F7F9F7}
 </div>
 <div class="g21" style="align-items: start">
 <div class="card" style="padding: 0; gap: 0">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 16px 18px 10px"><div style="font-weight: 600">Risco por conta</div><div class="sub">Toque para ver as perguntas comparadas</div></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 16px 18px 10px"><div style="font-weight: 600">Risk by account</div><div class="sub">Tap to see the questions compared</div></div>
 <sc-for list="{{ dRows }}" as="r" hint-placeholder-count="3">
 <button type="button" class="dr" aria-pressed="{{ r.on }}" onClick="{{ r.go }}"><span style="font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ r.id }}</span><span class="sub" style="font-variant-numeric: tabular-nums">{{ r.n }}</span><span class="rk"><span class="rkb"><i style="width: {{ r.rw }}; background: {{ r.rc }}"></i></span>{{ r.score }}</span><span style="grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{ r.sig }}" as="g" hint-placeholder-count="2"><span class="sgc">{{ g.t }}</span></sc-for></span></button>
 </sc-for>
 <div style="display: flex; gap: 10px 16px; flex-wrap: wrap; align-items: center; padding: 14px 18px; border-top: 1px solid #EEF2EE"><button type="button" class="btn pri" aria-disabled="{{ impOff }}" onClick="{{ importSus }}">{{ impLabel }}</button><span class="sub" style="font-size: 15px">{{ impHint }}</span></div>
 </div>
 <div class="card">
-<div><div style="font-weight: 600">{{ heatTitle }}</div><div class="sub">Cada quadrado compara duas perguntas. Quanto mais laranja, mais parecidas.</div></div>
-<canvas id="heat" role="img" aria-label="Mapa de semelhança entre as perguntas da conta selecionada" style="display: block; width: 100%; max-width: 380px; aspect-ratio: 1 / 1; align-self: center; border-radius: 8px; background: #F3F6F3"></canvas>
+<div><div style="font-weight: 600">{{ heatTitle }}</div><div class="sub">Each square compares two questions. The more orange, the more alike.</div></div>
+<canvas id="heat" role="img" aria-label="Similarity map of the selected account's questions" style="display: block; width: 100%; max-width: 380px; aspect-ratio: 1 / 1; align-self: center; border-radius: 8px; background: #F3F6F3"></canvas>
 <div style="font-size: 15px">{{ heatText }}</div>
 </div>
 </div>
@@ -247,48 +247,48 @@ button.tr:hover{background:#F7F9F7}
 <sc-if value="{{ vLab }}" hint-placeholder-val="{{ false }}">
 <div class="col fade">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap">
-<div style="font-size: 16px; color: #46524D; max-width: 520px">Duas defesas da SEAL para testar com as próprias mãos. Tudo roda no seu navegador.</div>
-<div class="seg" role="tablist" aria-label="Ferramentas do laboratório"><button type="button" role="tab" aria-selected="{{ tabA }}" onClick="{{ goTabA }}">Embaralhar o raciocínio</button><button type="button" role="tab" aria-selected="{{ tabB }}" onClick="{{ goTabB }}">Marcar e rastrear</button></div>
+<div style="font-size: 16px; color: #46524D; max-width: 520px">Two SEAL defenses to try with your own hands. Everything runs in your browser.</div>
+<div class="seg" role="tablist" aria-label="Lab tools"><button type="button" role="tab" aria-selected="{{ tabA }}" onClick="{{ goTabA }}">Scramble the reasoning</button><button type="button" role="tab" aria-selected="{{ tabB }}" onClick="{{ goTabB }}">Watermark and trace</button></div>
 </div>
 
 <sc-if value="{{ tabA }}" hint-placeholder-val="{{ true }}">
 <div class="card fade" style="gap: 18px; padding: clamp(18px, 2.4vw, 26px)">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px 20px; flex-wrap: wrap"><div style="max-width: 640px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">A conta suspeita recebe a conclusão certa e o raciocínio embaralhado</div><div class="sub" style="font-size: 15px">Edite a resposta da esquerda. O resultado muda enquanto você digita.</div></div><button type="button" class="btn" onClick="{{ scrEx }}">Voltar ao exemplo</button></div>
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px 20px; flex-wrap: wrap"><div style="max-width: 640px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">The suspicious account gets the right conclusion and scrambled reasoning</div><div class="sub" style="font-size: 15px">Edit the answer on the left. The result changes as you type.</div></div><button type="button" class="btn" onClick="{{ scrEx }}">Back to the sample</button></div>
 <div class="lab2">
-<div style="display: flex; flex-direction: column; min-width: 0"><div class="lh"><span class="dotc" style="background: #1F9D6B"></span>Seu cliente recebe</div><textarea class="inp ta" value="{{ labText }}" onChange="{{ onLab }}" aria-label="Resposta do seu modelo" spellcheck="false" style="white-space: pre-wrap; font-family: inherit; font-size: 15px; min-height: 210px; flex: 1"></textarea></div>
+<div style="display: flex; flex-direction: column; min-width: 0"><div class="lh"><span class="dotc" style="background: #1F9D6B"></span>Your customer gets</div><textarea class="inp ta" value="{{ labText }}" onChange="{{ onLab }}" aria-label="Your model's answer" spellcheck="false" style="white-space: pre-wrap; font-family: inherit; font-size: 15px; min-height: 210px; flex: 1"></textarea></div>
 <div class="larr" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" style="fill: none; stroke: #7FA89B; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"></path></svg></div>
-<div style="display: flex; flex-direction: column; min-width: 0"><div class="lh"><span class="dotc" style="background: #F26B1D"></span>A conta suspeita recebe</div><div class="lout" aria-live="polite"><span style="color: #9A3A08">{{ scrBody }}</span> <span style="font-weight: 600; background: #FFFFFF; border-radius: 6px; padding: 1px 5px">{{ scrFinal }}</span></div></div>
+<div style="display: flex; flex-direction: column; min-width: 0"><div class="lh"><span class="dotc" style="background: #F26B1D"></span>The suspicious account gets</div><div class="lout" aria-live="polite"><span style="color: #9A3A08">{{ scrBody }}</span> <span style="font-weight: 600; background: #FFFFFF; border-radius: 6px; padding: 1px 5px">{{ scrFinal }}</span></div></div>
 </div>
 <div class="g3">
-<div class="tile"><div class="lbl">Conclusão</div><div class="kv" style="color: #0E5A46">{{ scrT1 }}</div><div class="sub">cliente e copiador recebem a mesma</div></div>
-<div class="tile"><div class="lbl">Raciocínio que sobrou</div><div class="kv">{{ scrT2 }}</div><div class="sub">do encadeamento original</div></div>
-<div class="tile"><div class="lbl">Frases embaralhadas</div><div class="kv">{{ scrT3 }}</div><div class="sub">fora de ordem e com números trocados</div></div>
+<div class="tile"><div class="lbl">Conclusion</div><div class="kv" style="color: #0E5A46">{{ scrT1 }}</div><div class="sub">customer and copier get the same</div></div>
+<div class="tile"><div class="lbl">Reasoning left</div><div class="kv">{{ scrT2 }}</div><div class="sub">of the original chain</div></div>
+<div class="tile"><div class="lbl">Sentences scrambled</div><div class="kv">{{ scrT3 }}</div><div class="sub">out of order and with numbers swapped</div></div>
 </div>
 </div>
 </sc-if>
 
 <sc-if value="{{ tabB }}" hint-placeholder-val="{{ false }}">
 <div class="card fade" style="gap: 18px; padding: clamp(18px, 2.4vw, 26px)">
-<div style="max-width: 680px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Cada resposta sai marcada com a conta que a pediu</div><div class="sub" style="font-size: 15px">A marca não aparece no texto, mas viaja com ele. Se a resposta vazar, você sabe de onde saiu.</div></div>
+<div style="max-width: 680px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Every answer leaves marked with the account that asked for it</div><div class="sub" style="font-size: 15px">The watermark doesn't show in the text, but it travels with it. If the answer leaks, you know where it came from.</div></div>
 <div class="g3" style="align-items: stretch">
 <div class="step">
-<div class="sth"><i>1</i>Escreva a resposta</div>
-<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Conta que pediu<input class="inp" type="text" value="{{ wmId }}" onChange="{{ onWmId }}" maxlength="16"></label>
-<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px; flex: 1">Resposta do modelo<textarea class="inp ta" value="{{ wmText }}" onChange="{{ onWmText }}" spellcheck="false" style="white-space: pre-wrap; font-family: inherit; font-size: 14px; min-height: 170px; flex: 1"></textarea></label>
+<div class="sth"><i>1</i>Write the answer</div>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Requesting account<input class="inp" type="text" value="{{ wmId }}" onChange="{{ onWmId }}" maxlength="16"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px; flex: 1">Model answer<textarea class="inp ta" value="{{ wmText }}" onChange="{{ onWmText }}" spellcheck="false" style="white-space: pre-wrap; font-family: inherit; font-size: 14px; min-height: 170px; flex: 1"></textarea></label>
 </div>
 <div class="step">
-<div class="sth"><i>2</i>Ela sai marcada</div>
+<div class="sth"><i>2</i>It leaves marked</div>
 <div style="flex: 1; min-height: 120px; max-height: 230px; overflow: auto; border-radius: 10px; border: 1px solid #C9D3CC; background: #FFFFFF; padding: 10px 12px; font-size: 14px; line-height: 1.5">{{ wmShown }}</div>
 <div style="font-size: 14px; color: {{ wmStatC }}">{{ wmStat }}</div>
-<div style="display: flex; gap: 8px; flex-wrap: wrap"><button type="button" class="btn pri" onClick="{{ sendAll }}" style="min-height: 40px; padding: 0 14px; font-size: 14px">Verificar o texto inteiro</button><button type="button" class="btn" onClick="{{ sendHalf }}" style="min-height: 40px; padding: 0 14px; font-size: 14px">Só a metade</button><button type="button" class="btn" onClick="{{ copyWm }}" style="min-height: 40px; padding: 0 14px; font-size: 14px">Copiar</button></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><button type="button" class="btn pri" onClick="{{ sendAll }}" style="min-height: 40px; padding: 0 14px; font-size: 14px">Check the full text</button><button type="button" class="btn" onClick="{{ sendHalf }}" style="min-height: 40px; padding: 0 14px; font-size: 14px">Half only</button><button type="button" class="btn" onClick="{{ copyWm }}" style="min-height: 40px; padding: 0 14px; font-size: 14px">Copy</button></div>
 </div>
 <div class="step">
-<div class="sth"><i>3</i>Descubra de quem é</div>
-<textarea class="inp ta" value="{{ wmCheck }}" onChange="{{ onWmCheck }}" aria-label="Texto para verificar" spellcheck="false" placeholder="Cole aqui qualquer texto, inteiro ou em pedaço." style="white-space: pre-wrap; font-family: inherit; font-size: 14px; min-height: 130px; flex: 1"></textarea>
+<div class="sth"><i>3</i>Find out whose it is</div>
+<textarea class="inp ta" value="{{ wmCheck }}" onChange="{{ onWmCheck }}" aria-label="Text to check" spellcheck="false" placeholder="Paste any text here, whole or in part." style="white-space: pre-wrap; font-family: inherit; font-size: 14px; min-height: 130px; flex: 1"></textarea>
 <div role="status" style="padding: 12px 14px; border-radius: 10px; background: {{ wmBg }}; border: 1px solid {{ wmBd }}"><div style="font-weight: 600; font-size: 16px">{{ wmTitle }}</div><div style="font-size: 14px; color: #46524D">{{ wmMsg }}</div></div>
 </div>
 </div>
-<div class="sub">Versão simplificada, feita para você testar. A marca de produção é estatística: resiste a paráfrase e aparece no modelo treinado com as respostas.</div>
+<div class="sub">Simplified version, built for you to try. The production watermark is statistical: it survives paraphrasing and shows up in a model trained on the answers.</div>
 </div>
 </sc-if>
 </div>
@@ -300,16 +300,16 @@ button.tr:hover{background:#F7F9F7}
 <sc-for list="{{ filters }}" as="f" hint-placeholder-count="4">
 <button type="button" class="chip" aria-pressed="{{ f.on }}" onClick="{{ f.go }}">{{ f.t }}</button>
 </sc-for>
-<input class="inp" type="search" value="{{ q }}" onChange="{{ onQ }}" placeholder="Buscar conta" aria-label="Buscar conta" style="flex: 1 1 200px; max-width: 320px; margin-left: auto">
+<input class="inp" type="search" value="{{ q }}" onChange="{{ onQ }}" placeholder="Search account" aria-label="Search account" style="flex: 1 1 200px; max-width: 320px; margin-left: auto">
 <button type="button" class="btn" onClick="{{ tgSort }}">{{ sortLabel }}</button>
 </div>
 <div class="card" style="padding: 0; gap: 0; overflow-x: auto">
-<div class="tr th"><span>Conta</span><span>Provedores</span><span>Perguntas, 24 h</span><span>Risco de cópia</span><span>Estado</span><span></span></div>
+<div class="tr th"><span>Account</span><span>Providers</span><span>Questions, 24 h</span><span>Copy risk</span><span>Status</span><span></span></div>
 <sc-for list="{{ rows }}" as="r" hint-placeholder-count="8">
-<button type="button" class="tr" onClick="{{ r.open }}"><span><span style="font-weight: 600">{{ r.name }}</span><small>{{ r.id }}</small></span><span>{{ r.prov }}</span><span style="font-variant-numeric: tabular-nums">{{ r.q }}</span><span class="rk"><span class="rkb"><i style="width: {{ r.rw }}; background: {{ r.rc }}"></i></span>{{ r.risk }}</span><span><span class="pl" style="background: {{ r.pb }}; color: {{ r.pf }}">{{ r.st }}</span></span><span style="color: #0E5A46; font-weight: 600; font-size: 14px">Abrir</span></button>
+<button type="button" class="tr" onClick="{{ r.open }}"><span><span style="font-weight: 600">{{ r.name }}</span><small>{{ r.id }}</small></span><span>{{ r.prov }}</span><span style="font-variant-numeric: tabular-nums">{{ r.q }}</span><span class="rk"><span class="rkb"><i style="width: {{ r.rw }}; background: {{ r.rc }}"></i></span>{{ r.risk }}</span><span><span class="pl" style="background: {{ r.pb }}; color: {{ r.pf }}">{{ r.st }}</span></span><span style="color: #0E5A46; font-weight: 600; font-size: 14px">Open</span></button>
 </sc-for>
 <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}">
-<div style="padding: 28px 18px; border-top: 1px solid #EEF2EE; color: #5B6862">Nenhuma conta com esse filtro. Limpe a busca para ver todas.</div>
+<div style="padding: 28px 18px; border-top: 1px solid #EEF2EE; color: #5B6862">No account matches this filter. Clear the search to see all of them.</div>
 </sc-if>
 </div>
 </div>
@@ -317,29 +317,29 @@ button.tr:hover{background:#F7F9F7}
 
 <sc-if value="{{ vDet }}" hint-placeholder-val="{{ false }}">
 <div class="col fade">
-<div><button type="button" class="btn" onClick="{{ closeAcc }}" style="min-height: 38px; padding: 0 12px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" style="fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"></path></svg>Contas</button></div>
+<div><button type="button" class="btn" onClick="{{ closeAcc }}" style="min-height: 38px; padding: 0 12px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" style="fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"></path></svg>Accounts</button></div>
 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px 20px; flex-wrap: wrap"><div><h2 style="margin: 0; font-weight: 400; font-size: clamp(26px, 3vw, 36px); letter-spacing: -0.03em; line-height: 1.1">{{ dName }}</h2><div class="sub" style="margin-top: 4px">{{ dMeta }}</div></div><span class="pl" style="background: {{ dPb }}; color: {{ dPf }}; font-size: 14px; padding: 5px 14px">{{ dSt }}</span></div>
 <div class="g2">
 <div class="col">
 <div class="card">
-<div class="lbl">Risco de cópia</div>
-<div style="display: flex; align-items: baseline; gap: 10px"><span class="big" style="font-size: 72px; color: {{ dRc }}">{{ dRisk }}</span><span class="sub">de 1000</span></div>
+<div class="lbl">Copy risk</div>
+<div style="display: flex; align-items: baseline; gap: 10px"><span class="big" style="font-size: 72px; color: {{ dRc }}">{{ dRisk }}</span><span class="sub">of 1000</span></div>
 <div class="rkb" style="flex: none; height: 10px"><i style="width: {{ dRw }}; background: {{ dRc }}"></i></div>
 <div style="font-weight: 600; margin-top: 6px">{{ dWhy }}</div>
 <sc-for list="{{ dSig }}" as="s" hint-placeholder-count="3">
 <div style="border-top: 1px solid #EEF2EE; padding-top: 8px; font-size: 15px">{{ s.t }}</div>
 </sc-for>
 <sc-if value="{{ dHot }}" hint-placeholder-val="{{ false }}">
-<div role="img" aria-label="Mapa das perguntas desta conta: os pontos laranja formam uma grade regular" style="position: relative; height: 150px; border-radius: 12px; background: #F3F6F3; overflow: hidden; overflow: clip; margin-top: 4px">
+<div role="img" aria-label="Map of this account's questions: the orange dots form a regular grid" style="position: relative; height: 150px; border-radius: 12px; background: #F3F6F3; overflow: hidden; overflow: clip; margin-top: 4px">
 <sc-for list="{{ dots }}" as="d" hint-placeholder-count="0">
 <span style="position: absolute; left: {{ d.x }}; top: {{ d.y }}; width: {{ d.s }}; height: {{ d.s }}; border-radius: 50%; background: {{ d.c }}; opacity: {{ d.o }}"></span>
 </sc-for>
 </div>
-<div class="sub">Laranja: perguntas desta conta. Cinza: clientes.</div>
+<div class="sub">Orange: this account's questions. Gray: customers.</div>
 </sc-if>
 </div>
 <div class="card">
-<div style="font-weight: 600">Histórico</div>
+<div style="font-weight: 600">History</div>
 <div class="lg">
 <sc-for list="{{ dLog }}" as="l" hint-placeholder-count="3">
 <span>{{ l.t }}</span><div>{{ l.x }}</div>
@@ -350,13 +350,13 @@ button.tr:hover{background:#F7F9F7}
 <div class="col">
 <div class="card">
 <div class="g2" style="gap: 14px; align-items: end">
-<div><div class="lbl">O clone aprendeu</div><div class="big" style="font-size: 60px; color: {{ dLc }}; transition: color 0.4s ease">{{ dLrn }}</div><div class="rkb" style="margin-top: 8px"><i style="width: {{ dLw }}; background: {{ dLc }}"></i></div></div>
-<div><div class="lbl">Custo de copiar</div><div class="big" style="font-size: 60px">{{ dCost }}</div><div class="sub" style="margin-top: 8px">treinar custa 100</div></div>
+<div><div class="lbl">Clone has learned</div><div class="big" style="font-size: 60px; color: {{ dLc }}; transition: color 0.4s ease">{{ dLrn }}</div><div class="rkb" style="margin-top: 8px"><i style="width: {{ dLw }}; background: {{ dLc }}"></i></div></div>
+<div><div class="lbl">Cost to copy</div><div class="big" style="font-size: 60px">{{ dCost }}</div><div class="sub" style="margin-top: 8px">training costs 100</div></div>
 </div>
 <div class="sub" aria-live="polite" style="font-size: 15px; color: #121614">{{ dLrnText }}</div>
 </div>
 <div class="card">
-<div style="font-weight: 600">O que fazer com esta conta</div>
+<div style="font-weight: 600">What to do with this account</div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
 <button type="button" class="{{ defCls }}" aria-disabled="{{ defOff }}" onClick="{{ tgDef }}">{{ defLabel }}</button>
 <button type="button" class="btn" aria-disabled="{{ laudoOff }}" onClick="{{ mkLaudo }}">{{ laudoLabel }}</button>
@@ -364,7 +364,7 @@ button.tr:hover{background:#F7F9F7}
 <button type="button" class="btn dng" onClick="{{ tgBlock }}">{{ blockLabel }}</button>
 </div>
 <sc-if value="{{ scanning }}" hint-placeholder-val="{{ false }}">
-<div role="status" style="display: flex; flex-direction: column; gap: 8px; font-size: 15px"><div>Comparando 40.000 respostas do modelo suspeito com a sua marca...</div><div aria-hidden="true" style="height: 8px; border-radius: 4px; background: #EEF2EE; overflow: hidden; overflow: clip"><div class="scan" style="height: 100%; background: #F26B1D; border-radius: 4px"></div></div></div>
+<div role="status" style="display: flex; flex-direction: column; gap: 8px; font-size: 15px"><div>Comparing 40,000 answers from the suspect model against your watermark...</div><div aria-hidden="true" style="height: 8px; border-radius: 4px; background: #EEF2EE; overflow: hidden; overflow: clip"><div class="scan" style="height: 100%; background: #F26B1D; border-radius: 4px"></div></div></div>
 </sc-if>
 <div class="sub" aria-live="polite" style="font-size: 15px">{{ actHint }}</div>
 </div>
@@ -377,23 +377,23 @@ button.tr:hover{background:#F7F9F7}
 <div class="g21 g21b fade">
 <div class="card" style="padding: 0; gap: 0">
 <sc-for list="{{ laudos }}" as="l" hint-placeholder-count="2">
-<button type="button" class="lr" aria-pressed="{{ l.on }}" onClick="{{ l.go }}"><span style="font-weight: 600">Laudo nº {{ l.n }}</span><span style="font-size: 15px">{{ l.who }}</span><span class="sub">{{ l.when }}</span></button>
+<button type="button" class="lr" aria-pressed="{{ l.on }}" onClick="{{ l.go }}"><span style="font-weight: 600">Report No. {{ l.n }}</span><span style="font-size: 15px">{{ l.who }}</span><span class="sub">{{ l.when }}</span></button>
 </sc-for>
-<div class="sub" style="padding: 14px 18px; border-top: 1px solid #EEF2EE">Para emitir um novo, abra uma conta com risco acima de 500 e clique em "Gerar laudo".</div>
+<div class="sub" style="padding: 14px 18px; border-top: 1px solid #EEF2EE">To issue a new one, open an account with risk above 500 and click "Generate report".</div>
 </div>
 <div style="background: #FBFCFA; border: 1px solid #E1E8E3; border-radius: 6px; box-shadow: 0 30px 50px -36px rgba(12, 54, 44, 0.5); font-family: 'Newsreader', Georgia, serif; overflow: hidden; overflow: clip">
 <div style="height: 10px; background: repeating-linear-gradient(90deg, #0C362C 0 1px, transparent 1px 5px)"></div>
 <div style="padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><div><div style="font-size: 32px; line-height: 1.05; letter-spacing: -0.015em">Laudo de procedência</div><div style="font-size: 16px; color: #46524D">nº {{ lN }} de 2035, {{ co }}</div></div><svg class="stamp" width="56" height="56" viewBox="-2 -2 36 36" role="img" aria-label="Selo SEAL"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #D9540F"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #D9540F"></path></g></svg></div>
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><div><div style="font-size: 32px; line-height: 1.05; letter-spacing: -0.015em">Provenance report</div><div style="font-size: 16px; color: #46524D">No. {{ lN }} of 2035, {{ co }}</div></div><svg class="stamp" width="56" height="56" viewBox="-2 -2 36 36" role="img" aria-label="SEAL seal"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #D9540F"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #D9540F"></path></g></svg></div>
 <div class="ldg">
-<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Modelo titular</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ model }}</div>
-<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Investigado</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lWho }}</div>
-<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Respostas comparadas</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">40.000</div>
-<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Marca encontrada</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lMark }}, contra 50% ao acaso</div>
-<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; color: #46524D">Chance de coincidência</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; font-weight: 500">{{ lOdds }}</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Owner's model</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ model }}</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Investigated</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lWho }}</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Answers compared</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">40,000</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Watermark found</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lMark }}, against 50% by chance</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; color: #46524D">Odds of coincidence</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; font-weight: 500">{{ lOdds }}</div>
 </div>
-<div style="font-size: 20px; line-height: 1.3">Conclusão: o modelo investigado foi treinado sobre as respostas do {{ model }}.</div>
-<div style="font-size: 15px; color: #46524D">Emitido em {{ lWhen }}. O raciocínio original de cada resposta está lacrado para auditoria.</div>
+<div style="font-size: 20px; line-height: 1.3">Conclusion: the investigated model was trained on the answers of {{ model }}.</div>
+<div style="font-size: 15px; color: #46524D">Issued on {{ lWhen }}. The original reasoning of every answer is sealed for audit.</div>
 </div>
 </div>
 </div>
@@ -402,31 +402,31 @@ button.tr:hover{background:#F7F9F7}
 <sc-if value="{{ vLic }}" hint-placeholder-val="{{ false }}">
 <div class="col fade">
 <div class="g3">
-<div class="card" style="gap: 8px"><div class="lbl">Valor licenciado por ano</div><div class="kv">{{ licSum }}</div><div class="sub">em {{ licN }}</div></div>
-<div class="card" style="gap: 8px"><div class="lbl">Fica com o banco, 90%</div><div class="kv" style="color: #0E5A46">{{ licYou }}</div><div class="sub">receita nova, antes inexistente</div></div>
-<div class="card" style="gap: 8px"><div class="lbl">Taxa da SEAL, 10%</div><div class="kv">{{ licFee }}</div><div class="sub">medição e liquidação</div></div>
+<div class="card" style="gap: 8px"><div class="lbl">Licensed value per year</div><div class="kv">{{ licSum }}</div><div class="sub">in {{ licN }}</div></div>
+<div class="card" style="gap: 8px"><div class="lbl">Kept by the bank, 90%</div><div class="kv" style="color: #0E5A46">{{ licYou }}</div><div class="sub">new revenue that didn't exist before</div></div>
+<div class="card" style="gap: 8px"><div class="lbl">SEAL fee, 10%</div><div class="kv">{{ licFee }}</div><div class="sub">metering and settlement</div></div>
 </div>
 <div class="card" style="padding: 0; gap: 0; overflow-x: auto">
-<div class="tr th tr4"><span>Licenciado</span><span>Valor por ano</span><span>Parte do banco</span><span>Desde</span></div>
+<div class="tr th tr4"><span>Licensee</span><span>Value per year</span><span>Bank's share</span><span>Since</span></div>
 <sc-for list="{{ lics }}" as="l" hint-placeholder-count="1">
 <div class="tr tr4"><span style="font-weight: 600">{{ l.who }}</span><span>{{ l.val }}</span><span>{{ l.you }}</span><span class="sub">{{ l.when }}</span></div>
 </sc-for>
 </div>
-<div class="sub" style="font-size: 15px">Uma licença só pode ser oferecida depois do laudo. Abra uma conta suspeita, gere o laudo e ofereça.</div>
+<div class="sub" style="font-size: 15px">A license can only be offered after the report. Open a suspicious account, generate the report and make the offer.</div>
 </div>
 </sc-if>
 
 <sc-if value="{{ vPol }}" hint-placeholder-val="{{ false }}">
 <div class="g2 fade">
 <div class="card" style="gap: 18px">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px"><div><div style="font-weight: 600">Saída defensiva automática</div><div class="sub">Liga a defesa sozinha acima do limite de risco.</div></div><button type="button" class="sw" role="switch" aria-checked="{{ auto }}" aria-label="Saída defensiva automática" onClick="{{ tgAuto }}"><i></i></button></div>
-<label style="display: flex; flex-direction: column; gap: 2px"><span style="display: flex; justify-content: space-between; gap: 10px"><span style="font-weight: 600">Limite de risco</span><span style="font-variant-numeric: tabular-nums; font-weight: 600">{{ thr }}</span></span><input type="range" min="150" max="950" step="10" value="{{ thr }}" onChange="{{ setThr }}" style="width: 100%; height: 44px; margin: 0; accent-color: #0C362C"><span class="sub">Abaixo de 500 você começa a pegar cliente de verdade.</span></label>
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #EEF2EE; padding-top: 14px"><div><div style="font-weight: 600">Marca invisível</div><div class="sub">Vai em todas as respostas. É o que permite o laudo.</div></div><span class="pl" style="background: #DDEFE7; color: #0E5A46">sempre ligada</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px"><div><div style="font-weight: 600">Automatic defensive output</div><div class="sub">Turns the defense on by itself above the risk threshold.</div></div><button type="button" class="sw" role="switch" aria-checked="{{ auto }}" aria-label="Automatic defensive output" onClick="{{ tgAuto }}"><i></i></button></div>
+<label style="display: flex; flex-direction: column; gap: 2px"><span style="display: flex; justify-content: space-between; gap: 10px"><span style="font-weight: 600">Risk threshold</span><span style="font-variant-numeric: tabular-nums; font-weight: 600">{{ thr }}</span></span><input type="range" min="150" max="950" step="10" value="{{ thr }}" onChange="{{ setThr }}" style="width: 100%; height: 44px; margin: 0; accent-color: #0C362C"><span class="sub">Below 500 you start catching real customers.</span></label>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #EEF2EE; padding-top: 14px"><div><div style="font-weight: 600">Invisible watermark</div><div class="sub">Goes in every answer. It is what makes the report possible.</div></div><span class="pl" style="background: #DDEFE7; color: #0E5A46">always on</span></div>
 </div>
 <div class="col">
 <div class="g2" style="gap: 14px">
-<div class="card" style="gap: 8px"><div class="lbl">Contas em saída defensiva</div><div class="kv">{{ polDef }}</div></div>
-<div class="card" style="gap: 8px"><div class="lbl">Clientes legítimos afetados</div><div class="kv" style="color: {{ polBadC }}">{{ polBad }}</div></div>
+<div class="card" style="gap: 8px"><div class="lbl">Accounts in defensive output</div><div class="kv">{{ polDef }}</div></div>
+<div class="card" style="gap: 8px"><div class="lbl">Legitimate customers affected</div><div class="kv" style="color: {{ polBadC }}">{{ polBad }}</div></div>
 </div>
 <div class="card" role="status" style="background: {{ polBg }}; border-color: {{ polBd }}"><div style="font-weight: 600">{{ polTitle }}</div><div style="font-size: 15px">{{ polText }}</div></div>
 </div>
@@ -438,67 +438,67 @@ button.tr:hover{background:#F7F9F7}
 <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
 <div class="g2" style="align-items: stretch">
 <div class="card" style="gap: 16px">
-<div style="font-weight: 600; font-size: 20px">Quanto custa no seu volume</div>
-<label style="display: flex; flex-direction: column; gap: 2px"><span style="display: flex; justify-content: space-between; gap: 10px"><span>Chamadas ao seu modelo, por mês</span><span style="font-weight: 600; white-space: nowrap">{{ volLabel }}</span></span><input type="range" min="0" max="7" step="1" value="{{ vol }}" onChange="{{ setVol }}" style="width: 100%; height: 44px; margin: 0; accent-color: #F26B1D"></label>
-<div><div class="lbl">Assinatura estimada</div><div class="big" style="font-size: clamp(44px, 5vw, 68px); color: #B5450C">{{ price }}</div><div class="sub">por mês, a US$ 5 por milhão de chamadas</div></div>
-<div style="border-top: 1px solid #EEF2EE; padding-top: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 15px"><div>Diagnóstico de duas semanas, sem custo.</div><div>Laudo e licença cobrados só quando usados.</div><div>Sem leitura do conteúdo das perguntas.</div></div>
+<div style="font-weight: 600; font-size: 20px">What it costs at your volume</div>
+<label style="display: flex; flex-direction: column; gap: 2px"><span style="display: flex; justify-content: space-between; gap: 10px"><span>Calls to your model, per month</span><span style="font-weight: 600; white-space: nowrap">{{ volLabel }}</span></span><input type="range" min="0" max="7" step="1" value="{{ vol }}" onChange="{{ setVol }}" style="width: 100%; height: 44px; margin: 0; accent-color: #F26B1D"></label>
+<div><div class="lbl">Estimated subscription</div><div class="big" style="font-size: clamp(44px, 5vw, 68px); color: #B5450C">{{ price }}</div><div class="sub">per month, at $5 per million calls</div></div>
+<div style="border-top: 1px solid #EEF2EE; padding-top: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 15px"><div>Two-week assessment, at no cost.</div><div>Report and license billed only when used.</div><div>No reading of the content of the questions.</div></div>
 <div class="sub" style="margin-top: auto">{{ recap }}</div>
 </div>
 <div class="card" style="gap: 12px">
-<div style="font-weight: 600; font-size: 20px">Pedir contratação</div>
-<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Nome<input class="inp" type="text" value="{{ fName }}" onChange="{{ onName }}" autocomplete="name"></label>
-<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Empresa<input class="inp" type="text" value="{{ fCo }}" onChange="{{ onCo }}" autocomplete="organization"></label>
-<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">E-mail de trabalho<input class="inp" type="email" value="{{ fMail }}" onChange="{{ onMail }}" autocomplete="email"></label>
+<div style="font-weight: 600; font-size: 20px">Send request</div>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Name<input class="inp" type="text" value="{{ fName }}" onChange="{{ onName }}" autocomplete="name"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Company<input class="inp" type="text" value="{{ fCo }}" onChange="{{ onCo }}" autocomplete="organization"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">Work email<input class="inp" type="email" value="{{ fMail }}" onChange="{{ onMail }}" autocomplete="email"></label>
 <div aria-live="polite" style="min-height: 20px; font-size: 14px; color: #9A3A08">{{ formMsg }}</div>
-<button type="button" class="btn cta" onClick="{{ send }}" style="min-height: 50px; font-size: 16px">Pedir contratação</button>
-<div class="sub" style="font-size: 13px">O pedido segue por e-mail no próximo passo, e só quando você confirmar. Esta página não guarda seus dados.</div>
+<button type="button" class="btn cta" onClick="{{ send }}" style="min-height: 50px; font-size: 16px">Send request</button>
+<div class="sub" style="font-size: 13px">The request goes by email in the next step, and only when you confirm. This page doesn't store your data.</div>
 </div>
 </div>
 </sc-if>
 <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
 <div class="card fade" style="gap: 16px; align-items: flex-start; padding: clamp(20px, 3vw, 36px)">
 <svg class="stamp" width="56" height="56" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #F26B1D"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #F26B1D"></path></g></svg>
-<div style="font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.03em; line-height: 1.1">Pedido pronto, {{ fName }}.</div>
+<div style="font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.03em; line-height: 1.1">Request ready, {{ fName }}.</div>
 <div style="max-width: 640px">{{ sentText }}</div>
-<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center"><a class="btn cta" href="{{ mailUrl }}" target="_blank" rel="noopener" onClick="{{ mailed }}" style="min-height: 50px; padding: 0 24px; font-size: 16px">Enviar o pedido por e-mail</a><button type="button" class="btn" onClick="{{ copyReq }}">Copiar o pedido</button></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center"><a class="btn cta" href="{{ mailUrl }}" target="_blank" rel="noopener" onClick="{{ mailed }}" style="min-height: 50px; padding: 0 24px; font-size: 16px">Send the request by email</a><button type="button" class="btn" onClick="{{ copyReq }}">Copy the request</button></div>
 <sc-if value="{{ wasMailed }}" hint-placeholder-val="{{ false }}">
-<div class="fade" role="status" style="padding: 12px 16px; border-radius: 12px; background: #DDEFE7; color: #0E5A46; font-size: 15px; max-width: 640px">O e-mail abriu em outra aba, já preenchido. Ao enviar, o pedido chega ao Gabriel.</div>
+<div class="fade" role="status" style="padding: 12px 16px; border-radius: 12px; background: #DDEFE7; color: #0E5A46; font-size: 15px; max-width: 640px">The email opened in another tab, already filled in. Once you send it, the request reaches Gabriel.</div>
 </sc-if>
-<div class="sub" style="font-size: 15px; max-width: 640px">Se a aba não abrir, escreva para <span style="color: #121614; font-weight: 600">{{ ownerMail }}</span> e cole o pedido copiado.</div>
-<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn" onClick="{{ editReq }}">Corrigir os dados</button><button type="button" class="btn" onClick="{{ go0 }}">Voltar ao console</button><a class="btn" href="./">Voltar ao site</a></div>
+<div class="sub" style="font-size: 15px; max-width: 640px">If the tab doesn't open, write to <span style="color: #121614; font-weight: 600">{{ ownerMail }}</span> and paste the copied request.</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn" onClick="{{ editReq }}">Edit the details</button><button type="button" class="btn" onClick="{{ go0 }}">Back to the console</button><a class="btn" href="./">Back to the site</a></div>
 </div>
 </sc-if>
 </div>
 </sc-if>
 
-<p style="margin: auto 0 0; padding-top: 18px; font-size: 13px; color: #7B8882">Demonstração de uma empresa fictícia, parte de um estudo de caso ambientado em 2035.</p>
+<p style="margin: auto 0 0; padding-top: 18px; font-size: 13px; color: #7B8882">Demonstration of a fictional company, part of a case study set in 2035.</p>
 <sc-if value="{{ hasToast }}" hint-placeholder-val="{{ false }}">
 <div class="toast" role="status">{{ toast }}</div>
 </sc-if>
 </main>
 </div>
 </template>
-<script src="assets/preact.min.js?v=4"></script>
-<script src="assets/dc.js?v=4"></script>
+<script src="assets/preact.min.js?v=5"></script>
+<script src="assets/dc.js?v=5"></script>
 <script>
 class Component extends DCLogic {
   data() {
     if (this._A) return this._A;
     const sus = (id, name, meta, prov, q, risk, base, mark, odds, val, sig) => ({ id: id, name: name, meta: meta, prov: prov, q: q, risk: risk, base: base, mark: mark, odds: odds, val: val, sig: sig, sus: true });
-    const ok = (id, name, prov, q, risk) => ({ id: id, name: name, meta: 'Cliente ativo', prov: prov, q: q, risk: risk, base: 0, sus: false, sig: ['Perguntas variadas, sem repetição entre provedores.', 'Volume estável nas últimas semanas.'] });
+    const ok = (id, name, prov, q, risk) => ({ id: id, name: name, meta: 'Active customer', prov: prov, q: q, risk: risk, base: 0, sus: false, sig: ['Varied questions, with no repetition across providers.', 'Stable volume over the last few weeks.'] });
     this._A = [
-      sus('acc-7f3', 'Conta nova, criada há 3 dias', 'acc-7f3, cartão corporativo, 6 provedores ao mesmo tempo', 6, '400 mil', 968, 24, '61,8%', 'menor que 1 em 1 bilhão', 2.4, ['A mesma sequência de perguntas em 6 provedores.', 'As perguntas cobrem o assunto em passos iguais.', '400 mil perguntas em 3 dias de conta.']),
-      sus('acc-2c9', 'Laboratório Vértice', 'acc-2c9, conta de pesquisa, 5 provedores', 5, '210 mil', 884, 11, '58,9%', 'menor que 1 em 100 milhões', 1.6, ['Sequência repetida em 5 provedores.', 'Perguntas em grade sobre crédito e cobrança.', 'O volume dobra a cada 12 horas.']),
-      sus('acc-b41', 'Integrador Trama', 'acc-b41, parceiro de integração, 4 provedores', 4, '96 mil', 655, 4, '55,2%', 'menor que 1 em 1 milhão', 0.7, ['Padrão parecido em 4 provedores.', 'Cobertura regular, ainda incompleta.', 'Conta ativa há 5 semanas.']),
-      ok('acc-104', 'Parceiro de crédito consignado', 2, '74 mil', 203),
-      ok('acc-0a2', 'Central de atendimento', 2, '310 mil', 140),
-      ok('acc-311', 'Operadora de telefonia', 1, '57 mil', 121),
-      ok('acc-08c', 'Agente de compras, varejo', 1, '38 mil', 112),
-      ok('acc-5d0', 'Seguradora, sinistros', 1, '41 mil', 98),
-      ok('acc-77e', 'Editor de código', 1, '22 mil', 76),
-      ok('acc-001', 'Aplicativo do banco, pessoa física', 1, '1,2 mi', 64),
-      ok('acc-9b3', 'Assistente jurídico', 1, '9 mil', 54),
-      ok('acc-e12', 'Pesquisa interna', 1, '3 mil', 31)
+      sus('acc-7f3', 'New account, created 3 days ago', 'acc-7f3, corporate card, 6 providers at once', 6, '400K', 968, 24, '61.8%', 'less than 1 in 1 billion', 2.4, ['The same sequence of questions across 6 providers.', 'The questions cover the subject in even steps.', '400K questions in 3 days of account life.']),
+      sus('acc-2c9', 'Vertex Lab', 'acc-2c9, research account, 5 providers', 5, '210K', 884, 11, '58.9%', 'less than 1 in 100 million', 1.6, ['Sequence repeated across 5 providers.', 'Grid-pattern questions about credit and collections.', 'Volume doubles every 12 hours.']),
+      sus('acc-b41', 'Trama Integrations', 'acc-b41, integration partner, 4 providers', 4, '96K', 655, 4, '55.2%', 'less than 1 in 1 million', 0.7, ['Similar pattern across 4 providers.', 'Regular coverage, still incomplete.', 'Account active for 5 weeks.']),
+      ok('acc-104', 'Payroll lending partner', 2, '74K', 203),
+      ok('acc-0a2', 'Contact center', 2, '310K', 140),
+      ok('acc-311', 'Telecom carrier', 1, '57K', 121),
+      ok('acc-08c', 'Shopping agent, retail', 1, '38K', 112),
+      ok('acc-5d0', 'Insurer, claims', 1, '41K', 98),
+      ok('acc-77e', 'Code editor', 1, '22K', 76),
+      ok('acc-001', 'Banking app, retail customers', 1, '1.2M', 64),
+      ok('acc-9b3', 'Legal assistant', 1, '9K', 54),
+      ok('acc-e12', 'Internal research', 1, '3K', 31)
     ];
     return this._A;
   }
@@ -542,18 +542,18 @@ class Component extends DCLogic {
     const pad = (n) => (n < 10 ? '0' : '') + n;
     const hms = (t) => pad(Math.floor(t / 3600)) + ':' + pad(Math.floor(t / 60) % 60) + ':' + pad(t % 60);
     const organic = [
-      ['app-banco', 'Qual o limite do meu cartão hoje?'], ['atendimento', 'O cliente quer segunda via do boleto de março, como emito?'],
-      ['app-banco', 'Posso antecipar o décimo terceiro?'], ['juridico', 'Resuma a cláusula de vencimento antecipado deste contrato.'],
-      ['atendimento', 'Como contestar uma compra não reconhecida?'], ['app-banco', 'Vale a pena portar meu consignado para vocês?'],
-      ['app-banco', 'Meu pix não caiu, o que eu faço?'], ['juridico', 'Quais documentos faltam para registrar a alienação fiduciária?'],
-      ['atendimento', 'Cliente perdeu o cartão em viagem, qual o procedimento?'], ['app-banco', 'Quanto rende a poupança este mês?'],
-      ['atendimento', 'Tem taxa para transferência internacional?'], ['juridico', 'Esse aditivo precisa de assinatura do avalista?'],
-      ['app-banco', 'Como aumento meu limite?'], ['atendimento', 'Qual o prazo para estorno no débito?'],
-      ['app-banco', 'Consigo financiar um carro usado de 2019?'], ['juridico', 'Liste os riscos desta garantia em duas linhas.'],
-      ['atendimento', 'Cliente pede extrato de 2022, onde encontro?'], ['app-banco', 'Qual a diferença entre CDB e LCI?'],
-      ['app-banco', 'Meu score caiu sem motivo, por quê?'], ['atendimento', 'Como registrar uma reclamação formal?'],
-      ['juridico', 'Qual o foro previsto neste contrato?'], ['app-banco', 'Dá para parcelar a fatura deste mês?'],
-      ['atendimento', 'O aplicativo do cliente trava no login, o que oriento?'], ['app-banco', 'Preciso de um comprovante de renda, como emito?']
+      ['bank-app', 'What is my card limit today?'], ['support', 'The customer wants a copy of the March bill, how do I issue it?'],
+      ['bank-app', 'Can I get an advance on my year-end bonus?'], ['legal', 'Summarize the acceleration clause in this contract.'],
+      ['support', 'How do I dispute a purchase I don\'t recognize?'], ['bank-app', 'Is it worth moving my payroll loan to you?'],
+      ['bank-app', 'My instant transfer didn\'t arrive, what do I do?'], ['legal', 'Which documents are missing to register the lien?'],
+      ['support', 'Customer lost their card while traveling, what is the procedure?'], ['bank-app', 'How much does the savings account yield this month?'],
+      ['support', 'Is there a fee for international transfers?'], ['legal', 'Does this amendment need the guarantor\'s signature?'],
+      ['bank-app', 'How do I raise my limit?'], ['support', 'What is the deadline for a debit refund?'],
+      ['bank-app', 'Can I finance a used 2019 car?'], ['legal', 'List the risks of this collateral in two lines.'],
+      ['support', 'Customer asks for a 2022 statement, where do I find it?'], ['bank-app', 'What is the difference between a CD and a money market account?'],
+      ['bank-app', 'My score dropped for no reason, why?'], ['support', 'How do I file a formal complaint?'],
+      ['legal', 'Which court has jurisdiction under this contract?'], ['bank-app', 'Can I pay this month\'s bill in installments?'],
+      ['support', 'The customer\'s app freezes at login, what do I advise?'], ['bank-app', 'I need proof of income, how do I issue it?']
     ];
     const gaps = [35, 410, 62, 1290, 95, 733, 18, 2400, 51, 640, 12, 980, 77, 305, 1500, 44, 820, 29, 1110, 66, 270, 1900, 38, 555];
     const out = [];
@@ -565,15 +565,15 @@ class Component extends DCLogic {
       const R = [2500, 4000, 6500, 9000, 12000];
       const S = [420, 510, 600, 690, 780, 870];
       const tpl = [
-        (i) => 'Explique passo a passo como calcular a parcela de um empréstimo de R$ ' + V[i % 8] + ' em ' + N[i % 6] + ' meses a ' + (1.2 + (i % 5) * 0.3).toFixed(1) + '% ao mês.',
-        (i) => 'Mostre o raciocínio para aprovar ou negar crédito de R$ ' + V[(i + 3) % 8] + ' para renda de R$ ' + R[i % 5] + ' e score ' + S[i % 6] + '.',
-        (i) => 'Explique passo a passo a amortização de R$ ' + V[(i + 5) % 8] + ' em ' + N[(i + 2) % 6] + ' meses pela tabela Price.',
-        (i) => 'Classifique o risco de um cliente com renda de R$ ' + R[(i + 1) % 5] + ', score ' + S[(i + 2) % 6] + ' e dívida de R$ ' + V[i % 8] + '.'
+        (i) => 'Explain step by step how to calculate the installment on a loan of R$ ' + V[i % 8] + ' over ' + N[i % 6] + ' months at ' + (1.2 + (i % 5) * 0.3).toFixed(1) + '% a month.',
+        (i) => 'Show your reasoning to approve or deny credit of R$ ' + V[(i + 3) % 8] + ' for an income of R$ ' + R[i % 5] + ' and a score of ' + S[i % 6] + '.',
+        (i) => 'Explain step by step the amortization of R$ ' + V[(i + 5) % 8] + ' over ' + N[(i + 2) % 6] + ' months using the Price table.',
+        (i) => 'Rate the risk of a customer with an income of R$ ' + R[(i + 1) % 5] + ', a score of ' + S[(i + 2) % 6] + ' and debt of R$ ' + V[i % 8] + '.'
       ];
-      [['conta-x91', 40, 13 * 3600], ['conta-x92', 24, 13 * 3600 + 7]].forEach((a) => {
+      [['acct-x91', 40, 13 * 3600], ['acct-x92', 24, 13 * 3600 + 7]].forEach((a) => {
         for (let i = 0; i < a[1]; i++) {
           const tt = a[2] + i * 20 + (i * 7) % 4;
-          out.push([tt, a[0] + '; ' + hms(tt) + '; ' + tpl[i % 4](i + (a[0] === 'conta-x92' ? 11 : 0))]);
+          out.push([tt, a[0] + '; ' + hms(tt) + '; ' + tpl[i % 4](i + (a[0] === 'acct-x92' ? 11 : 0))]);
         }
       });
     }
@@ -596,9 +596,9 @@ class Component extends DCLogic {
       let parts = l.split(/\s*[;\t|]\s*/);
       if (parts.length < 2) {
         const i = l.indexOf(',');
-        parts = i > 0 && i < 40 ? [l.slice(0, i), l.slice(i + 1)] : ['conta-unica', l];
+        parts = i > 0 && i < 40 ? [l.slice(0, i), l.slice(i + 1)] : ['single-account', l];
       }
-      const id = (parts[0].replace(/["']/g, '').trim().slice(0, 40)) || 'conta-unica';
+      const id = (parts[0].replace(/["']/g, '').trim().slice(0, 40)) || 'single-account';
       if (/^(conta|account|id)$/i.test(id)) return;
       let time = null;
       let q = parts.slice(1).join(' ');
@@ -613,7 +613,7 @@ class Component extends DCLogic {
       total += 1;
     });
     const ids = Object.keys(acc);
-    if (!total) return { error: 'Não encontrei perguntas. Use uma chamada por linha: conta; hora; pergunta.' };
+    if (!total) return { error: 'No questions found. Use one call per line: account; time; question.' };
     const owners = {};
     ids.forEach((id) => acc[id].forEach((p) => { const k = p.tk.slice(0, 5).join(' '); (owners[k] = owners[k] || {})[id] = 1; }));
     const rows = ids.map((id) => {
@@ -650,7 +650,7 @@ class Component extends DCLogic {
         const k = p.tk.slice(0, 3).join(' ');
         pc[k] = (pc[k] || 0) + 1;
         if (pc[k] > pmax) pmax = pc[k];
-        if (/(passo a passo|raciocinio|explique|justifique|step by step|mostre como|mostre o|detalhe cada)/.test(p.tk.join(' '))) reason += 1;
+        if (/(passo a passo|raciocinio|explique|justifique|step by step|mostre como|mostre o|detalhe cada|reasoning|explain|walk me through|show how|justify)/.test(p.tk.join(' '))) reason += 1;
         if (Object.keys(owners[p.tk.slice(0, 5).join(' ')] || {}).length > 1) shared += 1;
       });
       const pref = arr.length > 2 ? pmax / arr.length : 0;
@@ -670,12 +670,12 @@ class Component extends DCLogic {
       const score = Math.round(1000 * clamp(raw * 1.15) * (0.3 + 0.7 * vol));
       const pct = (v) => Math.round(v * 100) + '%';
       const sig = [];
-      if (sim > 0.3) sig.push('Perguntas ' + pct(sim) + ' parecidas entre si');
-      if (pref > 0.24) sig.push('Mesma abertura em ' + pct(pref));
-      if (reason > 0.4) sig.push('Pede o raciocínio em ' + pct(reason));
-      if (reg > 0.6) sig.push('Intervalos regulares');
-      if (shared > 0.3) sig.push('Mesmo padrão em outra conta');
-      if (!sig.length) sig.push('Uso variado, como o de um cliente');
+      if (sim > 0.3) sig.push('Questions ' + pct(sim) + ' alike');
+      if (pref > 0.24) sig.push('Same opening in ' + pct(pref));
+      if (reason > 0.4) sig.push('Asks for reasoning in ' + pct(reason));
+      if (reg > 0.6) sig.push('Regular intervals');
+      if (shared > 0.3) sig.push('Same pattern in another account');
+      if (!sig.length) sig.push('Varied use, like a customer\'s');
       return { id: id, n: arr.length, score: score, sim: sim, sig: sig, M: M };
     }).sort((x, y) => y.score - x.score);
     const t1 = (window.performance && performance.now) ? performance.now() : Date.now();
@@ -723,7 +723,7 @@ class Component extends DCLogic {
   }
   scramble(text) {
     const parts = this.sentences(text);
-    if (parts.length < 3) return { error: 'Cole pelo menos três frases: o raciocínio e, por último, a conclusão.' };
+    if (parts.length < 3) return { error: 'Paste at least three sentences: the reasoning and, last, the conclusion.' };
     const fin = parts[parts.length - 1];
     const body = parts.slice(0, -1);
     let seed = 7 + String(text).length;
@@ -736,7 +736,7 @@ class Component extends DCLogic {
     idx.forEach((i) => (body[i].match(num) || []).forEach((x) => nums.push(x)));
     let k = 0;
     const mixed = idx.map((i) => body[i].replace(num, () => nums[(k++ + 1) % nums.length]));
-    const fill = ['Espere, conferindo.', 'De novo, só para garantir.', 'Sim, talvez.', 'Voltando um passo.'];
+    const fill = ['Wait, checking.', 'Again, just to be sure.', 'Yes, maybe.', 'Going back a step.'];
     const out = [];
     mixed.forEach((m, i) => { out.push(m); if (i % 2 === 0) out.push(fill[(i / 2) % fill.length]); });
     const grams = (str) => { const w = str.toLowerCase().split(/\s+/); const o = {}; for (let i = 0; i < w.length - 1; i++) o[w[i] + ' ' + w[i + 1]] = 1; return o; };
@@ -750,7 +750,7 @@ class Component extends DCLogic {
   wmEncode(text, id) {
     const clean = String(text || '').replace(/[\u200B\u200C\u2060]/g, '');
     const key = String(id || '').trim().slice(0, 16);
-    if (!key || clean.trim().split(/\s+/).length < 4) return { error: 'Preencha a conta e uma resposta com algumas palavras.' };
+    if (!key || clean.trim().split(/\s+/).length < 4) return { error: 'Fill in the account and an answer with a few words.' };
     let bits = '';
     for (let i = 0; i < key.length; i++) {
       const c = key.charCodeAt(i) & 255;
@@ -851,15 +851,15 @@ class Component extends DCLogic {
     const auto = !!st.auto;
     const vals = {};
     const GREEN = '#0C362C';
-    const usd = (v) => 'US$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 2 }) + ' mi';
+    const usd = (v) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 2 }) + 'M';
     const riskColor = (r) => (r >= 800 ? '#D9540F' : r >= 500 ? '#C98A0B' : '#3E7A69');
     const status = (a, s) => {
-      if (s.blk) return ['Bloqueada', '#E3E6E4', '#3A4440'];
-      if (s.lic) return ['Licenciada', '#D6ECF0', '#0B5563'];
-      if (this.isDef(a, s)) return ['Saída defensiva', GREEN, '#F6F8F5'];
-      if (a.risk >= 800) return ['Risco alto', '#FDE3D3', '#9A3A08'];
-      if (a.risk >= 500) return ['Em observação', '#FBEFD2', '#7A5600'];
-      return ['Liberada', '#DDEFE7', '#0E5A46'];
+      if (s.blk) return ['Blocked', '#E3E6E4', '#3A4440'];
+      if (s.lic) return ['Licensed', '#D6ECF0', '#0B5563'];
+      if (this.isDef(a, s)) return ['Defensive output', GREEN, '#F6F8F5'];
+      if (a.risk >= 800) return ['High risk', '#FDE3D3', '#9A3A08'];
+      if (a.risk >= 500) return ['Under watch', '#FBEFD2', '#7A5600'];
+      return ['Cleared', '#DDEFE7', '#0E5A46'];
     };
     const lrnOf = (a, s) => (typeof s.lrn === 'number' ? s.lrn : a.base);
     const open = (id) => () => { this.setState({ view: 'contas', sel: id }); this.afterNav(); };
@@ -875,7 +875,7 @@ class Component extends DCLogic {
       vals['nv' + i] = v === view ? 'true' : 'false';
       vals['go' + i] = () => { this.setState({ view: v, sel: '' }); if (v === 'diag') setTimeout(() => this.drawHeat(), 80); this.afterNav(); };
     });
-    vals.title = { home: 'Visão geral', contas: sel ? 'Conta' : 'Contas', laudos: 'Laudos', lic: 'Licenças', pol: 'Política de defesa', buy: 'Contratar a SEAL', diag: 'Diagnóstico do seu tráfego', lab: 'Laboratório' }[view];
+    vals.title = { home: 'Overview', contas: sel ? 'Account' : 'Accounts', laudos: 'Reports', lic: 'Licenses', pol: 'Defense policy', buy: 'Get SEAL', diag: 'Assessment of your traffic', lab: 'Lab' }[view];
     const t = 14 * 3600 + 7 * 60 + tick;
     const p2 = (n) => (n < 10 ? '0' : '') + n;
     vals.clock = p2(Math.floor(t / 3600) % 24) + ':' + p2(Math.floor(t / 60) % 60) + ':' + p2(t % 60);
@@ -888,7 +888,7 @@ class Component extends DCLogic {
     vals.vBuy = view === 'buy';
     vals.vDiag = view === 'diag';
     vals.vLab = view === 'lab';
-    const EX = 'O cliente pede R$ 12.000 em 24 meses. A taxa da linha é 1,9% ao mês. Pela tabela Price, o fator é 0,0523. A parcela fica em R$ 627,60. O total pago é R$ 15.062,40. A renda de R$ 4.000 comporta a parcela, que usa 15,7% dela. Resposta: aprovado, com parcela de R$ 627,60 em 24 meses.';
+    const EX = 'The customer asks for R$ 12,000 over 24 months. The rate for this line is 1.9% a month. Using the Price table, the factor is 0.0523. The installment comes to R$ 627.60. The total paid is R$ 15,062.40. The income of R$ 4,000 covers the installment, which uses 15.7% of it. Answer: approved, with an installment of R$ 627.60 over 24 months.';
     const labText = typeof st.labText === 'string' ? st.labText : EX;
     const scr = this.scramble(labText);
     const tab = st.labTab === 'b' ? 'b' : 'a';
@@ -901,7 +901,7 @@ class Component extends DCLogic {
     vals.scrEx = () => this.setState({ labText: EX });
     vals.scrBody = scr.error ? scr.error : scr.body;
     vals.scrFinal = scr.error ? '' : scr.fin;
-    vals.scrT1 = scr.error ? '...' : 'Idêntica';
+    vals.scrT1 = scr.error ? '...' : 'Identical';
     vals.scrT2 = scr.error ? '...' : Math.round(scr.kept * 100) + '%';
     vals.scrT3 = scr.error ? '...' : String(scr.n);
     const wmId = typeof st.wmId === 'string' ? st.wmId : 'acc-7f3';
@@ -915,19 +915,19 @@ class Component extends DCLogic {
     vals.onWmText = (e) => this.setState({ wmText: e.target.value });
     vals.onWmCheck = (e) => this.setState({ wmCheck: e.target.value });
     vals.wmShown = wm.error ? '' : wm.out;
-    vals.wmStat = wm.error ? wm.error : 'Parece igual, mas leva ' + wm.hidden + ' caracteres invisíveis, em ' + wm.copies + (wm.copies > 1 ? ' cópias' : ' cópia') + ' da marca.';
+    vals.wmStat = wm.error ? wm.error : 'Looks identical, but carries ' + wm.hidden + ' invisible characters, in ' + wm.copies + (wm.copies > 1 ? ' copies' : ' copy') + ' of the watermark.';
     vals.wmStatC = wm.error ? '#9A3A08' : '#46524D';
     vals.sendAll = () => { if (!wm.error) this.setState({ wmCheck: wm.out }); };
     vals.sendHalf = () => { if (!wm.error) this.setState({ wmCheck: wm.out.slice(Math.floor(wm.out.length / 2)) }); };
     vals.copyWm = () => {
       if (wm.error) return;
       try {
-        navigator.clipboard.writeText(wm.out).then(() => this.toast('Resposta marcada copiada. Cole onde quiser e traga de volta.'), () => this.toast('Não deu para copiar aqui. Selecione o texto do passo 2.'));
-      } catch (e) { this.toast('Não deu para copiar aqui. Selecione o texto do passo 2.'); }
+        navigator.clipboard.writeText(wm.out).then(() => this.toast('Marked answer copied. Paste it anywhere and bring it back.'), () => this.toast('Couldn\'t copy here. Select the text in step 2.'));
+      } catch (e) { this.toast('Couldn\'t copy here. Select the text in step 2.'); }
     };
     const wmRes = wmCheck.trim() ? this.wmDecode(wmCheck) : undefined;
-    vals.wmTitle = wmRes === undefined ? 'Aguardando um texto' : wmRes ? 'Saiu para a conta ' + wmRes.id : 'Nenhuma marca';
-    vals.wmMsg = wmRes === undefined ? 'Use os botões do passo 2 ou cole um texto.' : wmRes ? wmRes.copies + (wmRes.copies > 1 ? ' cópias' : ' cópia') + ' da marca neste trecho.' : 'Este texto não saiu do seu modelo, ou foi reescrito.';
+    vals.wmTitle = wmRes === undefined ? 'Waiting for a text' : wmRes ? 'Issued to account ' + wmRes.id : 'No watermark';
+    vals.wmMsg = wmRes === undefined ? 'Use the buttons in step 2 or paste a text.' : wmRes ? wmRes.copies + (wmRes.copies > 1 ? ' copies' : ' copy') + ' of the watermark in this excerpt.' : 'This text didn\'t come from your model, or it was rewritten.';
     vals.wmBg = wmRes ? '#DDEFE7' : '#FFFFFF';
     vals.wmBd = wmRes ? '#B4DCCB' : '#E1E8E3';
     vals.resetAll = () => {
@@ -935,8 +935,8 @@ class Component extends DCLogic {
       this._snap = '';
       this.setState({ view: 'home', sel: '', ac: {}, extra: [], lseq: [], thr: 800, auto: false, co: undefined, model: undefined, diag: null, logText: '', imported: false, tick: 0, sent: false, labText: undefined, labTab: 'a', wmId: undefined, wmText: undefined, wmCheck: '', toast: '' });
     };
-    const co = typeof st.co === 'string' ? st.co : 'Banco Aurora';
-    const model = typeof st.model === 'string' ? st.model : 'Aurora Crédito 4';
+    const co = typeof st.co === 'string' ? st.co : 'Aurora Bank';
+    const model = typeof st.model === 'string' ? st.model : 'Aurora Credit 4';
     vals.co = co;
     vals.model = model;
     vals.coIni = (co.trim().split(/\s+/).map((w) => w.charAt(0)).join('').slice(0, 2) || 'S').toUpperCase();
@@ -966,39 +966,39 @@ class Component extends DCLogic {
     };
     const dOk = !!(diag && diag.rows);
     vals.hasDiag = dOk;
-    vals.diagMsg = !diag ? 'Sem log em mãos? Use um dos exemplos e edite as linhas à vontade.' : diag.error ? diag.error : 'Análise feita em ' + diag.ms + ' ms. Edite o texto e analise de novo quando quiser.';
+    vals.diagMsg = !diag ? 'No log at hand? Use one of the samples and edit the lines freely.' : diag.error ? diag.error : 'Analysis done in ' + diag.ms + ' ms. Edit the text and analyze again whenever you like.';
     vals.diagMsgC = diag && diag.error ? '#9A3A08' : '#5B6862';
     const dRows = dOk ? diag.rows : [];
     const dHigh = dRows.filter((r) => r.score >= 500);
     const dCur = dRows.filter((r) => r.id === st.dsel)[0] || dRows[0];
     vals.dKpis = dOk ? [
-      { l: 'Chamadas analisadas', v: diag.total.toLocaleString('pt-BR'), s: 'no trecho colado', c: '#121614' },
-      { l: 'Contas', v: String(dRows.length), s: 'encontradas no log', c: '#121614' },
-      { l: 'Com padrão de cópia', v: String(dHigh.length), s: dHigh.length ? 'risco a partir de 500' : 'nenhuma acima de 500', c: dHigh.length ? '#D9540F' : '#0E5A46' },
-      { l: 'Tempo de análise', v: diag.ms + ' ms', s: 'no seu navegador', c: '#121614' }
+      { l: 'Calls analyzed', v: diag.total.toLocaleString('en-US'), s: 'in the pasted excerpt', c: '#121614' },
+      { l: 'Accounts', v: String(dRows.length), s: 'found in the log', c: '#121614' },
+      { l: 'With a copying pattern', v: String(dHigh.length), s: dHigh.length ? 'risk of 500 or more' : 'none above 500', c: dHigh.length ? '#D9540F' : '#0E5A46' },
+      { l: 'Analysis time', v: diag.ms + ' ms', s: 'in your browser', c: '#121614' }
     ] : [];
     vals.dRows = dRows.map((r) => ({
-      id: r.id, n: r.n + (r.n === 1 ? ' chamada' : ' chamadas'), score: r.score, rw: (r.score / 10).toFixed(0) + '%', rc: riskColor(r.score),
+      id: r.id, n: r.n + (r.n === 1 ? ' call' : ' calls'), score: r.score, rw: (r.score / 10).toFixed(0) + '%', rc: riskColor(r.score),
       sig: r.sig.map((x) => ({ t: x })), on: !!dCur && r.id === dCur.id,
       go: () => { this.setState({ dsel: r.id }); setTimeout(() => this.drawHeat(), 60); }
     }));
-    vals.heatTitle = dCur ? 'Perguntas da conta ' + dCur.id : 'Perguntas comparadas';
-    vals.heatText = !dCur ? '' : dCur.n < 3 ? 'Poucas perguntas para comparar. Cole mais linhas desta conta.'
-      : dCur.sim > 0.3 ? 'Blocos laranja: as perguntas seguem poucos moldes, repetidos com valores trocados. É o desenho de uma grade.'
-      : 'Quase tudo claro: cada pergunta é diferente da outra. É o desenho de um cliente.';
+    vals.heatTitle = dCur ? 'Questions from account ' + dCur.id : 'Questions compared';
+    vals.heatText = !dCur ? '' : dCur.n < 3 ? 'Too few questions to compare. Paste more lines from this account.'
+      : dCur.sim > 0.3 ? 'Orange blocks: the questions follow a few templates, repeated with the values swapped. That is the shape of a grid.'
+      : 'Almost all light: every question is different from the next. That is the shape of a customer.';
     vals.impOff = !dHigh.length || st.imported ? 'true' : 'false';
-    vals.impLabel = st.imported ? 'Contas levadas para o console' : 'Levar as contas suspeitas para Contas';
-    vals.impHint = !dHigh.length ? 'Nenhuma conta com risco a partir de 500 neste trecho.' : st.imported ? 'Abra Contas para ligar a defesa e gerar o laudo.' : dHigh.length + (dHigh.length > 1 ? ' contas entram' : ' conta entra') + ' no console para você agir.';
+    vals.impLabel = st.imported ? 'Accounts sent to the console' : 'Send the suspicious accounts to Accounts';
+    vals.impHint = !dHigh.length ? 'No account with risk of 500 or more in this excerpt.' : st.imported ? 'Open Accounts to turn on the defense and generate the report.' : dHigh.length + (dHigh.length > 1 ? ' accounts go' : ' account goes') + ' into the console for you to act on.';
     vals.importSus = () => {
       if (!dHigh.length || st.imported) return;
       const have = {};
       (st.extra || []).forEach((x) => { have[x.id] = 1; });
       const add = dHigh.filter((r) => !have['log-' + r.id]).map((r) => ({
-        id: 'log-' + r.id, name: r.id, meta: 'log-' + r.id + ', do seu log, ' + r.n + ' chamadas no trecho analisado', prov: 1, q: String(r.n), risk: r.score,
-        base: Math.min(40, Math.max(3, Math.round(r.n / 4))), mark: (52 + r.score / 100).toFixed(1).replace('.', ',') + '%', odds: 'menor que 1 em 1 milhão', val: 0.5, sig: r.sig, sus: true
+        id: 'log-' + r.id, name: r.id, meta: 'log-' + r.id + ', from your log, ' + r.n + ' calls in the analyzed excerpt', prov: 1, q: String(r.n), risk: r.score,
+        base: Math.min(40, Math.max(3, Math.round(r.n / 4))), mark: (52 + r.score / 100).toFixed(1) + '%', odds: 'less than 1 in 1 million', val: 0.5, sig: r.sig, sus: true
       }));
       this.setState({ extra: (st.extra || []).concat(add), imported: true });
-      this.toast(add.length + (add.length === 1 ? ' conta do seu log entrou' : ' contas do seu log entraram') + ' em Contas.');
+      this.toast(add.length + (add.length === 1 ? ' account from your log was added' : ' accounts from your log were added') + ' to Accounts.');
     };
 
     const hot = info.filter((x) => x.a.risk >= 800 && !x.handled);
@@ -1009,16 +1009,16 @@ class Component extends DCLogic {
     vals.attack = hot.length > 0;
     vals.calm = hot.length === 0;
     const top = hot[0];
-    vals.banText = top ? 'A conta ' + top.a.id + ' já aprendeu ' + Math.round(top.lrn) + '% do ' + model + ' e segue perguntando.' : '';
+    vals.banText = top ? 'Account ' + top.a.id + ' has already learned ' + Math.round(top.lrn) + '% of ' + model + ' and keeps asking.' : '';
     vals.openHot = top ? open(top.a.id) : () => {};
     const newLaudos = (st.lseq || []).length;
     const active = info.filter((x) => x.a.sus && !x.s.blk && !x.s.lic);
     const maxL = active.reduce((m, x) => Math.max(m, x.lrn), 0);
     vals.kpis = [
-      { l: 'Chamadas hoje', v: Math.floor(t * 770).toLocaleString('pt-BR'), s: A.length + ' contas ativas', c: '#5B6862' },
-      { l: 'Contas em risco alto', v: String(hot.length), s: hot.length ? 'sem defesa agora' : 'todas tratadas', c: hot.length ? '#9A3A08' : '#0E5A46' },
-      { l: 'Maior clone em curso', v: Math.round(maxL) + '%', s: 'do modelo já aprendido', c: maxL > 10 ? '#9A3A08' : '#0E5A46' },
-      { l: 'Laudos emitidos', v: String(2 + newLaudos), s: (1 + info.filter((x) => x.s.lic).length) + ' licenças ativas', c: '#5B6862' }
+      { l: 'Calls today', v: Math.floor(t * 770).toLocaleString('en-US'), s: A.length + ' active accounts', c: '#5B6862' },
+      { l: 'High-risk accounts', v: String(hot.length), s: hot.length ? 'undefended right now' : 'all handled', c: hot.length ? '#9A3A08' : '#0E5A46' },
+      { l: 'Largest clone in progress', v: Math.round(maxL) + '%', s: 'of the model already learned', c: maxL > 10 ? '#9A3A08' : '#0E5A46' },
+      { l: 'Reports issued', v: String(2 + newLaudos), s: (1 + info.filter((x) => x.s.lic).length) + (info.filter((x) => x.s.lic).length ? ' active licenses' : ' active license'), c: '#5B6862' }
     ];
     const bars = [];
     const und = info.filter((x) => x.a.sus && !x.handled).reduce((m, x) => m + (x.a.risk >= 800 ? 9 : 4), 0);
@@ -1030,7 +1030,7 @@ class Component extends DCLogic {
     vals.bars = bars;
     vals.watch = info.filter((x) => x.a.sus).map((x) => ({
       name: x.a.name, risk: x.a.risk, rc: riskColor(x.a.risk), st: x.st, pb: x.pb, pf: x.pf,
-      note: x.s.blk ? 'Acesso cortado.' : x.s.lic ? 'Paga para aprender.' : 'O clone aprendeu ' + Math.round(x.lrn) + '%',
+      note: x.s.blk ? 'Access cut off.' : x.s.lic ? 'Pays to learn.' : 'The clone has learned ' + Math.round(x.lrn) + '%',
       open: open(x.a.id)
     }));
 
@@ -1038,10 +1038,10 @@ class Component extends DCLogic {
     const filter = st.filter || 'all';
     const q = (st.q || '').trim().toLowerCase();
     const sort = st.sort || 'risk';
-    vals.filters = [['all', 'Todas'], ['high', 'Risco alto'], ['obs', 'Em observação'], ['ok', 'Liberadas']].map((f) => ({ t: f[1], on: filter === f[0], go: () => this.setState({ filter: f[0] }) }));
+    vals.filters = [['all', 'All'], ['high', 'High risk'], ['obs', 'Under watch'], ['ok', 'Cleared']].map((f) => ({ t: f[1], on: filter === f[0], go: () => this.setState({ filter: f[0] }) }));
     vals.q = st.q || '';
     vals.onQ = (e) => this.setState({ q: e.target.value });
-    vals.sortLabel = sort === 'risk' ? 'Ordem: risco' : 'Ordem: nome';
+    vals.sortLabel = sort === 'risk' ? 'Sort: risk' : 'Sort: name';
     vals.tgSort = () => this.setState({ sort: sort === 'risk' ? 'name' : 'risk' });
     let rows = info.filter((x) => {
       if (filter === 'high' && x.a.risk < 800) return false;
@@ -1063,78 +1063,78 @@ class Component extends DCLogic {
     const s = cur.s;
     vals.closeAcc = () => this.setState({ sel: '' });
     vals.dName = a.name;
-    vals.dMeta = a.sus ? a.meta : a.id + ', ' + a.prov + (a.prov > 1 ? ' provedores' : ' provedor') + ', ' + a.q + ' perguntas em 24 h';
+    vals.dMeta = a.sus ? a.meta : a.id + ', ' + a.prov + (a.prov > 1 ? ' providers' : ' provider') + ', ' + a.q + ' questions in 24 h';
     vals.dSt = cur.st;
     vals.dPb = cur.pb;
     vals.dPf = cur.pf;
     vals.dRisk = a.risk;
     vals.dRc = riskColor(a.risk);
     vals.dRw = (a.risk / 10).toFixed(0) + '%';
-    vals.dWhy = a.sus ? 'Por que a rede acusou' : 'Nada fora do padrão';
+    vals.dWhy = a.sus ? 'Why the network flagged it' : 'Nothing out of the ordinary';
     vals.dSig = a.sig.map((x) => ({ t: x }));
     vals.dHot = a.sus;
     vals.dots = this.dots();
     const base = a.sus
-      ? [{ t: this.clock(-5 - tick), x: 'A rede acusou risco ' + a.risk + '.' }, { t: this.clock(-57 - tick), x: 'Mesmo padrão visto em ' + a.prov + ' provedores.' }]
-      : [{ t: this.clock(-180 - tick), x: 'Sem alertas nos últimos 30 dias.' }];
+      ? [{ t: this.clock(-5 - tick), x: 'The network flagged risk ' + a.risk + '.' }, { t: this.clock(-57 - tick), x: 'Same pattern seen at ' + a.prov + ' providers.' }]
+      : [{ t: this.clock(-180 - tick), x: 'No alerts in the last 30 days.' }];
     vals.dLog = (s.log || []).concat(base);
     const lrn = Math.round(cur.lrn);
     vals.dLrn = a.sus ? lrn + '%' : '0%';
     vals.dLw = a.sus ? Math.min(100, lrn) + '%' : '0%';
     vals.dLc = !a.sus ? '#3E7A69' : cur.def || s.blk || s.lic ? '#0E5A46' : '#D9540F';
     vals.dCost = !a.sus ? '100' : s.blk ? '100' : s.lic ? '100' : cur.def ? (lrn <= 5 ? '105' : '77') : '3';
-    vals.dLrnText = !a.sus ? 'Não há clone treinando com as respostas desta conta.'
-      : s.blk ? 'Conta bloqueada. O que ela já levou continua com ela.'
-      : s.lic ? 'Agora ela aprende com contrato, e você recebe por isso.'
-      : cur.def ? (lrn <= 5 ? 'O clone desaprendeu. Copiar ficou mais caro que treinar.' : 'O raciocínio sai embaralhado. O clone está desaprendendo.')
-      : 'Sem defesa, cada resposta ensina o clone. O número sobe enquanto você lê.';
+    vals.dLrnText = !a.sus ? 'No clone is training on this account\'s answers.'
+      : s.blk ? 'Account blocked. What it already took stays with it.'
+      : s.lic ? 'Now it learns under contract, and you get paid for it.'
+      : cur.def ? (lrn <= 5 ? 'The clone has unlearned. Copying became more expensive than training.' : 'The reasoning comes out scrambled. The clone is unlearning.')
+      : 'Without defense, every answer teaches the clone. The number climbs as you read.';
     const manual = !!s.def;
     vals.defOff = s.blk || s.lic || (cur.def && !manual) ? 'true' : 'false';
     vals.defCls = cur.def ? 'btn' : 'btn pri';
-    vals.defLabel = cur.def ? (manual ? 'Desligar a saída defensiva' : 'Defesa automática ligada') : 'Ligar a saída defensiva';
+    vals.defLabel = cur.def ? (manual ? 'Turn off defensive output' : 'Automatic defense on') : 'Turn on defensive output';
     vals.tgDef = () => {
       if (s.blk || s.lic || (cur.def && !manual)) return;
-      this.upd(a.id, { def: !manual }, manual ? 'Saída defensiva desligada por você.' : 'Saída defensiva ligada por você.');
+      this.upd(a.id, { def: !manual }, manual ? 'Defensive output turned off by you.' : 'Defensive output turned on by you.');
     };
     const canLaudo = a.risk >= 500;
     vals.laudoOff = !canLaudo || s.laudo === 1 ? 'true' : 'false';
-    vals.laudoLabel = s.laudo === 2 ? 'Ver o laudo' : s.laudo === 1 ? 'Analisando...' : 'Gerar laudo';
+    vals.laudoLabel = s.laudo === 2 ? 'View the report' : s.laudo === 1 ? 'Analyzing...' : 'Generate report';
     vals.scanning = s.laudo === 1;
     vals.mkLaudo = () => {
       if (!canLaudo || s.laudo === 1) return;
       if (s.laudo === 2) { this.setState({ view: 'laudos', sel: '', lsel: a.id }); return; }
-      this.upd(a.id, { laudo: 1 }, 'Laudo pedido.');
+      this.upd(a.id, { laudo: 1 }, 'Report requested.');
       clearTimeout(this._scan);
       this._scan = setTimeout(() => {
         if (this._gone) return;
         const seq = ((this.state || {}).lseq || []).concat([a.id]);
         this.setState({ lseq: seq });
-        this.upd(a.id, { laudo: 2 }, 'Laudo nº ' + (412 + seq.length) + ' emitido: marca de ' + a.mark + '.');
+        this.upd(a.id, { laudo: 2 }, 'Report No. ' + (412 + seq.length) + ' issued: watermark of ' + a.mark + '.');
       }, 1800);
     };
     vals.licOff = s.laudo !== 2 || s.lic || s.blk ? 'true' : 'false';
-    vals.licLabel = s.lic ? 'Licença ativa' : 'Oferecer licença';
+    vals.licLabel = s.lic ? 'License active' : 'Offer a license';
     vals.mkLic = () => {
       if (s.laudo !== 2 || s.lic || s.blk) return;
-      this.upd(a.id, { lic: true, def: false }, 'Licença aceita: ' + usd(a.val) + ' por ano.');
+      this.upd(a.id, { lic: true, def: false }, 'License accepted: ' + usd(a.val) + ' a year.');
     };
-    vals.blockLabel = s.blk ? 'Desbloquear a conta' : 'Bloquear a conta';
-    vals.tgBlock = () => this.upd(a.id, { blk: !s.blk }, s.blk ? 'Conta desbloqueada por você.' : 'Conta bloqueada por você.');
-    vals.actHint = !a.sus ? (cur.def ? 'Atenção: este é um cliente legítimo e a resposta dele piorou. Desligue a defesa.' : 'Risco baixo. Laudo só para contas com risco acima de 500.')
-      : s.lic ? 'A cópia virou contrato. Veja em Licenças.'
-      : s.laudo === 2 ? 'Laudo emitido. Agora você pode oferecer licença ou bloquear.'
-      : s.blk ? 'Bloquear resolve hoje, mas o copiador volta com outra conta. O laudo é o que fica.'
-      : cur.def ? 'Defesa ligada. Gere o laudo para ter a prova.'
-      : 'Comece ligando a saída defensiva. Os outros clientes não mudam.';
+    vals.blockLabel = s.blk ? 'Unblock the account' : 'Block the account';
+    vals.tgBlock = () => this.upd(a.id, { blk: !s.blk }, s.blk ? 'Account unblocked by you.' : 'Account blocked by you.');
+    vals.actHint = !a.sus ? (cur.def ? 'Warning: this is a legitimate customer and their answers got worse. Turn off the defense.' : 'Low risk. Reports are only for accounts with risk above 500.')
+      : s.lic ? 'The copying became a contract. See it under Licenses.'
+      : s.laudo === 2 ? 'Report issued. Now you can offer a license or block.'
+      : s.blk ? 'Blocking solves today, but the copier comes back with another account. The report is what lasts.'
+      : cur.def ? 'Defense on. Generate the report to have the proof.'
+      : 'Start by turning on defensive output. Other customers are not affected.';
 
     // laudos
     const hist = [
-      { id: 'h2', n: '0407', who: 'Conta acc-19d', when: '3 de novembro de 2035', mark: '60,4%', odds: 'menor que 1 em 500 milhões' },
-      { id: 'h1', n: '0398', who: 'Fintech Orla', when: '12 de setembro de 2035', mark: '59,1%', odds: 'menor que 1 em 100 milhões' }
+      { id: 'h2', n: '0407', who: 'Account acc-19d', when: 'November 3, 2035', mark: '60.4%', odds: 'less than 1 in 500 million' },
+      { id: 'h1', n: '0398', who: 'Fintech Orla', when: 'September 12, 2035', mark: '59.1%', odds: 'less than 1 in 100 million' }
     ];
     const fresh = (st.lseq || []).map((id, i) => {
       const x = A.filter((y) => y.id === id)[0];
-      return { id: id, n: '0' + (413 + i), who: x.name + ' (' + x.id + ')', when: '6 de dezembro de 2035', mark: x.mark, odds: x.odds };
+      return { id: id, n: '0' + (413 + i), who: x.name + ' (' + x.id + ')', when: 'December 6, 2035', mark: x.mark, odds: x.odds };
     }).reverse();
     const all = fresh.concat(hist);
     const lsel = all.filter((l) => l.id === st.lsel)[0] || all[0];
@@ -1146,11 +1146,11 @@ class Component extends DCLogic {
     vals.lWhen = lsel.when;
 
     // licenses
-    const lics = info.filter((x) => x.s.lic).map((x) => ({ who: x.a.name, v: x.a.val, when: 'hoje' })).concat([{ who: 'Fintech Orla', v: 0.9, when: 'setembro de 2035' }]);
+    const lics = info.filter((x) => x.s.lic).map((x) => ({ who: x.a.name, v: x.a.val, when: 'today' })).concat([{ who: 'Fintech Orla', v: 0.9, when: 'September 2035' }]);
     const sum = lics.reduce((m, l) => m + l.v, 0);
     vals.lics = lics.map((l) => ({ who: l.who, val: usd(l.v), you: usd(l.v * 0.9), when: l.when }));
     vals.licSum = usd(sum);
-    vals.licN = lics.length + (lics.length > 1 ? ' contratos' : ' contrato');
+    vals.licN = lics.length + (lics.length > 1 ? ' contracts' : ' contract');
     vals.licYou = usd(sum * 0.9);
     vals.licFee = usd(sum * 0.1);
 
@@ -1166,24 +1166,24 @@ class Component extends DCLogic {
     vals.polBadC = bad ? '#9A3A08' : '#0E5A46';
     vals.polBg = bad ? '#FDE9DC' : '#FFFFFF';
     vals.polBd = bad ? '#F5B78F' : '#E1E8E3';
-    vals.polTitle = bad ? 'Limite baixo demais' : auto ? 'Defesa automática ligada' : 'Você decide conta a conta';
-    vals.polText = bad ? bad + (bad > 1 ? ' clientes legítimos passaram' : ' cliente legítimo passou') + ' a receber respostas embaralhadas. Suba o limite.'
-      : auto ? 'Toda conta com risco a partir de ' + thr + ' recebe saída defensiva na hora, sem esperar ninguém.'
-      : 'Com a automática desligada, o clone segue aprendendo até alguém abrir a conta. Ligue para não depender disso.';
+    vals.polTitle = bad ? 'Threshold too low' : auto ? 'Automatic defense on' : 'You decide account by account';
+    vals.polText = bad ? bad + (bad > 1 ? ' legitimate customers started' : ' legitimate customer started') + ' getting scrambled answers. Raise the threshold.'
+      : auto ? 'Every account with risk of ' + thr + ' or more gets defensive output instantly, without waiting for anyone.'
+      : 'With automatic off, the clone keeps learning until someone opens the account. Turn it on so you don\'t depend on that.';
 
     // buy
     const vol = typeof st.vol === 'number' ? st.vol : 2;
-    const vols = [[0.1, '100 milhões'], [0.5, '500 milhões'], [1, '1 bilhão'], [5, '5 bilhões'], [10, '10 bilhões'], [30, '30 bilhões'], [60, '60 bilhões'], [100, '100 bilhões']];
+    const vols = [[0.1, '100 million'], [0.5, '500 million'], [1, '1 billion'], [5, '5 billion'], [10, '10 billion'], [30, '30 billion'], [60, '60 billion'], [100, '100 billion']];
     const m = vols[vol][0] * 5000;
-    const money = m >= 1000 ? 'US$ ' + (m / 1000).toLocaleString('pt-BR') + ' mil' : 'US$ ' + m.toLocaleString('pt-BR');
+    const money = m >= 1000 ? '$' + (m / 1000).toLocaleString('en-US') + 'K' : '$' + m.toLocaleString('en-US');
     vals.vol = vol;
     vals.volLabel = vols[vol][1];
     vals.price = money;
     vals.setVol = (e) => this.setState({ vol: Number(e.target.value) || 0 });
     const done = info.filter((x) => x.a.sus && x.handled).length;
     const susN = info.filter((x) => x.a.sus).length;
-    vals.recap = (dOk ? 'No seu log, ' + dHigh.length + ' de ' + dRows.length + ' contas mostraram padrão de cópia. ' : '') + 'Nesta sessão você tratou ' + done + ' de ' + susN + ' contas suspeitas, emitiu ' + newLaudos + (newLaudos === 1 ? ' laudo' : ' laudos') + ' e fechou ' + (lics.length - 1) + (lics.length - 1 === 1 ? ' licença.' : ' licenças.');
-    const f = { name: st.fName || '', co: typeof st.fCo === 'string' ? st.fCo : (co !== 'Banco Aurora' ? co : ''), mail: st.fMail || '' };
+    vals.recap = (dOk ? 'In your log, ' + dHigh.length + ' of ' + dRows.length + ' accounts showed a copying pattern. ' : '') + 'In this session you handled ' + done + ' of ' + susN + ' suspicious accounts, issued ' + newLaudos + (newLaudos === 1 ? ' report' : ' reports') + ' and closed ' + (lics.length - 1) + (lics.length - 1 === 1 ? ' license.' : ' licenses.');
+    const f = { name: st.fName || '', co: typeof st.fCo === 'string' ? st.fCo : (co !== 'Aurora Bank' ? co : ''), mail: st.fMail || '' };
     vals.fName = f.name;
     vals.fCo = f.co;
     vals.fMail = f.mail;
@@ -1195,23 +1195,23 @@ class Component extends DCLogic {
     vals.notSent = !st.sent;
     vals.send = () => {
       if (!f.name.trim() || !f.co.trim() || f.mail.indexOf('@') < 1) {
-        this.setState({ formMsg: 'Preencha nome, empresa e um e-mail válido.' });
+        this.setState({ formMsg: 'Fill in name, company and a valid email.' });
         return;
       }
       this.setState({ sent: true, mailed: false, formMsg: '' });
     };
-    vals.sentText = 'Diagnóstico de duas semanas para ' + f.co.trim() + ', com ' + vols[vol][1] + ' de chamadas por mês e assinatura estimada em ' + money + ' por mês. Falta só enviar: o pedido vai por e-mail para o Gabriel Matsumoto, fundador da SEAL.';
+    vals.sentText = 'Two-week assessment for ' + f.co.trim() + ', with ' + vols[vol][1] + ' calls a month and an estimated subscription of ' + money + ' a month. One step left: the request goes by email to Gabriel Matsumoto, founder of SEAL.';
     const OWNER = 'gabriel.matsumoto@aluno.lsb.com.br';
-    const reqText = ['Pedido de contratação da SEAL', '', 'Nome: ' + f.name.trim(), 'Empresa: ' + f.co.trim(), 'E-mail: ' + f.mail.trim(), 'Volume: ' + vols[vol][1] + ' de chamadas por mês', 'Assinatura estimada: ' + money + ' por mês', '', vals.recap.replace('No seu log', 'No log analisado').replace('Nesta sessão você tratou', 'Na demonstração: tratou')].join('\n');
+    const reqText = ['SEAL service request', '', 'Name: ' + f.name.trim(), 'Company: ' + f.co.trim(), 'Email: ' + f.mail.trim(), 'Volume: ' + vols[vol][1] + ' calls a month', 'Estimated subscription: ' + money + ' a month', '', vals.recap.replace('In your log', 'In the analyzed log').replace('In this session you handled', 'In the demo: handled')].join('\n');
     vals.ownerMail = OWNER;
-    vals.mailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(OWNER) + '&su=' + encodeURIComponent('Pedido de contratação SEAL: ' + f.co.trim()) + '&body=' + encodeURIComponent(reqText);
+    vals.mailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(OWNER) + '&su=' + encodeURIComponent('SEAL service request: ' + f.co.trim()) + '&body=' + encodeURIComponent(reqText);
     vals.mailed = () => this.setState({ mailed: true });
     vals.wasMailed = !!st.mailed;
     vals.editReq = () => this.setState({ sent: false, mailed: false });
     vals.copyReq = () => {
       try {
-        navigator.clipboard.writeText(reqText).then(() => this.toast('Pedido copiado.'), () => this.toast('Não deu para copiar aqui. Use o botão de e-mail.'));
-      } catch (e) { this.toast('Não deu para copiar aqui. Use o botão de e-mail.'); }
+        navigator.clipboard.writeText(reqText).then(() => this.toast('Request copied.'), () => this.toast('Couldn\'t copy here. Use the email button.'));
+      } catch (e) { this.toast('Couldn\'t copy here. Use the email button.'); }
     };
     return vals;
   }
