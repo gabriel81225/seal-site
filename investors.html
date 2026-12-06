@@ -120,6 +120,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 .fynx b{font-weight:600}
 .fyg{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
 .swipe{display:none;font-size:14px;color:#46524D}
+.wasl{min-height:3em}.prl{min-height:2.4em}
+@media(max-width:760px){.wasl,.prl{min-height:0}}
 .wave{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:16px;border-radius:18px;border:1px solid #C9D3CC;background:#FFFFFF;min-width:0;transition:background .3s ease,color .3s ease,border-color .3s ease}
 .wave .we{font-size:14px;opacity:.75}
 .wave .wn{font-weight:300;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.035em;line-height:1.05;margin-bottom:10px}
@@ -140,6 +142,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 @media(max-width:1040px){.lay{grid-template-columns:minmax(0,1fr)}.rail{display:none}}
 @media(max-width:860px){.mtg,.fyg{grid-template-columns:minmax(0,1fr)}.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.hidem{display:none!important}}
 @media(max-width:700px){.gateg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.swipe{display:block}.fy{max-width:340px}.fyn{width:104px;font-size:13px}.fyn i{width:44px;height:44px}.fyc{font-size:13px}}
+@media(max-width:400px){.fyn{width:84px;font-size:12px;line-height:1.15}.fyn i{width:40px;height:40px}.fyc{font-size:12px}}
 @media(max-width:600px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:8px}}
 </style>
 </head>
@@ -244,9 +247,9 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div class="mist" style="gap: 18px">
 <h3 class="h3">From 2023 to 2035, in three stages</h3>
 <div class="g3" style="gap: 20px">
-<div style="border-top: 2px solid #121614; padding-top: 12px"><div class="sm">2023 a 2027</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The race</div><div style="font-size: 16px">AI-native companies are born, and traditional ones start using AI every day.</div></div>
-<div style="border-top: 2px solid #121614; padding-top: 12px"><div class="sm">2028 a 2031</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The model becomes the asset</div><div style="font-size: 16px">Every company trains its own on its own data. Agents talk to agents over APIs.</div></div>
-<div style="border-top: 2px solid #B5450C; padding-top: 12px"><div class="sm" style="color: #B5450C">2032 a 2035</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The asset is exposed</div><div style="font-size: 16px">Whoever can ask can copy. Protecting the model enters the budget, the insurance policy and the due diligence.</div></div>
+<div style="border-top: 2px solid #121614; padding-top: 12px"><div class="sm">2023 to 2027</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The race</div><div style="font-size: 16px">AI-native companies are born, and traditional ones start using AI every day.</div></div>
+<div style="border-top: 2px solid #121614; padding-top: 12px"><div class="sm">2028 to 2031</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The model becomes the asset</div><div style="font-size: 16px">Every company trains its own on its own data. Agents talk to agents over APIs.</div></div>
+<div style="border-top: 2px solid #B5450C; padding-top: 12px"><div class="sm" style="color: #B5450C">2032 to 2035</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The asset is exposed</div><div style="font-size: 16px">Whoever can ask can copy. Protecting the model enters the budget, the insurance policy and the due diligence.</div></div>
 </div>
 </div>
 
@@ -392,14 +395,14 @@ button{font:inherit;cursor:pointer;color:inherit}
 <h2 class="h2">Four layers. Each one makes the next more expensive.</h2>
 <div class="g4">
 <sc-for list="{{ pieces }}" as="p" hint-placeholder-count="4">
-<div class="card" style="gap: 8px"><div class="sm">Instead of {{ p.was }}</div><h3 class="h3" style="font-weight: 300; font-size: 34px; letter-spacing: -0.035em">{{ p.name }}</h3><p style="margin: 0; font-size: 16px">{{ p.text }}</p></div>
+<div class="card" style="gap: 8px"><div class="sm wasl">Instead of {{ p.was }}</div><h3 class="h3" style="font-weight: 300; font-size: 34px; letter-spacing: -0.035em">{{ p.name }}</h3><p style="margin: 0; font-size: 16px">{{ p.text }}</p></div>
 </sc-for>
 </div>
 <div class="mist" style="gap: 20px">
 <div><h3 class="h3">How SEAL makes money</h3><div class="sm">Four revenue lines, one network. 2035 numbers.</div></div>
 <div class="g4">
 <sc-for list="{{ payers }}" as="p" hint-placeholder-count="4">
-<div class="card" style="gap: 6px; padding: 18px"><div class="sm">{{ p.who }}</div><div style="font-weight: 600; font-size: 19px; line-height: 1.2">{{ p.price }}</div><div class="sm">{{ p.note }}</div><div style="margin-top: auto; padding-top: 10px; display: flex; flex-direction: column; gap: 6px"><span style="height: 8px; border-radius: 4px; background: #E6EEE8; overflow: hidden; overflow: clip"><span style="display: block; height: 100%; width: {{ p.m }}; background: #0C362C; border-radius: 4px"></span></span><span style="font-size: 14px"><b style="font-weight: 600">{{ p.m }}</b> gross margin</span></div></div>
+<div class="card" style="gap: 6px; padding: 18px"><div class="sm">{{ p.who }}</div><div class="prl" style="font-weight: 600; font-size: 19px; line-height: 1.2">{{ p.price }}</div><div class="sm">{{ p.note }}</div><div style="margin-top: auto; padding-top: 10px; display: flex; flex-direction: column; gap: 6px"><span style="height: 8px; border-radius: 4px; background: #E6EEE8; overflow: hidden; overflow: clip"><span style="display: block; height: 100%; width: {{ p.m }}; background: #0C362C; border-radius: 4px"></span></span><span style="font-size: 14px"><b style="font-weight: 600">{{ p.m }}</b> gross margin</span></div></div>
 </sc-for>
 </div>
 <div style="display: flex; flex-direction: column; gap: 12px">
@@ -674,8 +677,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=5"></script>
-<script src="assets/dc.js?v=5"></script>
+<script src="assets/preact.min.js?v=6"></script>
+<script src="assets/dc.js?v=6"></script>
 <script>
 class Component extends DCLogic {
   handles() {
@@ -920,7 +923,7 @@ class Component extends DCLogic {
     const wv = typeof st.wv === 'number' ? st.wv : 3;
     const waves = [
       { era: '1990s', name: 'Internet', asset: 'The company network', layer: 'Firewall and antivirus', text: 'Companies connected their networks to the internet. Within a few years, none operated without a firewall.' },
-      { era: '2000s', name: 'Online commerce', asset: 'Payments', layer: 'Anti-fraud', text: 'Money started moving by card and by link. Anti-fraud became a fixed cost for anyone who sells.' },
+      { era: '2000s', name: 'E-commerce', asset: 'Payments', layer: 'Anti-fraud', text: 'Money started moving by card and by link. Anti-fraud became a fixed cost for anyone who sells.' },
       { era: '2010s', name: 'Cloud', asset: 'The data', layer: 'Cloud security', text: 'Data left the building. Protecting the cloud became an industry of its own.' },
       { era: '2020s', name: 'AI', asset: 'The model', layer: 'SEAL, since 2031', text: 'Company knowledge became a model that answers over an API. Whoever can ask can copy, and that is where we come in.' }
     ];
@@ -1008,9 +1011,9 @@ class Component extends DCLogic {
       { was: 'banning', name: 'Charge', text: 'Distillation license: whoever wants to learn pays, and SEAL settles.' }
     ];
     vals.payers = [
-      { who: 'Companies with their own model', price: '$5 per million calls', note: '$69M in revenue', m: '72%' },
+      { who: 'Model owners', price: '$5 per million calls', note: '$69M in revenue', m: '72%' },
       { who: 'Insurers and legal', price: '$82K per report', note: '97 reports, $8M', m: '55%' },
-      { who: 'Funds and banks', price: '$25K per due diligence', note: '320 seals, $8M', m: '76%' },
+      { who: 'Funds and banks', price: '$25K per diligence', note: '320 seals, $8M', m: '76%' },
       { who: 'Distillation licensors', price: '10% of the licensed value', note: '$9M on $90M', m: '90%' }
     ];
     const mm = typeof st.mm === 'number' ? st.mm : 6;
