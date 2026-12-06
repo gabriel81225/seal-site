@@ -6,6 +6,7 @@
 <title>SEAL: a rede antifraude dos modelos de IA</title>
 <meta name="description" content="A SEAL percebe quando alguém tenta copiar um modelo de IA por perguntas, estraga o que o copiador leva e prova o que aconteceu.">
 <meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <meta name="theme-color" content="#082620">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SEAL: a rede antifraude dos modelos de IA">
@@ -17,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html{scroll-behavior:smooth}
 body{margin:0;background:#F6F8F5}
 a{color:inherit}a:hover{color:#B5450C}
@@ -61,17 +63,18 @@ details[open] .pm{transform:rotate(45deg)}
 .sd .growx{transform-origin:left;animation:growx linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
 }
 @media(prefers-reduced-motion:reduce){.w,.fadein,.dot,.barin,.pulse,.marq,.sweep,.stamp{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
-@media(max-width:960px){.g3,.g5,.split,.cam{grid-template-columns:minmax(0,1fr)}.stick{position:static}.navl{display:none!important}.navm{display:inline-flex}}
-@media(max-width:640px){.g2{grid-template-columns:minmax(0,1fr)}.hbtn{display:none!important}}
+@media(max-width:960px){.g3,.g5,.split,.cam{grid-template-columns:minmax(0,1fr)}.split{gap:32px}.cam{gap:26px}.stick{position:static}.navl{display:none!important}.navm{display:inline-flex}.sd .rv,.sd .growx{animation:none}}
+.sl{font-size:13px;color:#A9C9BD;line-height:1.3}
+@media(max-width:640px){.g2{grid-template-columns:minmax(0,1fr)}.hbtn{display:none!important}.sl{min-height:34px}}
 </style>
 </head>
 <body>
 <div id="dc-root" style="display: contents"></div>
 <noscript><p style="font-family: system-ui, sans-serif; padding: 40px">Este site precisa de JavaScript ativado.</p></noscript>
 <template id="dc-tpl">
-<div id="topo" ref="{{ refRoot }}" class="{{ rootCls }}" style="font-family: 'Host Grotesk', system-ui, sans-serif; color: #121614; background: #F6F8F5; line-height: 1.5; font-size: 18px; overflow-x: clip">
+<div id="topo" ref="{{ refRoot }}" class="{{ rootCls }}" style="font-family: 'Host Grotesk', system-ui, sans-serif; color: #121614; background: #F6F8F5; line-height: 1.5; font-size: 18px; overflow-x: hidden; overflow-x: clip">
 
-<header class="top" style="background: rgba(8, 38, 32, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #F6F8F5">
+<header class="top" style="background: rgba(8, 38, 32, 0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #F6F8F5">
 <div style="max-width: 1200px; margin: 0 auto; padding: 10px clamp(20px, 5vw, 56px); display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="#topo" aria-label="SEAL, voltar ao topo" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #F6F8F5; min-height: 44px">
 <svg width="30" height="30" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #F6F8F5"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #F6F8F5"></path></g></svg>
@@ -91,7 +94,7 @@ details[open] .pm{transform:rotate(45deg)}
 <div class="prog" aria-hidden="true"></div>
 </header>
 
-<div style="position: relative; overflow: clip; color: #F6F8F5; background: radial-gradient(1100px 760px at 80% 34%, #17584A 0%, #0C362C 52%, #082620 100%)">
+<div style="position: relative; overflow: hidden; overflow: clip; color: #F6F8F5; background: radial-gradient(1100px 760px at 80% 34%, #17584A 0%, #0C362C 52%, #082620 100%)">
 
 <canvas id="cv1" ref="{{ refCv1 }}" aria-hidden="true" style="position: absolute; right: -200px; top: -90px; width: 980px; height: 980px; opacity: 0.55; pointer-events: none"></canvas>
 
@@ -109,7 +112,7 @@ details[open] .pm{transform:rotate(45deg)}
 </div>
 
 <div style="display: flex; flex-direction: column; gap: 12px">
-<div id="hero-card" ref="{{ refHero }}" style="background: rgba(8, 38, 32, 0.78); border: 1px solid rgba(143, 211, 191, 0.28); border-radius: 24px; padding: clamp(16px, 2.4vw, 26px); backdrop-filter: blur(8px); display: flex; flex-direction: column; gap: 22px">
+<div id="hero-card" ref="{{ refHero }}" style="background: rgba(8, 38, 32, 0.78); border: 1px solid rgba(143, 211, 191, 0.28); border-radius: 24px; padding: clamp(16px, 2.4vw, 26px); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); display: flex; flex-direction: column; gap: 22px">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
 <span style="font-size: 15px; color: #CFE5DC">Veja um ataque de cópia</span>
 <button type="button" role="switch" aria-checked="{{ sealOn }}" onClick="{{ toggleSeal }}" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 16px; border-radius: 999px; border: 1px solid rgba(207, 229, 220, 0.4); background: transparent; color: #F6F8F5; font-size: 15px; font-weight: 600">Proteção SEAL<span aria-hidden="true" style="width: 44px; height: 26px; border-radius: 13px; padding: 3px; box-sizing: border-box; background: {{ swTrack }}; transition: background 0.25s ease"><span style="display: block; width: 20px; height: 20px; border-radius: 50%; background: #FFFFFF; transform: translateX({{ swKnob }}); transition: transform 0.25s ease"></span></span></button>
@@ -130,15 +133,15 @@ details[open] .pm{transform:rotate(45deg)}
 <span class="dot" style="position: absolute; left: 90%; top: 32px; width: 12px; height: 12px; border-radius: 50%; background: {{ dotColor }}; transition: background 0.5s ease; animation-delay: -2s"></span>
 </div>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
-<div style="position: relative; width: 96px; height: 96px; border-radius: 50%; border: 2px solid rgba(207, 229, 220, 0.55); box-sizing: border-box; overflow: clip"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: {{ cloneH }}; background: {{ cloneColor }}; transition: height 1.3s ease, background 0.5s ease"></div></div>
+<div style="position: relative; width: 96px; height: 96px; border-radius: 50%; border: 2px solid rgba(207, 229, 220, 0.55); box-sizing: border-box; overflow: hidden; overflow: clip"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: {{ cloneH }}; background: {{ cloneColor }}; transition: height 1.3s ease, background 0.5s ease"></div></div>
 <div style="font-size: 14px; color: #CFE5DC">Clone</div>
 </div>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
-<div><div style="font-size: 13px; color: #A9C9BD">Perguntas feitas</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{ simQ }}</div></div>
-<div><div style="font-size: 13px; color: #A9C9BD">O clone aprendeu</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: {{ pctColor }}; transition: color 0.5s ease">{{ clonePct }}</div></div>
-<div><div style="font-size: 13px; color: #A9C9BD">Custo de copiar</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{ atkCost }}</div><div style="font-size: 12px; color: #A9C9BD">treinar custa 100</div></div>
+<div><div class="sl">Perguntas feitas</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{ simQ }}</div></div>
+<div><div class="sl">O clone aprendeu</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: {{ pctColor }}; transition: color 0.5s ease">{{ clonePct }}</div></div>
+<div><div class="sl">Custo de copiar</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{ atkCost }}</div><div style="font-size: 12px; color: #A9C9BD">treinar custa 100</div></div>
 </div>
 
 <p aria-live="polite" style="margin: 0; min-height: 54px; font-size: 18px; font-weight: 500; line-height: 1.35">{{ simMsg }}</p>
@@ -160,7 +163,7 @@ details[open] .pm{transform:rotate(45deg)}
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px clamp(20px, 5vw, 56px); display: flex; align-items: center; gap: 12px 36px; flex-wrap: wrap">
 <div style="display: flex; align-items: center; gap: 12px; font-size: 15px; color: #CFE5DC"><span class="pulse" aria-hidden="true"></span>Rede ao vivo</div>
 <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span id="live" ref="{{ refLive }}" style="display: inline-block; min-width: 9.6ch; font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums"></span><span style="font-size: 15px; color: #A9C9BD">chamadas pontuadas hoje</span></div>
-<div class="tick" aria-hidden="true" style="flex: 1 1 320px; min-width: 0; overflow: clip; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)">
+<div class="tick" aria-hidden="true" style="flex: 1 1 320px; min-width: 0; overflow: hidden; overflow: clip; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)">
 <div class="marq" style="display: flex; gap: 10px; width: max-content">
 <sc-for list="{{ feed }}" as="f" hint-placeholder-count="0">
 <span style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border-radius: 999px; border: 1px solid {{ f.bd }}; font-size: 14px; white-space: nowrap; color: #CFE5DC"><span style="font-variant-numeric: tabular-nums; font-weight: 600; color: {{ f.fg }}">{{ f.score }}</span>{{ f.who }}</span>
@@ -219,7 +222,7 @@ details[open] .pm{transform:rotate(45deg)}
 </svg>
 </div>
 <label style="display: flex; flex-direction: column; gap: 4px; font-size: 17px; font-weight: 500">
-<span style="display: flex; justify-content: space-between; gap: 12px"><span>Arraste para ligar provedores à rede</span><span style="font-variant-numeric: tabular-nums">{{ n }} de 6</span></span>
+<span style="display: flex; justify-content: space-between; gap: 12px"><span>Arraste para ligar provedores à rede</span><span style="font-variant-numeric: tabular-nums; white-space: nowrap">{{ n }} de 6</span></span>
 <input type="range" min="1" max="6" step="1" value="{{ n }}" onChange="{{ setN }}" style="width: 100%; height: 44px; margin: 0; accent-color: #0C362C">
 </label>
 </div>
@@ -268,7 +271,7 @@ details[open] .pm{transform:rotate(45deg)}
 </div>
 </sc-if>
 <sc-if value="{{ is2 }}" hint-placeholder-val="{{ false }}">
-<div class="fadein" style="background: #FBFCFA; border-radius: 6px; transform: rotate(-1.2deg); box-shadow: 0 30px 50px -30px rgba(12, 54, 44, 0.55); font-family: 'Newsreader', Georgia, serif; overflow: clip">
+<div class="fadein" style="background: #FBFCFA; border-radius: 6px; transform: rotate(-1.2deg); box-shadow: 0 30px 50px -30px rgba(12, 54, 44, 0.55); font-family: 'Newsreader', Georgia, serif; overflow: hidden; overflow: clip">
 <div style="height: 10px; background: repeating-linear-gradient(90deg, #0C362C 0 1px, transparent 1px 5px)"></div>
 <div style="padding: clamp(18px, 2.4vw, 30px); display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><div><div style="font-size: 28px; line-height: 1.05; letter-spacing: -0.015em">Laudo de procedência</div><div style="font-size: 15px; color: #46524D">nº 0412 de 2035</div></div><svg class="stamp" width="48" height="48" viewBox="-2 -2 36 36" role="img" aria-label="Selo SEAL"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #D9540F"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #D9540F"></path></g></svg></div>
@@ -375,7 +378,7 @@ details[open] .pm{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="contato" style="position: relative; overflow: clip; color: #F6F8F5; background: radial-gradient(900px 600px at 85% 60%, #17584A 0%, #0C362C 55%, #082620 100%)">
+<section id="contato" style="position: relative; overflow: hidden; overflow: clip; color: #F6F8F5; background: radial-gradient(900px 600px at 85% 60%, #17584A 0%, #0C362C 55%, #082620 100%)">
 <canvas id="cv2" ref="{{ refCv2 }}" aria-hidden="true" style="position: absolute; right: -240px; bottom: -340px; width: 860px; height: 860px; opacity: 0.55; pointer-events: none"></canvas>
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: clamp(72px, 11vw, 144px) clamp(20px, 5vw, 56px); display: flex; flex-direction: column; gap: 26px; align-items: flex-start">
 <h2 class="rv" style="margin: 0; font-weight: 400; font-size: clamp(38px, 5.4vw, 76px); line-height: 1; letter-spacing: -0.04em; max-width: 900px">Descubra quem está aprendendo com o seu modelo.</h2>
@@ -423,8 +426,8 @@ details[open] .pm{transform:rotate(45deg)}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=3"></script>
-<script src="assets/dc.js?v=3"></script>
+<script src="assets/preact.min.js?v=4"></script>
+<script src="assets/dc.js?v=4"></script>
 <script>
 class Component extends DCLogic {
   drawSeal(cv, t, px, py) {
@@ -597,9 +600,12 @@ class Component extends DCLogic {
     const root = this.node('root', 'topo');
     const sd = !!root && !!this.findScroller(root);
     const cur = !!(this.state && this.state.sd);
-    if (sd !== cur) this.setState({ sd: sd });
+    const narrow = !!(window.matchMedia && window.matchMedia('(max-width: 960px)').matches);
+    const curN = !!(this.state && this.state.narrow);
+    if (sd !== cur || narrow !== curN) this.setState({ sd: sd, narrow: narrow });
   }
   track() {
+    if (this.state && this.state.narrow) return;
     const vh = window.innerHeight || 800;
     let best = -1;
     let dist = Infinity;
@@ -828,10 +834,14 @@ class Component extends DCLogic {
     // how it works: four steps, driven by scroll or by click
     for (let i = 0; i < 4; i++) {
       vals['is' + i] = i === cam;
-      vals['camOp' + i] = i === cam ? 1 : 0.36;
+      vals['camOp' + i] = st.narrow || i === cam ? 1 : 0.36;
       vals['goCam' + i] = () => {
         this._camManual = true;
-        if (this.state && this.state.sd) {
+        if (this.state && this.state.narrow) {
+          this.setState({ cam: i });
+          const panel = this.node('steps', 'steps');
+          if (panel && panel.scrollIntoView) panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else if (this.state && this.state.sd) {
           const el = this.node('cam' + i, 'cam-' + i);
           if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
         } else {
@@ -839,7 +849,7 @@ class Component extends DCLogic {
         }
       };
     }
-    vals.camMinH = sd ? '360px' : '0px';
+    vals.camMinH = sd && !st.narrow ? '360px' : '0px';
     vals.rootCls = sd ? 'sd' : '';
 
     const theater = !!st.theater;

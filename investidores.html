@@ -6,6 +6,7 @@
 <title>SEAL: aos nossos investidores</title>
 <meta name="description" content="Tese, mercado, conta e rodada da SEAL, a rede antifraude dos modelos de IA.">
 <meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <meta name="theme-color" content="#082620">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SEAL: aos nossos investidores">
@@ -17,13 +18,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html{scroll-behavior:smooth}
 body{margin:0;background:#F6F8F5}
 a{color:inherit}a:hover{color:#B5450C}
 button{font:inherit;cursor:pointer;color:inherit}
 :focus-visible{outline:2px solid #F26B1D;outline-offset:3px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
-.top{position:sticky;top:0;z-index:40;background:rgba(8,38,32,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#F6F8F5}
+.top{position:sticky;top:0;z-index:40;background:rgba(8,38,32,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#F6F8F5}
 .prog{height:2px;background:#F26B1D;transform-origin:left;transform:scaleX(0)}
 .tab{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(207,229,220,.35);background:transparent;color:#CFE5DC;font-size:15px;font-weight:500;white-space:nowrap}
 .tab[aria-pressed="true"]{background:#F6F8F5;border-color:#F6F8F5;color:#0C362C}
@@ -72,14 +74,14 @@ button{font:inherit;cursor:pointer;color:inherit}
 .art .lede{font-size:clamp(24px,2.6vw,30px);line-height:1.32;letter-spacing:-.01em}
 .art .pq{margin:10px 0;padding:4px 0 4px 22px;border-left:3px solid #F26B1D;font-size:clamp(24px,2.8vw,32px);line-height:1.22;letter-spacing:-.015em}
 .art .close{margin-top:14px;font-family:'Host Grotesk',system-ui,sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,42px);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
-.gate{position:relative;overflow:clip;color:#F6F8F5;background:radial-gradient(1000px 700px at 50% 34%,#17584A 0%,#0C362C 55%,#082620 100%);min-height:min(calc(100vh - 66px),900px);display:flex;align-items:center;justify-content:center}
+.gate{position:relative;overflow:hidden;overflow:clip;color:#F6F8F5;background:radial-gradient(1000px 700px at 50% 34%,#17584A 0%,#0C362C 55%,#082620 100%);min-height:min(calc(100vh - 66px),900px);display:flex;align-items:center;justify-content:center}
 .gatec{position:relative;width:100%;max-width:780px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:clamp(32px,5vw,60px) 0}
 .gateg{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 14px;margin:12px 0 6px}
 .gf{position:relative;display:flex;flex-direction:column;gap:10px;text-align:left;padding:10px;border-radius:20px;border:1.5px solid rgba(143,211,191,.3);background:rgba(8,38,32,.66);color:#F6F8F5;min-width:0;transition:border-color .2s ease,background .2s ease,transform .15s ease}
 .gf:hover{border-color:#8FD3BF}
 .gf:active{transform:scale(.98)}
 .gf[aria-pressed="true"]{border-color:#F26B1D;background:rgba(242,107,29,.16)}
-.gplate{position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:2.2/1;min-height:0;border-radius:12px;overflow:clip;box-sizing:border-box}
+.gplate{position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:2.2/1;min-height:0;border-radius:12px;overflow:hidden;overflow:clip;box-sizing:border-box}
 .gplate>img{position:absolute;display:block}
 .gplate.contain>img{left:12%;top:16%;width:76%;height:68%;object-fit:contain}
 .gplate.tall>img{left:8%;top:6%;width:84%;height:88%}
@@ -96,7 +98,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .fbar{display:inline-flex;align-items:center;gap:10px;padding:4px 5px 4px 14px;border-radius:999px;border:1px solid rgba(143,211,191,.4);font-size:15px;color:#F6F8F5}
 .fbar button{min-height:36px;padding:0 14px;border-radius:999px;border:0;background:#F6F8F5;color:#0C362C;font-size:14px;font-weight:600}
 .mtg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:26px;align-items:stretch}
-.mtbox{position:relative;border-radius:18px;overflow:clip;background:#0C362C;aspect-ratio:520/360;align-self:start}
+.mtbox{position:relative;border-radius:18px;overflow:hidden;overflow:clip;background:#0C362C;aspect-ratio:520/360;align-self:start}
 .mtbox>svg{display:block;width:100%;height:100%}
 .trail{animation:march 1.8s linear infinite}
 .mtb{position:absolute;transform:translate(-18px,-50%);display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;color:#F6F8F5;font-weight:600;font-size:15px}
@@ -116,6 +118,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 .fyc{position:absolute;left:27%;right:27%;top:30%;bottom:30%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;font-size:14px;line-height:1.3;color:#46524D}
 .fynx{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(143,211,191,.45);background:transparent;color:#F6F8F5;font-size:15px}
 .fynx b{font-weight:600}
+.fyg{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+.swipe{display:none;font-size:14px;color:#46524D}
 .wave{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:16px;border-radius:18px;border:1px solid #C9D3CC;background:#FFFFFF;min-width:0;transition:background .3s ease,color .3s ease,border-color .3s ease}
 .wave .we{font-size:14px;opacity:.75}
 .wave .wn{font-weight:300;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.035em;line-height:1.05;margin-bottom:10px}
@@ -134,8 +138,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 @supports (animation-timeline:scroll()){.sd .prog{animation:growx linear both;animation-timeline:scroll(root block)}}
 @media(prefers-reduced-motion:reduce){.fade,.ring,.pulse,.gok,.half1,.half2,.trail,.orbit{animation:none}html{scroll-behavior:auto}}
 @media(max-width:1040px){.lay{grid-template-columns:minmax(0,1fr)}.rail{display:none}}
-@media(max-width:860px){.mtg{grid-template-columns:minmax(0,1fr)}.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.hidem{display:none!important}}
-@media(max-width:700px){.gateg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}}
+@media(max-width:860px){.mtg,.fyg{grid-template-columns:minmax(0,1fr)}.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.hidem{display:none!important}}
+@media(max-width:700px){.gateg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.swipe{display:block}.fy{max-width:340px}.fyn{width:104px;font-size:13px}.fyn i{width:44px;height:44px}.fyc{font-size:13px}}
 @media(max-width:600px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:8px}}
 </style>
 </head>
@@ -198,7 +202,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 <sc-if value="{{ isTese }}" hint-placeholder-val="{{ false }}">
 <div>
 
-<div style="position: relative; overflow: clip; color: #F6F8F5; background: radial-gradient(1100px 760px at 82% 40%, #17584A 0%, #0C362C 52%, #082620 100%)">
+<div style="position: relative; overflow: hidden; overflow: clip; color: #F6F8F5; background: radial-gradient(1100px 760px at 82% 40%, #17584A 0%, #0C362C 52%, #082620 100%)">
 <canvas id="cvi" aria-hidden="true" style="position: absolute; right: -220px; top: -140px; width: 900px; height: 900px; opacity: 0.55; pointer-events: none"></canvas>
 <div class="wrap" style="position: relative; padding-top: clamp(48px, 7vw, 96px); padding-bottom: clamp(40px, 6vw, 72px); display: flex; flex-direction: column; gap: 26px">
 <div style="display: flex; align-items: center; gap: 10px 18px; flex-wrap: wrap; font-size: 16px; color: #CFE5DC"><span class="fbar"><span class="pulse" aria-hidden="true"></span>{{ fundLine }}<button type="button" onClick="{{ fundSwap }}">Trocar</button></span><span>Carta de dezembro de 2035</span></div>
@@ -303,7 +307,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 <div class="card" style="gap: 18px">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><h3 class="h3">O efeito de rede</h3><span class="sm">Cada provedor novo melhora a defesa de todos. Toque em uma etapa.</span></div>
-<div class="mtg" style="grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center">
+<div class="mtg fyg">
 <div class="fy">
 <svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="140" style="fill: none; stroke: #E6EEE8; stroke-width: 24"></circle><path d="M200.0 60.0A140 140 0 0 1 333.1 156.7" style="fill: none; stroke: {{ fa0 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M294.6 96.8L283.9 73.2L270.6 93.3Z" style="fill: {{ fa0 }}; transition: fill 0.4s ease"></path><path d="M333.1 156.7A140 140 0 0 1 282.3 313.3" style="fill: none; stroke: {{ fa1 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M327.4 258.1L346.5 240.6L323.3 234.2Z" style="fill: {{ fa1 }}; transition: fill 0.4s ease"></path><path d="M282.3 313.3A140 140 0 0 1 117.7 313.3" style="fill: none; stroke: {{ fa2 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M184.2 339.1L206.6 351.9L205.6 327.9Z" style="fill: {{ fa2 }}; transition: fill 0.4s ease"></path><path d="M117.7 313.3A140 140 0 0 1 66.9 156.7" style="fill: none; stroke: {{ fa3 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M62.8 227.9L57.6 253.2L80.1 244.8Z" style="fill: {{ fa3 }}; transition: fill 0.4s ease"></path><path d="M66.9 156.7A140 140 0 0 1 200.0 60.0" style="fill: none; stroke: {{ fa4 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M131.1 78.2L105.4 81.0L120.3 99.8Z" style="fill: {{ fa4 }}; transition: fill 0.4s ease"></path><g class="orbit"><circle cx="200" cy="60" r="5" style="fill: #F26B1D"></circle><circle cx="200" cy="60" r="11" style="fill: #F26B1D; opacity: 0.25"></circle></g></svg>
 <div class="fyc"><svg width="44" height="44" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #0C362C"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #0C362C"></path></g></svg><span>A cada volta, copiar fica <b style="color: #121614">mais caro</b>.</span></div>
@@ -395,7 +399,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div><h3 class="h3">Como a SEAL ganha dinheiro</h3><div class="sm">Quatro fontes de receita, uma rede só. Números de 2035.</div></div>
 <div class="g4">
 <sc-for list="{{ payers }}" as="p" hint-placeholder-count="4">
-<div class="card" style="gap: 6px; padding: 18px"><div class="sm">{{ p.who }}</div><div style="font-weight: 600; font-size: 19px; line-height: 1.2">{{ p.price }}</div><div class="sm">{{ p.note }}</div><div style="margin-top: auto; padding-top: 10px; display: flex; flex-direction: column; gap: 6px"><span style="height: 8px; border-radius: 4px; background: #E6EEE8; overflow: clip"><span style="display: block; height: 100%; width: {{ p.m }}; background: #0C362C; border-radius: 4px"></span></span><span style="font-size: 14px"><b style="font-weight: 600">{{ p.m }}</b> de margem bruta</span></div></div>
+<div class="card" style="gap: 6px; padding: 18px"><div class="sm">{{ p.who }}</div><div style="font-weight: 600; font-size: 19px; line-height: 1.2">{{ p.price }}</div><div class="sm">{{ p.note }}</div><div style="margin-top: auto; padding-top: 10px; display: flex; flex-direction: column; gap: 6px"><span style="height: 8px; border-radius: 4px; background: #E6EEE8; overflow: hidden; overflow: clip"><span style="display: block; height: 100%; width: {{ p.m }}; background: #0C362C; border-radius: 4px"></span></span><span style="font-size: 14px"><b style="font-weight: 600">{{ p.m }}</b> de margem bruta</span></div></div>
 </sc-for>
 </div>
 <div style="display: flex; flex-direction: column; gap: 12px">
@@ -426,7 +430,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div class="card">
 <div><h3 class="h3">A empresa em 2035</h3><div class="sm">em US$ milhões por ano</div></div>
 <sc-for list="{{ pnl }}" as="b" hint-placeholder-count="6">
-<div style="display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr) 30px; gap: 10px; align-items: center; font-size: 16px"><span style="font-weight: {{ b.w }}">{{ b.l }}</span><span style="height: 16px; border-radius: 8px; background: #EEF2EE; overflow: clip"><span style="display: block; height: 100%; width: {{ b.wd }}; background: {{ b.bg }}; border-radius: 8px"></span></span><span style="text-align: right; font-variant-numeric: tabular-nums; font-weight: {{ b.w }}">{{ b.v }}</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr) 30px; gap: 10px; align-items: center; font-size: 16px"><span style="font-weight: {{ b.w }}">{{ b.l }}</span><span style="height: 16px; border-radius: 8px; background: #EEF2EE; overflow: hidden; overflow: clip"><span style="display: block; height: 100%; width: {{ b.wd }}; background: {{ b.bg }}; border-radius: 8px"></span></span><span style="text-align: right; font-variant-numeric: tabular-nums; font-weight: {{ b.w }}">{{ b.v }}</span></div>
 </sc-for>
 <p class="note" style="margin-top: auto">Meta de 2038: margem bruta de 76% e EBITDA de 24%.</p>
 </div>
@@ -444,6 +448,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 <section id="s-concorrencia" class="sec">
 <p class="lab"><b>07</b>Concorrência</p>
 <h2 class="h2">Quem olha um provedor só não consegue ver a grade.</h2>
+<p class="swipe" style="margin: 0 0 -6px">Arraste a tabela para o lado para ver todas as colunas.</p>
 <div class="card" style="overflow-x: auto; gap: 0">
 <div class="trow" style="font-size: 14px; color: #46524D; line-height: 1.25; align-items: end"><span></span><span>Vê entre provedores</span><span>Não lê conteúdo</span><span>Estraga a cópia</span><span>Prova aceita por terceiros</span><span>Recebe na licença</span></div>
 <sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
@@ -534,7 +539,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div aria-live="polite" class="g2" style="align-items: center; margin-top: 8px">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; align-items: baseline; gap: 12px"><span class="sm">NPS</span><span class="big" style="font-size: 88px">{{ nps }}</span></div>
-<div style="display: flex; height: 22px; border-radius: 11px; overflow: clip"><span style="width: {{ fbD }}; background: #D9540F; transition: width 0.6s ease"></span><span style="width: {{ fbN }}; background: #C9D3CC; transition: width 0.6s ease"></span><span style="flex: 1; background: #0C362C"></span></div>
+<div style="display: flex; height: 22px; border-radius: 11px; overflow: hidden; overflow: clip"><span style="width: {{ fbD }}; background: #D9540F; transition: width 0.6s ease"></span><span style="width: {{ fbN }}; background: #C9D3CC; transition: width 0.6s ease"></span><span style="flex: 1; background: #0C362C"></span></div>
 <div style="display: flex; gap: 6px 18px; flex-wrap: wrap; font-size: 14px; color: #46524D"><span>Detratores {{ fbD }}</span><span>Neutros {{ fbN }}</span><span>Promotores {{ fbP }}</span></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px"><div class="sm">O que mais citam</div>
@@ -554,7 +559,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div class="card">
 <h3 class="h3">Uso dos recursos</h3>
 <sc-for list="{{ uses }}" as="s" hint-placeholder-count="4">
-<button type="button" aria-pressed="{{ s.on }}" onClick="{{ s.go }}" style="display: grid; grid-template-columns: minmax(0, 1fr) 48px; gap: 6px 12px; align-items: center; text-align: left; background: none; border: 0; padding: 6px 0; min-height: 52px; font-weight: {{ s.w }}"><span>{{ s.name }}</span><span style="text-align: right; font-variant-numeric: tabular-nums">{{ s.pct }}</span><span style="grid-column: 1 / -1; height: 10px; border-radius: 5px; background: #EEF2EE; overflow: clip"><span style="display: block; height: 100%; width: {{ s.pct }}; background: {{ s.bg }}; border-radius: 5px; transition: background 0.3s ease"></span></span></button>
+<button type="button" aria-pressed="{{ s.on }}" onClick="{{ s.go }}" style="display: grid; grid-template-columns: minmax(0, 1fr) 48px; gap: 6px 12px; align-items: center; text-align: left; background: none; border: 0; padding: 6px 0; min-height: 52px; font-weight: {{ s.w }}"><span>{{ s.name }}</span><span style="text-align: right; font-variant-numeric: tabular-nums">{{ s.pct }}</span><span style="grid-column: 1 / -1; height: 10px; border-radius: 5px; background: #EEF2EE; overflow: hidden; overflow: clip"><span style="display: block; height: 100%; width: {{ s.pct }}; background: {{ s.bg }}; border-radius: 5px; transition: background 0.3s ease"></span></span></button>
 </sc-for>
 </div>
 <div class="dark" style="justify-content: space-between" aria-live="polite">
@@ -669,8 +674,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=3"></script>
-<script src="assets/dc.js?v=3"></script>
+<script src="assets/preact.min.js?v=4"></script>
+<script src="assets/dc.js?v=4"></script>
 <script>
 class Component extends DCLogic {
   handles() {
