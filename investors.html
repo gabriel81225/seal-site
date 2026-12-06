@@ -18,7 +18,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <style>
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-width:none;-ms-overflow-style:none}
+*{scrollbar-width:none}
+*::-webkit-scrollbar{width:0;height:0;display:none}
 html{scroll-behavior:smooth}
 body{margin:0;background:#F6F8F5}
 a{color:inherit}a:hover{color:#B5450C}
@@ -677,8 +679,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=7"></script>
-<script src="assets/dc.js?v=7"></script>
+<script src="assets/preact.min.js?v=8"></script>
+<script src="assets/dc.js?v=8"></script>
 <script>
 class Component extends DCLogic {
   handles() {
