@@ -180,7 +180,7 @@ details[open] .pm{transform:rotate(45deg)}
 <p style="margin: 0; font-size: 20px; color: #46524D">Sound on.</p>
 </div>
 <div id="film" class="rv" style="position: relative; scroll-margin-top: 62px; {{ filmSt }}">
-<video id="filmv" controls="true" controlsList="nofullscreen" playsInline="true" preload="metadata" poster="assets/seal-filme-capa.jpg" src="assets/seal-filme.mp4" aria-label="SEAL brand film, 36 seconds" style="display: block; width: 100%; height: 100%; object-fit: contain; background: {{ filmBg }}"></video>
+<video id="filmv" controls="true" controlsList="nofullscreen" playsInline="true" preload="metadata" poster="assets/seal-filme-capa.jpg" src="assets/seal-film-en.mp4" aria-label="SEAL brand film, 36 seconds" style="display: block; width: 100%; height: 100%; object-fit: contain; background: {{ filmBg }}"></video>
 <button type="button" onClick="{{ filmBtn }}" style="position: absolute; top: 14px; right: 14px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(246, 248, 245, 0.5); background: rgba(8, 38, 32, 0.78); color: #F6F8F5; font-size: 15px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" style="fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"></path></svg>{{ filmLabel }}</button>
 </div>
 </section>
@@ -426,8 +426,8 @@ details[open] .pm{transform:rotate(45deg)}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=6"></script>
-<script src="assets/dc.js?v=6"></script>
+<script src="assets/preact.min.js?v=7"></script>
+<script src="assets/dc.js?v=7"></script>
 <script>
 class Component extends DCLogic {
   drawSeal(cv, t, px, py) {
