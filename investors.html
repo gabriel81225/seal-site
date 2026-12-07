@@ -71,10 +71,32 @@ button{font:inherit;cursor:pointer;color:inherit}
 .trow{display:grid;grid-template-columns:minmax(190px,1.7fr) repeat(5,minmax(84px,1fr));gap:10px;padding:12px;min-width:660px;font-size:16px;align-items:center;text-align:center}
 .trow>span:first-child{text-align:left}
 .art{font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:1.55;max-width:700px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+.sl{font-size:13px;color:#A9C9BD;line-height:1.3}
+.art{width:100%}
+.vfig{position:relative;overflow:hidden;width:100%;max-width:1040px;box-sizing:border-box;margin:14px auto;border-radius:24px;padding:clamp(18px,3vw,34px);color:#F6F8F5;background:radial-gradient(900px 600px at 78% 30%,#17584A 0%,#0C362C 55%,#082620 100%)}
+.stg{position:relative;--sth:clamp(230px,25vw,340px);--mx:20%;--cx:80%}
+.stg .an{position:absolute;top:calc(var(--sth) * 0.46);width:0;height:0;pointer-events:none}
+.stg .an.m{left:var(--mx)}
+.stg .an.c{left:var(--cx)}
+.slab{display:grid;grid-template-columns:calc(var(--mx) * 2) minmax(0,1fr) calc((100% - var(--cx)) * 2);font-size:14px;color:#CFE5DC;text-align:center;margin-top:12px}
+.slab small{display:block;font-size:13px;color:#A9C9BD}
+.valve{position:absolute;left:var(--vx,50%);top:calc(var(--sth) * 0.54 - 56px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;width:max-content;max-width:224px}
+.vsw{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 10px 0 22px;border-radius:999px;border:1px solid rgba(143,211,191,.55);background:rgba(8,38,32,.86);color:#F6F8F5;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s ease,transform .2s ease}
+.vsw:hover{border-color:#F6F8F5;transform:scale(1.03)}
+.vsw:focus-visible{outline:2px solid #F6F8F5;outline-offset:3px}
+.vsw.vp{animation:vring 1.9s ease-out infinite}
+@keyframes vring{0%{box-shadow:0 0 0 0 rgba(242,107,29,.6)}100%{box-shadow:0 0 0 18px rgba(242,107,29,0)}}
+.hstat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px 56px;align-items:start;border-top:1px solid rgba(143,211,191,.2);padding-top:22px}
+@media(max-width:960px){.stg{--mx:29%;--cx:80%}.valve{position:static;transform:none;width:auto;max-width:none;margin-top:14px}.hstat{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.vsw.vp{animation:none}}
 .art h3{margin:22px 0 0;font-family:'Host Grotesk',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:-.02em;line-height:1.2}
 .art p{margin:0}
 .art .lede{font-size:clamp(24px,2.6vw,30px);line-height:1.32;letter-spacing:-.01em}
 .art .pq{margin:10px 0;padding:4px 0 4px 22px;border-left:3px solid #F26B1D;font-size:clamp(24px,2.8vw,32px);line-height:1.22;letter-spacing:-.015em}
+.art .cq{margin:12px 0 2px;padding:24px 0 22px;border-top:1px solid #C9D3CC;border-bottom:1px solid #C9D3CC;display:flex;flex-direction:column;gap:12px}
+.art .cq p{font-size:clamp(26px,3.1vw,36px);line-height:1.16;letter-spacing:-.015em;text-wrap:balance}
+.art .cq footer{font-family:'Host Grotesk',system-ui,sans-serif;font-size:15px;line-height:1.4;color:#46524D}
+.art .cq cite{font-style:italic}
 .art .close{margin-top:14px;font-family:'Host Grotesk',system-ui,sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,42px);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
 .gate{position:relative;overflow:hidden;overflow:clip;color:#F6F8F5;background:radial-gradient(1000px 700px at 50% 34%,#17584A 0%,#0C362C 55%,#082620 100%);min-height:min(calc(100vh - 66px),900px);display:flex;align-items:center;justify-content:center}
 .gatec{position:relative;width:100%;max-width:780px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:clamp(32px,5vw,60px) 0}
@@ -634,10 +656,46 @@ button{font:inherit;cursor:pointer;color:inherit}
 </div>
 </div>
 <div class="wrap" style="padding-top: clamp(40px, 6vw, 80px); padding-bottom: clamp(56px, 8vw, 104px)">
+<div style="display: flex; flex-direction: column; gap: 22px">
 <article class="art">
 <p class="lede">When we think of corporate theft, we picture a movie scene: the cracked safe, the alarm, the gold that vanished. The crime is obvious because it leaves a hole in the wall.</p>
 <p>Now picture a glass vault. Anyone can pay a few cents to look at the gold inside. And whoever looks long enough walks out with a perfect replica in their pocket. The original stays in place. Nothing is missing. No alarm goes off.</p>
 <p>That is how AI models started being stolen. A model takes years to train and answers anyone who pays per question. Every answer teaches a little. With enough questions, a competitor trains a clone for a fraction of the cost.</p>
+</article>
+<figure class="vfig" style="display: {{ figDisp }}">
+<canvas id="glv" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none"></canvas>
+<div style="position: relative; display: flex; flex-direction: column; gap: 22px">
+<div class="stg">
+<div id="st3" aria-hidden="true" style="height: var(--sth); touch-action: pan-y; cursor: grab"></div>
+<span class="an m" aria-hidden="true"></span><span class="an c" aria-hidden="true"></span>
+<div class="slab" aria-hidden="true"><span>Your model, in a glass vault<small>{{ dragHint }}</small></span><span></span><span>The clone<small>{{ cloneNote }}</small></span></div>
+<div class="valve">
+<span aria-hidden="true" style="font-size: 13px; color: {{ pipeColor }}; transition: color 0.5s ease">{{ pipeLabel }}</span>
+<button type="button" role="switch" aria-checked="{{ sealOn }}" onClick="{{ toggleSeal }}" class="{{ vswCls }}">SEAL protection<span aria-hidden="true" style="width: 52px; height: 30px; border-radius: 15px; padding: 3px; box-sizing: border-box; background: {{ swTrack }}; transition: background 0.25s ease"><span style="display: block; width: 24px; height: 24px; border-radius: 50%; background: #FFFFFF; transform: translateX({{ swKnob2 }}); transition: transform 0.25s ease"></span></span></button>
+<span style="font-size: 14px; color: #CFE5DC">{{ valveHint }}</span>
+</div>
+</div>
+<div class="hstat">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div><div class="sl">Questions asked</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{ simQ }}</div></div>
+<div><div class="sl">Clone has learned</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: {{ pctColor }}; transition: color 0.5s ease">{{ clonePct }}</div></div>
+<div><div class="sl">Cost to copy</div><div style="font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{ atkCost }}</div><div style="font-size: 12px; color: #A9C9BD">training costs 100</div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p aria-live="polite" style="margin: 0; min-height: 50px; font-size: 18px; font-weight: 500; line-height: 1.35">{{ simMsg }}</p>
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+<div style="height: 4px; border-radius: 2px; background: {{ pg0 }}; transition: background 0.4s ease"></div>
+<div style="height: 4px; border-radius: 2px; background: {{ pg1 }}; transition: background 0.4s ease"></div>
+<div style="height: 4px; border-radius: 2px; background: {{ pg2 }}; transition: background 0.4s ease"></div>
+<div style="height: 4px; border-radius: 2px; background: {{ pg3 }}; transition: background 0.4s ease"></div>
+<div style="height: 4px; border-radius: 2px; background: {{ pg4 }}; transition: background 0.4s ease"></div>
+</div>
+<div style="font-size: 13px; color: #A9C9BD">Illustrative simulation.</div>
+</div>
+</div>
+</div>
+</figure>
+<article class="art">
 <h3>February 2026</h3>
 <p>That month, 24 thousand fake accounts asked a single AI model 16 million questions in order to copy it. No password was stolen. No system was breached. The vault was made of glass, and nobody was counting who looked.</p>
 <h3>It wasn't security. It was fraud.</h3>
@@ -645,6 +703,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 <h3>Banks solved this decades ago</h3>
 <p>No bank catches a fraudster by looking only at its own book. It catches them because a third party sees every bank. In AI, that third party didn't exist. And it couldn't be born inside a lab, because nobody hands traffic to a competitor.</p>
 <p class="pq">The copier came in through six doors at once. Each doorman saw one customer.</p>
+<blockquote class="cq"><p>“What valuable company is nobody building?”</p><footer>Peter Thiel, co-founder of PayPal, in <cite>Zero to One</cite> (2014)</footer></blockquote>
+<p>For us, the answer was that third party.</p>
 <h3>Nine days</h3>
 <p>We founded SEAL in 2031, in São Paulo, with a team from payments anti-fraud. Two providers agreed to a trial: send distances between questions, never the text. In nine days, the network revealed a grid that neither of them could see alone.</p>
 <h3>From suspicion to proof</h3>
@@ -664,6 +724,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 </article>
 </div>
 </div>
+</div>
 </sc-if>
 
 <footer style="background: #082620; color: #A9C9BD">
@@ -679,8 +740,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=9"></script>
-<script src="assets/dc.js?v=9"></script>
+<script src="assets/preact.min.js?v=10"></script>
+<script src="assets/dc.js?v=10"></script>
 <script>
 class Component extends DCLogic {
   handles() {
@@ -765,6 +826,288 @@ class Component extends DCLogic {
       }
     }
   }
+  initVault(cv) {
+    this._gl = null;
+    this._g3 = null;
+    let gl = null;
+    try {
+      const opt = { alpha: true, antialias: true, premultipliedAlpha: true, depth: false, stencil: false };
+      gl = cv.getContext('webgl', opt) || cv.getContext('experimental-webgl', opt);
+    } catch (e) { gl = null; }
+    if (!gl) { this._glFail = true; return; }
+    try {
+      const HEAD = 'precision mediump float;\n' +
+        'uniform vec2 u_res; uniform vec2 u_center; uniform float u_size; uniform vec2 u_rot; uniform float u_time;\n' +
+        'vec3 rot(vec3 p) { float cy = cos(u_rot.x); float sy = sin(u_rot.x); float cx = cos(u_rot.y); float sx = sin(u_rot.y);\n' +
+        '  p = vec3(cy * p.x + sy * p.z, p.y, -sy * p.x + cy * p.z); return vec3(p.x, cx * p.y - sx * p.z, sx * p.y + cx * p.z); }\n' +
+        'float hh(vec3 p) { return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453); }\n';
+      const VS = HEAD +
+        'attribute vec3 a_pos; attribute vec2 a_uv;\n' +
+        'uniform float u_noise; uniform float u_cut; uniform float u_alpha; uniform float u_psize; uniform float u_pulse; uniform float u_only;\n' +
+        'varying float v_a;\n' +
+        'void main() {\n' +
+        '  vec3 p = a_pos;\n' +
+        '  if (u_noise > 0.0) { float k = floor(u_time * 7.0); p += (vec3(hh(p + k), hh(p.yzx + k + 3.1), hh(p.zxy + k + 7.7)) - 0.5) * u_noise; }\n' +
+        '  p = rot(p);\n' +
+        '  float persp = 1.0 / (1.0 - p.z * 0.15);\n' +
+        '  gl_Position = vec4(u_center + p.xy * persp * u_size * 2.0 / u_res, 0.0, 1.0);\n' +
+        '  float depth = smoothstep(-1.3, 1.3, p.z);\n' +
+        '  float vis = step(a_uv.x, u_cut);\n' +
+        '  float pulse = smoothstep(0.93, 1.0, fract(a_uv.y * 2.0 - u_time * 0.22 + a_uv.x * 9.0)) * u_pulse;\n' +
+        '  v_a = u_alpha * vis * mix(0.2, 1.0, depth) * mix(1.0 + pulse * 3.0, pulse, u_only);\n' +
+        '  gl_PointSize = u_psize * persp * (0.6 + pulse);\n' +
+        '}\n';
+      const FS = 'precision mediump float; uniform vec3 u_col; varying float v_a;\nvoid main() { gl_FragColor = vec4(u_col * v_a, v_a); }\n';
+      const FSP = 'precision mediump float; uniform vec3 u_col; varying float v_a;\nvoid main() { float m = smoothstep(0.5, 0.0, length(gl_PointCoord - 0.5)); gl_FragColor = vec4(u_col * v_a * m, v_a * m); }\n';
+      const VSQ = HEAD +
+        'attribute vec3 a_org; attribute vec3 a_dir; attribute vec2 a_ps;\n' +
+        'uniform vec2 u_gcenter; uniform float u_gsize; uniform float u_seal; uniform float u_leak; uniform float u_psize;\n' +
+        'varying float v_a; varying float v_c;\n' +
+        'void main() {\n' +
+        '  float life = fract(u_time * a_ps.y + a_ps.x);\n' +
+        '  vec3 p0 = rot(a_org);\n' +
+        '  float pe0 = 1.0 / (1.0 - p0.z * 0.15);\n' +
+        '  vec2 sMain = u_center + p0.xy * pe0 * u_size * 2.0 / u_res;\n' +
+        '  vec2 sGhost = u_gcenter + p0.xy * pe0 * u_gsize * 2.0 / u_res;\n' +
+        '  float e = smoothstep(0.06, 1.0, life);\n' +
+        '  vec2 sFree = mix(sMain, sGhost, e) + vec2(0.0, 0.07) * sin(3.14159 * e) * (0.4 + a_ps.x);\n' +
+        '  vec3 q = rot(clamp(a_org + a_dir * life * 2.4, vec3(-1.2), vec3(1.2)));\n' +
+        '  float pe1 = 1.0 / (1.0 - q.z * 0.15);\n' +
+        '  vec2 sSeal = u_center + q.xy * pe1 * u_size * 2.0 / u_res;\n' +
+        '  gl_Position = vec4(mix(sFree, sSeal, u_seal), 0.0, 1.0);\n' +
+        '  v_a = step(a_ps.x, u_leak) * sin(3.14159 * life) * 0.85;\n' +
+        '  v_c = u_seal;\n' +
+        '  gl_PointSize = u_psize * mix(1.0, 0.75, e);\n' +
+        '}\n';
+      const FSQ = 'precision mediump float; varying float v_a; varying float v_c;\nvoid main() { float m = smoothstep(0.5, 0.0, length(gl_PointCoord - 0.5)); vec3 c = mix(vec3(0.72, 0.95, 0.87), vec3(1.0, 0.56, 0.26), v_c); gl_FragColor = vec4(c * v_a * m, v_a * m); }\n';
+      const mk = (vs, fs) => {
+        const p = gl.createProgram();
+        [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]].forEach((d) => {
+          const o = gl.createShader(d[0]);
+          gl.shaderSource(o, d[1]);
+          gl.compileShader(o);
+          if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o) || 'shader');
+          gl.attachShader(p, o);
+        });
+        gl.linkProgram(p);
+        if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error('link');
+        const u = {};
+        const n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
+        for (let i = 0; i < n; i++) { const info = gl.getActiveUniform(p, i); u[info.name] = gl.getUniformLocation(p, info.name); }
+        return { p: p, u: u };
+      };
+      // the model: a guilloche woven on a torus, the pattern of banknotes and seals, in 3D
+      const L = [];
+      const fams = [
+        { R: 0.74, r: 0.40, p: 3, q: 7, m: 12, seg: 420, tilt: 0 },
+        { R: 0.74, r: 0.40, p: 2, q: -9, m: 8, seg: 380, tilt: 0 },
+        { R: 0.36, r: 0.20, p: 2, q: 5, m: 7, seg: 240, tilt: 1 }
+      ];
+      let total = 0;
+      fams.forEach((f) => { total += f.m; });
+      let ci = 0;
+      const pt = (f, k, a) => {
+        const ph = (k / f.m) * Math.PI * 2;
+        const u = a * Math.PI * 2;
+        const rr = f.R + f.r * Math.cos(f.q * u + ph);
+        const x = rr * Math.cos(f.p * u), y = rr * Math.sin(f.p * u), z = f.r * Math.sin(f.q * u + ph);
+        return f.tilt ? [x, z * 1.6, y] : [x, y, z];
+      };
+      const knot = [];
+      fams.forEach((f) => {
+        for (let k = 0; k < f.m; k++) {
+          const cu = (ci + 0.5) / total;
+          for (let i = 0; i < f.seg; i++) {
+            const a = pt(f, k, i / f.seg), b = pt(f, k, (i + 1) / f.seg);
+            L.push(a[0], a[1], a[2], cu, i / f.seg, b[0], b[1], b[2], cu, (i + 1) / f.seg);
+            if (i % 3 === 0) knot.push(a);
+          }
+          ci++;
+        }
+      });
+      const C = 1.22;
+      const cor = [];
+      for (let i = 0; i < 8; i++) cor.push([i & 1 ? C : -C, i & 2 ? C : -C, i & 4 ? C : -C]);
+      const E = [];
+      [[0, 1], [2, 3], [4, 5], [6, 7], [0, 2], [1, 3], [4, 6], [5, 7], [0, 4], [1, 5], [2, 6], [3, 7]].forEach((e) => {
+        const a = cor[e[0]], b = cor[e[1]];
+        E.push(a[0], a[1], a[2], 0, 0, b[0], b[1], b[2], 0, 0);
+      });
+      const F = [];
+      [[0, 1, 3, 2], [4, 5, 7, 6], [0, 1, 5, 4], [2, 3, 7, 6], [0, 2, 6, 4], [1, 3, 7, 5]].forEach((q) => {
+        [q[0], q[1], q[2], q[0], q[2], q[3]].forEach((i) => { F.push(cor[i][0], cor[i][1], cor[i][2], 0, 0); });
+      });
+      let sd = 4099;
+      const rnd = () => { sd = (sd * 1664525 + 1013904223) % 4294967296; return sd / 4294967296; };
+      const Q = [];
+      const NQ = 1500;
+      for (let i = 0; i < NQ; i++) {
+        const o = knot[Math.floor(rnd() * knot.length)];
+        const th = rnd() * 6.2832, zz = rnd() * 2 - 1, rr = Math.sqrt(1 - zz * zz);
+        Q.push(o[0], o[1], o[2], rr * Math.cos(th), rr * Math.sin(th), zz, rnd(), 0.07 + rnd() * 0.09);
+      }
+      const buf = (arr) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(arr), gl.STATIC_DRAW); return b; };
+      this._g3 = {
+        cv: cv, line: mk(VS, FS), dot: mk(VS, FSP), part: mk(VSQ, FSQ),
+        bL: buf(L), nL: L.length / 5, bE: buf(E), nE: E.length / 5, bF: buf(F), nF: F.length / 5, bQ: buf(Q), nQ: NQ,
+        seal: 0, cut: 0.02, leak: 0.2, noise: 0
+      };
+      gl.disable(gl.DEPTH_TEST);
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE);
+      this._gl = gl;
+      this.setState({ g3: true });
+      if (this._static) setTimeout(() => { if (!this._gone) this.drawVault(8, 0, 0); }, 160);
+    } catch (e) {
+      this._gl = null;
+      this._glFail = true;
+    }
+  }
+  drawVault(t, px, py) {
+    const gl = this._gl, g = this._g3;
+    if (!gl || !g) return;
+    const cv = g.cv;
+    const w = cv.clientWidth, h = cv.clientHeight;
+    if (!w || !h) return;
+    const dpr = Math.min(w < 700 ? 1.5 : 1.75, window.devicePixelRatio || 1);
+    const W = Math.round(w * dpr), H = Math.round(h * dpr);
+    if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+    gl.viewport(0, 0, W, H);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    const st = this.state || {};
+    const seal = st.seal ? 1 : 0;
+    const phase = st.phase || 0;
+    const pct = (st.seal ? [2, 9, 8, 5, 3] : [2, 24, 52, 81, 96])[phase] / 100;
+    g.seal += (seal - g.seal) * 0.06;
+    g.cut += (pct - g.cut) * 0.04;
+    g.leak += ((st.seal ? 0.45 : 0.2 + phase * 0.2) - g.leak) * 0.05;
+    g.noise += ((st.seal && phase >= 2 ? 0.55 : 0) - g.noise) * 0.05;
+    const stg = this.node('st3', 'st3');
+    if (!stg) return;
+    const r1 = stg.getBoundingClientRect(), r0 = cv.getBoundingClientRect();
+    if (!r1.width || !r1.height) return;
+    const k = 1;
+    const sl = r1.left - r0.left, stp = r1.top - r0.top;
+    let size = Math.min(r1.height * (r1.width < 700 ? 0.26 : 0.24), r1.width * (r1.width < 700 ? 0.145 : 0.15)) * dpr;
+    const wide = r1.width >= 840;
+    if (g.el !== stg) {
+      g.el = stg; g.dx = g.dx || 0; g.dy = g.dy || 0; g.vx = 0;
+      stg.addEventListener('pointerdown', (e) => {
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        g.drag = { x: e.clientX, y: e.clientY };
+        try { stg.setPointerCapture(e.pointerId); } catch (err) { /* older browsers */ }
+        stg.style.cursor = 'grabbing';
+      });
+      stg.addEventListener('pointermove', (e) => {
+        if (!g.drag) return;
+        const mx = e.clientX - g.drag.x, my = e.clientY - g.drag.y;
+        g.drag.x = e.clientX; g.drag.y = e.clientY;
+        g.vx = mx * 0.011;
+        g.dx += g.vx;
+        g.dy = Math.max(-0.8, Math.min(0.8, g.dy + my * 0.007));
+      });
+      const end = () => { g.drag = null; stg.style.cursor = 'grab'; };
+      stg.addEventListener('pointerup', end);
+      stg.addEventListener('pointercancel', end);
+    }
+    if (!g.drag) { g.dx += g.vx; g.vx *= 0.94; g.dy *= 0.975; }
+    let gsize = size * 0.8;
+    const ndc = (x, y) => [(x / w) * 2 - 1, 1 - (y / h) * 2];
+    const host = stg.parentElement;
+    const am = host ? host.querySelector('.an.m') : null, ac = host ? host.querySelector('.an.c') : null;
+    const pm = am ? am.getBoundingClientRect() : null, pc = ac ? ac.getBoundingClientRect() : null;
+    const vv = host ? host.querySelector('.valve') : null;
+    if (vv && pm && pc) {
+      const rv = vv.getBoundingClientRect();
+      if (rv.width && rv.top < r1.bottom && rv.bottom > r1.top) {
+        // the switch sits midway between the outer reach of the vault and of the clone
+        const D = pc.left - pm.left;
+        size = Math.min(size, Math.max(20, (D / 2 - rv.width / 2 - 12) / 1.66) * dpr);
+        gsize = size * 0.8;
+        const vpos = pm.left - host.getBoundingClientRect().left + D / 2 + 0.44 * (size / dpr);
+        if (Math.abs((g.vpos || 0) - vpos) > 0.5) { g.vpos = vpos; host.style.setProperty('--vx', vpos.toFixed(1) + 'px'); }
+      }
+    }
+    const m0 = pm ? ndc(pm.left - r0.left, pm.top - r0.top) : ndc(sl + r1.width * (wide ? 0.2 : 0.27), stp + r1.height * 0.46);
+    const m1 = pc ? ndc(pc.left - r0.left, pc.top - r0.top) : ndc(sl + r1.width * (wide ? 0.82 : 0.8), stp + r1.height * 0.46);
+    const cx = m0[0], cy = m0[1], gx = m1[0], gy = m1[1];
+    if (this._static) { g.seal = seal; g.cut = pct; g.leak = 0.45; g.noise = st.seal && phase >= 2 ? 0.55 : 0; }
+    const rx = t * 0.1 + px * 0.35 + g.dx, ry = 0.42 + py * 0.18 + g.dy;
+    const base = (o, c, sz) => {
+      gl.useProgram(o.p);
+      gl.uniform2f(o.u.u_res, W, H);
+      gl.uniform2f(o.u.u_center, c[0], c[1]);
+      gl.uniform1f(o.u.u_size, sz);
+      gl.uniform2f(o.u.u_rot, rx, ry);
+      gl.uniform1f(o.u.u_time, t);
+    };
+    const geo = (o, b) => {
+      gl.bindBuffer(gl.ARRAY_BUFFER, b);
+      const ap = gl.getAttribLocation(o.p, 'a_pos'), au = gl.getAttribLocation(o.p, 'a_uv');
+      gl.enableVertexAttribArray(ap);
+      gl.vertexAttribPointer(ap, 3, gl.FLOAT, false, 20, 0);
+      if (au >= 0) { gl.enableVertexAttribArray(au); gl.vertexAttribPointer(au, 2, gl.FLOAT, false, 20, 12); }
+    };
+    const draw = (o, b, n, mode, c, sz, col, alpha, x) => {
+      base(o, c, sz);
+      geo(o, b);
+      gl.uniform3f(o.u.u_col, col[0], col[1], col[2]);
+      gl.uniform1f(o.u.u_alpha, alpha * k);
+      gl.uniform1f(o.u.u_noise, x.noise || 0);
+      gl.uniform1f(o.u.u_cut, x.cut === undefined ? 1 : x.cut);
+      gl.uniform1f(o.u.u_psize, (x.ps || 1) * dpr);
+      gl.uniform1f(o.u.u_pulse, x.pulse || 0);
+      gl.uniform1f(o.u.u_only, x.only || 0);
+      gl.drawArrays(mode, 0, n);
+    };
+    const MINT = [0.56, 0.83, 0.75], ORG = [1.0, 0.5, 0.2];
+    const mixc = (a, b, m) => [a[0] + (b[0] - a[0]) * m, a[1] + (b[1] - a[1]) * m, a[2] + (b[2] - a[2]) * m];
+    const c0 = [cx, cy], c1 = [gx, gy];
+    draw(g.line, g.bF, g.nF, gl.TRIANGLES, c0, size, mixc(MINT, ORG, g.seal), 0.028 + 0.03 * g.seal, {});
+    draw(g.line, g.bL, g.nL, gl.LINES, c0, size, MINT, 0.36, { pulse: 1 });
+    draw(g.dot, g.bL, g.nL, gl.POINTS, c0, size, [0.86, 1.0, 0.94], 0.9, { pulse: 1, only: 1, ps: 4 });
+    draw(g.line, g.bE, g.nE, gl.LINES, c0, size, mixc([0.8, 0.95, 0.9], ORG, g.seal), 0.75 + 0.6 * g.seal, {});
+    draw(g.line, g.bL, g.nL, gl.LINES, c1, gsize, mixc([0.95, 0.97, 0.96], ORG, Math.min(1, g.noise * 2)), 0.4, { cut: g.cut, noise: g.noise });
+    const o = g.part;
+    base(o, c0, size);
+    gl.bindBuffer(gl.ARRAY_BUFFER, g.bQ);
+    const a1 = gl.getAttribLocation(o.p, 'a_org'), a2 = gl.getAttribLocation(o.p, 'a_dir'), a3 = gl.getAttribLocation(o.p, 'a_ps');
+    gl.enableVertexAttribArray(a1); gl.vertexAttribPointer(a1, 3, gl.FLOAT, false, 32, 0);
+    gl.enableVertexAttribArray(a2); gl.vertexAttribPointer(a2, 3, gl.FLOAT, false, 32, 12);
+    gl.enableVertexAttribArray(a3); gl.vertexAttribPointer(a3, 2, gl.FLOAT, false, 32, 24);
+    gl.uniform2f(o.u.u_gcenter, gx, gy);
+    gl.uniform1f(o.u.u_gsize, gsize);
+    gl.uniform1f(o.u.u_seal, g.seal);
+    gl.uniform1f(o.u.u_leak, Math.min(1, g.leak) * k);
+    gl.uniform1f(o.u.u_psize, 3.2 * dpr);
+    gl.drawArrays(gl.POINTS, 0, g.nQ);
+  }
+  vaultTick(t) {
+    if (this._glFail) return;
+    const cv = document.getElementById('glv');
+    if (!cv) return;
+    if (!this._g3 || this._g3.cv !== cv) {
+      const old = this._gl;
+      if (old) { try { const x = old.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); } catch (e) { /* nothing to release */ } }
+      this.initVault(cv);
+      return;
+    }
+    const r = cv.getBoundingClientRect();
+    if (!r.width || r.bottom < 0 || r.top > (window.innerHeight || 800)) { this._vaultSeen = false; return; }
+    this._vaultSeen = true;
+    this.drawVault(t, this._sx || 0, this._sy || 0);
+  }
+  advance() {
+    const st = this.state || {};
+    if ((st.view || 'tese') !== 'origem' || !this._vaultSeen) return;
+    const phase = st.phase || 0;
+    if (phase < 4) { this._hold = 0; this.setState({ phase: phase + 1 }); return; }
+    this._hold = (this._hold || 0) + 1;
+    if (this._hold < 2) return;
+    this._hold = 0;
+    this.setState({ phase: 0, seal: this._manual ? !!st.seal : !st.seal });
+  }
   frame(now) {
     if (this._gone) return;
     this._raf = requestAnimationFrame((n) => this.frame(n));
@@ -780,6 +1123,7 @@ class Component extends DCLogic {
       if (r.bottom < 0 || r.top > vh) return;
       this.drawSeal(cv, now / 1000, this._sx, this._sy);
     });
+    if (((this.state || {}).view || 'tese') === 'origem') this.vaultTick(now / 1000);
   }
   fund() {
     const st = this.state || {};
@@ -815,6 +1159,7 @@ class Component extends DCLogic {
       if (this._seen) { this._seen = false; this.lock(); }
     }, 300);
     const reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    this._static = reduce;
     if (reduce) {
       setTimeout(() => { ['cvi', 'cvg'].forEach((id) => { const cv = document.getElementById(id); if (cv) this.drawSeal(cv, 0, 0, 0); }); }, 60);
       return;
@@ -836,6 +1181,7 @@ class Component extends DCLogic {
     };
     window.addEventListener('pointermove', this._pm);
     this._raf = requestAnimationFrame((n) => this.frame(n));
+    this._story = setInterval(() => this.advance(), 1500);
     if (this.fund()) this.kick();
   }
   componentWillUnmount() {
@@ -847,6 +1193,7 @@ class Component extends DCLogic {
     clearInterval(this._away);
     clearInterval(this._poll);
     clearInterval(this._fwT);
+    clearInterval(this._story);
     if (this._raf) cancelAnimationFrame(this._raf);
     if (this._check) window.removeEventListener('resize', this._check);
     if (this._pm) window.removeEventListener('pointermove', this._pm);
@@ -904,7 +1251,55 @@ class Component extends DCLogic {
     vals.isTese = !gated && view === 'tese';
     vals.isOrigem = !gated && view === 'origem';
     vals.goTese = () => { this.setState({ view: 'tese' }); toTop(); };
-    vals.goOrigem = () => { this.setState({ view: 'origem' }); toTop(); };
+    vals.goOrigem = () => {
+      this.setState({ view: 'origem', phase: this._static ? 4 : 0 });
+      toTop();
+      if (this._static) { setTimeout(() => this.vaultTick(8), 120); setTimeout(() => this.vaultTick(8), 420); }
+    };
+
+    // origin story: the glass vault, with and without protection
+    const seal = !!st.seal;
+    const phase = st.phase || 0;
+    const noisy = seal && phase >= 2;
+    const pctV = seal ? [2, 9, 8, 5, 3] : [2, 24, 52, 81, 96];
+    const costV = seal ? [0, 8, 34, 77, 105] : [0, 1, 2, 3, 3];
+    const msgOff = [
+      'A competitor starts asking your model questions.',
+      'Every answer becomes a lesson for the clone.',
+      'Thousands of fake accounts. None looks suspicious.',
+      'The clone already answers almost like the original.',
+      'Done: years of your work, copied for a fraction of the cost.'
+    ];
+    const msgOn = [
+      'The same attack, now with SEAL on.',
+      'The network notices: the same questions, across several providers.',
+      'The answer stays right, but the reasoning comes out scrambled.',
+      'The clone trains on noise and unlearns.',
+      'Copying became more expensive than training. And the proof is on file.'
+    ];
+    const coarse = !!(typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(hover: none) and (pointer: coarse)').matches);
+    vals.figDisp = st.g3 ? 'block' : 'none';
+    vals.sealOn = seal;
+    vals.swTrack = seal ? ORANGE : 'rgba(207, 229, 220, 0.3)';
+    vals.swKnob2 = seal ? '22px' : '0px';
+    vals.vswCls = this._manual ? 'vsw' : 'vsw vp';
+    vals.valveHint = seal ? 'Sealed. Switch it off to compare.' : 'Switch it on and watch the clone fall apart.';
+    vals.dragHint = coarse ? 'swipe sideways to turn it' : 'drag to turn it';
+    vals.cloneNote = seal ? 'learning noise' : 'learning from every answer';
+    vals.toggleSeal = () => {
+      this._manual = true;
+      this._hold = 0;
+      this.setState({ seal: !seal, phase: this._static ? 4 : 0 });
+      if (this._static) setTimeout(() => this.vaultTick(8), 80);
+    };
+    vals.simQ = ['0', '400K', '900K', '1.5M', '2M'][phase];
+    vals.clonePct = pctV[phase] + '%';
+    vals.pctColor = noisy ? '#FFA468' : '#F6F8F5';
+    vals.atkCost = costV[phase];
+    vals.pipeLabel = noisy ? 'scrambled answers' : 'answers';
+    vals.pipeColor = noisy ? '#FFA468' : '#A9C9BD';
+    vals.simMsg = (seal ? msgOn : msgOff)[phase];
+    for (let i = 0; i < 5; i++) vals['pg' + i] = i <= phase ? (seal ? ORANGE : '#8FD3BF') : 'rgba(246, 248, 245, 0.16)';
     vals.rootCls = st.sd ? 'sd' : '';
 
     // hero
