@@ -13,6 +13,8 @@
 <meta property="og:description" content="SEAL demo console: suspicious accounts, log assessment, provenance reports and licenses.">
 <meta property="og:url" content="https://seal-antifraud.com/demo.html">
 <meta property="og:image" content="https://seal-antifraud.com/assets/seal-filme-capa.jpg">
+<link rel="alternate" hreflang="en" href="https://seal-antifraud.com/demo.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seal-antifraud.com/pt/demo.html">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -160,6 +162,23 @@ button.tr:hover{background:#F7F9F7}
 @media(max-width:820px){.app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.sb{position:sticky;top:0;z-index:30;height:auto;flex-direction:row;align-items:center;gap:4px;padding:8px 0 8px 10px;border-right:0;border-bottom:1px solid #E1E8E3}.sb .hidem{display:none!important}.sbl{flex:none}.sbl span{display:none}.nvs{flex-direction:row;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;padding:2px 28px 2px 0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent)}.nvs::-webkit-scrollbar{display:none}.nv{width:auto;white-space:nowrap;flex:none;min-height:40px;padding:0 12px;font-size:15px;gap:8px}.nv svg{width:18px;height:18px}.bdg{margin-left:2px}.g3{grid-template-columns:minmax(0,1fr)}.mn{padding:16px 16px 32px}.inp,.ta{font-size:16px}.toast{left:16px;right:16px;bottom:16px;max-width:none}}
 @media(max-width:700px){.tr{grid-template-columns:minmax(0,1fr) 56px 112px;min-width:0;gap:10px;padding:12px 14px}.tr>:nth-child(2),.tr>:nth-child(3),.tr>:nth-child(6){display:none}.tr .rkb{display:none}.tr .rk{justify-content:flex-end}.tr.tr4{grid-template-columns:minmax(0,1.2fr) 1fr 1fr;min-width:0}.tr.tr4>:nth-child(2),.tr.tr4>:nth-child(3){display:block}.tr.tr4>:nth-child(4){display:none}.kv{font-size:25px}.ldg{font-size:16px}.card{padding:16px}}
 @media(max-width:420px){.dr{grid-template-columns:minmax(0,1fr) 50px minmax(84px,100px);padding:12px 14px}}
+.lsw{display:inline-flex;align-items:center;gap:2px;flex:none;padding:3px;border-radius:999px;border:1px solid rgba(207,229,220,.38);font-family:'Host Grotesk',system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1;letter-spacing:.04em;box-sizing:border-box}
+.lsw svg{width:16px;height:16px;margin:0 3px 0 6px;flex:none;fill:none;stroke:#A9C9BD;stroke-width:1.6}
+.lsw a,.lsw span{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:34px;padding:0 6px;border-radius:999px;text-decoration:none;color:#CFE5DC;box-sizing:border-box}
+.lsw span{background:#F6F8F5;color:#0C362C}
+.lsw a:hover{background:rgba(207,229,220,.18);color:#FFFFFF}
+.lsw a:focus-visible{outline:2px solid #F6F8F5;outline-offset:2px}
+.lsw.lt{border-color:#D5DCD6}
+.lsw.lt svg{stroke:#5B6862}
+.lsw.lt a{color:#46524D}
+.lsw.lt span{background:#0C362C;color:#F6F8F5}
+.lsw.lt a:hover{background:#E6EEE8;color:#121614}
+.lsw.lt a:focus-visible{outline-color:#0C362C}
+@media(max-width:420px){.lsw svg{display:none}}
+.sb>.lsw{position:absolute;top:17px;right:12px}
+.sb>.lsw svg{display:none}
+.sb>.lsw a,.sb>.lsw span{min-width:32px;min-height:30px}
+@media(max-width:820px){.sb>.lsw{position:static;order:9;margin:0 10px 0 2px}.sb>.lsw a,.sb>.lsw span{min-height:34px}}
 </style>
 </head>
 <body>
@@ -173,6 +192,7 @@ button.tr:hover{background:#F7F9F7}
 <svg width="26" height="26" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #0C362C"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #0C362C"></path></g></svg>
 <span style="font-weight: 600; font-size: 19px; letter-spacing: 0.14em">SEAL</span>
 </a>
+<nav class="lsw lt" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><span lang="en" aria-current="true" aria-label="English">EN</span><a lang="pt-BR" hreflang="pt-BR" href="pt/demo.html" aria-label="Português (Brasil)">PT</a></nav>
 <div class="org hidem"><i>{{ coIni }}</i><div style="min-width: 0"><div style="font-weight: 600; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ co }}</div><div class="sub" style="font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ model }}</div></div></div>
 <nav class="nvs" aria-label="Console">
 <button type="button" class="nv" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Overview</button>
@@ -634,8 +654,8 @@ button.tr:hover{background:#F7F9F7}
 </main>
 </div>
 </template>
-<script src="assets/preact.min.js?v=9"></script>
-<script src="assets/dc.js?v=9"></script>
+<script src="assets/preact.min.js?v=11"></script>
+<script src="assets/dc.js?v=11"></script>
 <script>
 class Component extends DCLogic {
   data() {

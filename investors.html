@@ -13,6 +13,8 @@
 <meta property="og:description" content="Thesis, market, unit economics and round for SEAL, the anti-fraud network for AI models.">
 <meta property="og:url" content="https://seal-antifraud.com/investors.html">
 <meta property="og:image" content="https://seal-antifraud.com/assets/seal-filme-capa.jpg">
+<link rel="alternate" hreflang="en" href="https://seal-antifraud.com/investors.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seal-antifraud.com/pt/investors.html">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -168,6 +170,21 @@ button{font:inherit;cursor:pointer;color:inherit}
 @media(max-width:700px){.gateg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.swipe{display:block}.fy{max-width:340px}.fyn{width:104px;font-size:13px}.fyn i{width:44px;height:44px}.fyc{font-size:13px}}
 @media(max-width:400px){.fyn{width:84px;font-size:12px;line-height:1.15}.fyn i{width:40px;height:40px}.fyc{font-size:12px}}
 @media(max-width:600px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:8px}}
+.lsw{display:inline-flex;align-items:center;gap:2px;flex:none;padding:3px;border-radius:999px;border:1px solid rgba(207,229,220,.38);font-family:'Host Grotesk',system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1;letter-spacing:.04em;box-sizing:border-box}
+.lsw svg{width:16px;height:16px;margin:0 3px 0 6px;flex:none;fill:none;stroke:#A9C9BD;stroke-width:1.6}
+.lsw a,.lsw span{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:34px;padding:0 6px;border-radius:999px;text-decoration:none;color:#CFE5DC;box-sizing:border-box}
+.lsw span{background:#F6F8F5;color:#0C362C}
+.lsw a:hover{background:rgba(207,229,220,.18);color:#FFFFFF}
+.lsw a:focus-visible{outline:2px solid #F6F8F5;outline-offset:2px}
+.lsw.lt{border-color:#D5DCD6}
+.lsw.lt svg{stroke:#5B6862}
+.lsw.lt a{color:#46524D}
+.lsw.lt span{background:#0C362C;color:#F6F8F5}
+.lsw.lt a:hover{background:#E6EEE8;color:#121614}
+.lsw.lt a:focus-visible{outline-color:#0C362C}
+@media(max-width:420px){.lsw svg{display:none}}
+.hr2{display:flex;align-items:center;gap:18px;flex:none}
+@media(max-width:560px){.hr2{order:1;margin-left:auto}.tabsw{order:2;flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -184,12 +201,15 @@ button{font:inherit;cursor:pointer;color:inherit}
 <span class="hidem" style="font-size: 15px; color: #A9C9BD; padding-left: 10px; border-left: 1px solid rgba(207, 229, 220, 0.3)">Investors</span>
 </a>
 <sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
-<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<div class="tabsw" style="display: flex; gap: 8px; flex-wrap: wrap">
 <button type="button" class="tab" aria-pressed="{{ isTese }}" onClick="{{ goTese }}">Market rationale</button>
 <button type="button" class="tab" aria-pressed="{{ isOrigem }}" onClick="{{ goOrigem }}">Origin story</button>
 </div>
 </sc-if>
+<div class="hr2">
 <a class="hidem" href="./" onClick="{{ leave }}" style="font-size: 15px; color: #CFE5DC; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Back to the site</a>
+<nav class="lsw" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><span lang="en" aria-current="true" aria-label="English">EN</span><a lang="pt-BR" hreflang="pt-BR" href="pt/investors.html" aria-label="Português (Brasil)">PT</a></nav>
+</div>
 </div>
 <div class="prog" aria-hidden="true"></div>
 </header>
@@ -740,8 +760,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=10"></script>
-<script src="assets/dc.js?v=10"></script>
+<script src="assets/preact.min.js?v=11"></script>
+<script src="assets/dc.js?v=11"></script>
 <script>
 class Component extends DCLogic {
   handles() {

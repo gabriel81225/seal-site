@@ -13,6 +13,8 @@
 <meta property="og:description" content="SEAL spots when someone tries to copy an AI model by asking it questions, spoils what the copier takes and proves what happened.">
 <meta property="og:url" content="https://seal-antifraud.com/">
 <meta property="og:image" content="https://seal-antifraud.com/assets/seal-filme-capa.jpg">
+<link rel="alternate" hreflang="en" href="https://seal-antifraud.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://seal-antifraud.com/pt/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -68,6 +70,25 @@ details[open] .pm{transform:rotate(45deg)}
 @media(max-width:960px){.g3,.g5,.split,.cam{grid-template-columns:minmax(0,1fr)}.split{gap:32px}.cam{gap:26px}.stick{position:static}.navl{display:none!important}.navm{display:inline-flex}.sd .rv,.sd .growx{animation:none}}
 .sl{font-size:13px;color:#A9C9BD;line-height:1.3}
 @media(max-width:640px){.g2{grid-template-columns:minmax(0,1fr)}.hbtn{display:none!important}.sl{min-height:34px}}
+.lsw{display:inline-flex;align-items:center;gap:2px;flex:none;padding:3px;border-radius:999px;border:1px solid rgba(207,229,220,.38);font-family:'Host Grotesk',system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1;letter-spacing:.04em;box-sizing:border-box}
+.lsw svg{width:16px;height:16px;margin:0 3px 0 6px;flex:none;fill:none;stroke:#A9C9BD;stroke-width:1.6}
+.lsw a,.lsw span{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:34px;padding:0 6px;border-radius:999px;text-decoration:none;color:#CFE5DC;box-sizing:border-box}
+.lsw span{background:#F6F8F5;color:#0C362C}
+.lsw a:hover{background:rgba(207,229,220,.18);color:#FFFFFF}
+.lsw a:focus-visible{outline:2px solid #F6F8F5;outline-offset:2px}
+.lsw.lt{border-color:#D5DCD6}
+.lsw.lt svg{stroke:#5B6862}
+.lsw.lt a{color:#46524D}
+.lsw.lt span{background:#0C362C;color:#F6F8F5}
+.lsw.lt a:hover{background:#E6EEE8;color:#121614}
+.lsw.lt a:focus-visible{outline-color:#0C362C}
+@media(max-width:420px){.lsw svg{display:none}}
+.hr{display:flex;align-items:center;gap:16px;flex:none}
+.navl a{white-space:nowrap}
+@media(max-width:1239px){.navl{gap:18px!important}}
+@media(max-width:1139px){.hbtn{display:none!important}.navl{gap:22px!important}}
+@media(max-width:420px){.top>div{gap:12px!important}.hr{gap:12px}}
+@media(max-width:350px){.top>div>a:first-child span{font-size:18px!important}.navm{font-size:14px!important}.lsw a,.lsw span{min-width:29px}.hr{gap:8px}}
 </style>
 </head>
 <body>
@@ -90,8 +111,11 @@ details[open] .pm{transform:rotate(45deg)}
 <a href="demo.html" style="text-decoration: none; color: #CFE5DC">Demo</a>
 <a href="investors.html" style="text-decoration: none; color: #FFA468">Investors</a>
 </nav>
+<div class="hr">
 <a class="navm" href="investors.html" style="align-items: center; min-height: 44px; font-size: 15px; color: #FFA468; text-decoration: none">Investors</a>
 <a class="btn hbtn" href="#contato" onClick="{{ ask }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #F6F8F5; color: #0C362C; font-size: 15px; font-weight: 600; text-decoration: none">Request an assessment</a>
+<nav class="lsw" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><span lang="en" aria-current="true" aria-label="English">EN</span><a lang="pt-BR" hreflang="pt-BR" href="pt/" aria-label="Português (Brasil)">PT</a></nav>
+</div>
 </div>
 <div class="prog" aria-hidden="true"></div>
 </header>
@@ -428,8 +452,8 @@ details[open] .pm{transform:rotate(45deg)}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=9"></script>
-<script src="assets/dc.js?v=9"></script>
+<script src="assets/preact.min.js?v=11"></script>
+<script src="assets/dc.js?v=11"></script>
 <script>
 class Component extends DCLogic {
   drawSeal(cv, t, px, py) {
