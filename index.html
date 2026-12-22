@@ -66,6 +66,27 @@ details[open] .pm{transform:rotate(45deg)}
 .sd .rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 50%}
 .sd .growx{transform-origin:left;animation:growx linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
 }
+.gl{position:relative;overflow:hidden;overflow:clip;background:#082620;color:#F6F8F5}
+.glh{max-width:1200px;margin:0 auto;padding:clamp(64px,9vw,112px) clamp(20px,5vw,56px) 0;display:flex;flex-direction:column;gap:14px;box-sizing:border-box}
+.glh p{margin:0;font-size:20px;color:#CFE5DC;max-width:660px}
+.gls{position:relative;height:clamp(400px,min(62vw,calc(100vh - 150px)),660px);scroll-margin-top:72px}
+.glc{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.glt{touch-action:pan-y;cursor:grab}
+.glhint{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);font-size:14px;color:#A9C9BD;pointer-events:none;white-space:nowrap;transition:opacity .5s ease}
+.glhint.off{opacity:0}
+.glw{position:relative;max-width:1200px;margin:0 auto;padding:8px clamp(20px,5vw,56px) clamp(48px,7vw,80px);box-sizing:border-box;display:flex;flex-direction:column;gap:18px}
+.glcard{background:rgba(8,38,32,.84);border:1px solid rgba(143,211,191,.28);border-radius:20px;padding:20px 22px 22px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;flex-direction:column;gap:10px;box-sizing:border-box}
+.glk{font-size:14px;font-weight:600;color:#8FD3BF}
+.glcard h3{margin:0;font-weight:500;font-size:24px;letter-spacing:-.02em;line-height:1.15}
+.glcard p{margin:0;font-size:16px;line-height:1.45;color:#CFE5DC;min-height:70px}
+.glpip{display:flex;gap:6px;margin:2px 0 4px}
+.glpip i{flex:1;height:4px;border-radius:2px;background:rgba(246,248,245,.16);transition:background .35s ease}
+.glpip i.on{background:#F26B1D}
+.glgo{align-self:flex-start;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:#F26B1D;color:#121614;font-weight:600;font-size:16px;font-family:inherit;cursor:pointer}
+.gltal{font-size:14px;color:#A9C9BD;min-height:20px}
+.glleg{list-style:none;margin:0;padding:0;display:flex;gap:8px 20px;flex-wrap:wrap;font-size:14px;color:#A9C9BD}
+.glleg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px}
+@media(min-width:1180px){.gl{padding-bottom:clamp(24px,3vw,48px)}.glw{height:0;padding-top:0;padding-bottom:0}.glcard{position:absolute;left:clamp(20px,5vw,56px);bottom:48px;width:clamp(284px,24vw,340px)}.glleg{position:absolute;right:clamp(20px,5vw,56px);bottom:56px;flex-direction:column;gap:8px}.glhint{left:58%}}
 @media(prefers-reduced-motion:reduce){.w,.fadein,.dot,.barin,.pulse,.marq,.sweep,.stamp{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
 @media(max-width:960px){.g3,.g5,.split,.cam{grid-template-columns:minmax(0,1fr)}.split{gap:32px}.cam{gap:26px}.stick{position:static}.navl{display:none!important}.navm{display:inline-flex}.sd .rv,.sd .growx{animation:none}}
 .sl{font-size:13px;color:#A9C9BD;line-height:1.3}
@@ -275,6 +296,33 @@ details[open] .pm{transform:rotate(45deg)}
 </div>
 </section>
 
+<section id="mundo" class="gl">
+<div class="glh">
+<h2 class="rv" style="margin: 0; font-weight: 400; font-size: clamp(34px, 4.6vw, 62px); line-height: 1.03; letter-spacing: -0.035em">Caught once. Known everywhere.</h2>
+<p>A copier can open accounts anywhere. Pick a spot on the globe, start a copy attack from there and watch what the network does with it.</p>
+</div>
+<div id="gls" ref="{{ refGls }}" class="gls">
+<canvas id="glb" ref="{{ refGlb }}" class="glc" role="img" aria-label="Globe with the 19 providers of the SEAL network. Use the button below to start a copy attack."></canvas>
+<canvas id="gll" ref="{{ refGll }}" class="glc glt" aria-hidden="true"></canvas>
+<div class="{{ gHintCls }}" aria-hidden="true">Drag to turn. Pick a spot to attack.</div>
+</div>
+<div class="glw">
+<div class="glcard">
+<div class="glk">{{ gKick }}</div>
+<h3 aria-live="polite">{{ gHead }}</h3>
+<p>{{ gBody }}</p>
+<div class="glpip" aria-hidden="true"><sc-for list="{{ gPips }}" as="p" hint-placeholder-count="4"><i class="{{ p.cls }}"></i></sc-for></div>
+<button type="button" class="btn glgo" onClick="{{ gAttack }}">{{ gBtn }}</button>
+<div class="gltal">{{ gTally }}</div>
+</div>
+<ul class="glleg" aria-hidden="true">
+<li><i style="background: #DBFFF2"></i>Provider in the network</li>
+<li><i style="background: #8FD3BF"></i>Ordinary calls</li>
+<li><i style="background: #F26B1D"></i>Copy attack</li>
+</ul>
+</div>
+</section>
+
 <section id="como" style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 9vw, 120px) clamp(20px, 5vw, 56px); display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
 <h2 class="rv" style="margin: 0; font-weight: 400; font-size: clamp(34px, 4.6vw, 62px); line-height: 1.03; letter-spacing: -0.035em">SEAL does four things.</h2>
@@ -452,8 +500,8 @@ details[open] .pm{transform:rotate(45deg)}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=11"></script>
-<script src="assets/dc.js?v=11"></script>
+<script src="assets/preact.min.js?v=12"></script>
+<script src="assets/dc.js?v=12"></script>
 <script>
 class Component extends DCLogic {
   drawSeal(cv, t, px, py) {
@@ -603,7 +651,10 @@ class Component extends DCLogic {
       refCv1: keep('cv1'),
       refCv2: keep('cv2'),
       refField: keep('field'),
-      refLive: keep('live')
+      refLive: keep('live'),
+      refGls: keep('gls'),
+      refGlb: keep('glb'),
+      refGll: keep('gll')
     };
     return this._h;
   }
@@ -688,6 +739,458 @@ class Component extends DCLogic {
     };
     this._cntT = setTimeout(step, 150);
   }
+  landBits() {
+    return 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANgBAPD/DwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//+/////fxkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4///9/////w8AAAAAAEBxAQAAPAAAAAAAAAAAAAAAAAAAABD4/x/4/////wEAAP4fAAAAAAAA+AIAAAAAAAAAAAAAAAAAwODM/c//////fwAAAHwHAAAAAAAAAA8AAAAAAAAAAAAAAACABwCY/wH//////wEAADAAAAAAYAAAAD4AAAAAAAAAAAAAAAAA/Pfb+wAA/v///wAAAAAAAADADwAA//8HAMAPAAAAAAAAAADgIgDQTgAA+P///wAAAAAAAABwAADg//8DAAABAAAAAAAAAADwH8x//gcA+P//fwAAAAAAAAAcAAH/////fQAGAAAAAAAAAAD4/48f/x8A+P//fwAAAAAAAAAegP///////4D/AAAAAMD/DwAC/H98/v8D8P//fwAAAID+AQC44Pv//////////wAAAOD///n//X/+eP8HsP//HwAAAMD/B4AAx/v//////////38//P///////////////////////x8AgPcBAAwAAAAAAAAAAAAA8P///////////////////////wcAAC4AAAYAAAAAAAAAAAAAx////////////////////////wMO+AEAAAAAAAAAAAAAAAAAIKD/////////e+wPwP8AwA8AAP/5//////////////////9/APD///////9/AIAPgH8AAAAAwH/+////////////////////APj///////8/ADwAAD8AAAAA8D/+//////////////////8PAPD///////8fAPwAADgAAAAA8D/+////////////////H/wBAMCfAP////8PAPwZAAAAAAAA8H/4//////////////9/DwcAAAA8APj///8/APw/AAAAAAAwYD74//////////////8BwAMAAAAGAPD/////Afh/AAAAAAA4gB3+/////////////38A4AcAAMABAOD/////D/z/AAAAAAB4gA/+/////////////z8A8AMAAAAAAID/////P///AwAAAADvgOf//////////////z8A8AEAAAAAAED/////f/7/BwAAAADn8f////////////////8H4AAAAAAAAAD+////f/7/BwAAAADz+f////////////////8HYAAAAAAAAAD8////////BQAAAADw/v////////////////8FAAAAAAAAAAD4//////8nHgAAAACA//////////////////8EAAAAAAAAAADw//////8PPgAAAADw//////////////////8AAAAAAAAAAADg//////8PIAAAAADA///////8/////////38GAAAAAAAAAADg////////AAAAAACA////zD/8/////////z8AAAAAAAAAAADg//////8bAAAAAACA//N/wD/+/////////x8GAAAAAAAAAADw//////8AAAAAAAD+F+d/AD/+/////////w8PAAAAAAAAAADg//////8AAAAAAAD+g5x/HH74/////////wABAAAAAAAAAADg/////x8AAAAAAAD+gbj////8/////////wABAAAAAAAAAADg/////x8AAAAAAAD/gCDn/3/4//////9/MgADAAAAAAAAAADA/////w8AAAAAAAD+ABzu/3/4//////9/cIABAAAAAAAAAADA/////wcAAAAAAAA4/AnC///5////////4+ABAAAAAAAAAACA/////wcAAAAAAACI/wEA4P//////////4PwBAAAAAAAAAAAA/////wMAAAAAAAD4/wAA8P//////////IB4AAAAAAAAAAAAA/P///wEAAAAAAAD+/wMA8P//////////AQcAAAAAAAAAAAAA/P//fwAAAAAAAAD//w8P8P//////////AQEAAAAAAAAAAAAAyP//fwAAAAAAAAD//3//////////////AQAAAAAAAAAAAAAA0P+PYAAAAAAAAAD//////3//////////AwAAAAAAAAAAAAAAsP8HwAAAAAAAAMD//////3/+////////AQAAAAAAAAAAAAAAYP8DwAAAAAAAAOD/////5//4////////AAAAAAAAAAAAAAAAQP4DgAAAAAAAAPD/////7//R////////AAAAAAAAAAAAAAAAgPwDAAIAAAAAAPD/////z/87wP////9/AQAAAAAAAAAAAAAAAPgDwAAAAAAAAPj/////n/9/gP////8fAQAAAAAAAAAAAAAAAPgDgAMAAAAAAPz/////v///gP///v8HAAAAAAAAAAAAAAAAAPADAwwAAAAAAPj/////P/9/APw//D8AAAAAAAAAAAAIAAAAAPCHA+ABAAAAAPj/////P/4/APwP+J8BAAAAAAAAAAAAAAAAAMD/A8QAAAAAAPj/////f/4fAPwH+B8AAwAAAAAAAAAAAAAAAAD/AQAAAAAAAPj/////f/wPAPwD+D8AAwAAAAAAAAAAAAAAAADgHwAAAAAAAPj///////wDAPgBwH8AAQAAAAAAAAAAAAAAAADAHwAAAAAAAPz//////30AAPgAwH8AAwAAAAAAAAAAAAAAAAAAHgAAAAAAAPz//////x8AAPAAgP8ABQAAAAAAAAAAAAAAAAAAGEAAAAAAAPj//////wcAAPAAgHwAHAAAAAAAAAAAAAAAAAAAGPA3AAAAAPD///////8BAOAAgDgADAAAAAAAAAAAAAAAAAAAIPl/AAAAAOD///////8BAGABgBAAFAAAAAAAAAAAAAAAAAAAwP7/AQAAAOD///////8AAAABgAAAHAAAAAAAAAAAAAAAAAAAAPz/AwAAAID///////8AAAADAAEgGAAAAAAAAAAAAAAAAAAAAPz/HwAAAAD/8P///38AAAAAAANgAAAAAAAAAAAAAAAAAAAAAPz/fwAAAAAAoP///z8AAAAAYAd4AAAAAAAAAAAAAAAAAAAAAPz/fwAAAAAAAP///z8AAAAAwAY8AAAAAAAAAAAAAAAAAAAAAP7//wAAAAAAAP///w8AAAAAgAd+QAAAAAAAAAAAAAAAAAAAAP///wAAAAAAgP///wcAAAAAgId/TwAAAAAAAAAAAAAAAAAAgP///wMAAAAAgP///wMAAAAAAIc/AAcAAAAAAAAAAAAAAAAAgP///w8AAAAAgP///wEAAAAAAB+fA2YAAAAAAAAAAAAAAAAAAP////8BAAAAAP///wAAAAAAAB6e4/wDAAAAAAAAAAAAAAAAgP////8DAAAAAP7//wAAAAAAABwABvAPAgAAAAAAAAAAAAAAgP////8PAAAAAPz/fwAAAAAAABgAAMC/AQAAAAAAAAAAAAAAAP////8PAAAAAPz//wAAAAAAAOADAIA/AAAAAAAAAAAAAAAAAP7///8PAAAAAPz//wAAAAAAAAAPAMBnAAAAAAAAAAAAAAAAAP7///8PAAAAAPz//wAAAAAAAAAAGADAAAEAAAAAAAAAAAAAAPz///8HAAAAAPj//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz///8DAAAAAPj//wEAAAAAAAAAAA8GAAAAAAAAAAAAAAAAAPj///8BAAAAAPz//4EAAAAAAAAAAB8GAAAAAAAAAAAAAAAAAPj///8BAAAAAPz//8EAAAAAAAAAsB8OAAAAAAAAAAAAAAAAAPD///8BAAAAAP7//+AAAAAAAAAA8D8OAAAAAAAAAAAAAAAAAMD///8BAAAAAP7/f/gAAAAAAAAA/P8eAACAAAAAAAAAAAAAAID///8BAAAAAP7/P/gAAAAAAAAA/P8fAABAAAAAAAAAAAAAAAD///8AAAAAAPz/D3gAAAAAAAAA/v8/AAAAAAAAAAAAAAAAAAD///8AAAAAAPj/D3gAAAAAAADg//9/AAAAAAAAAAAAAAAAAAD//38AAAAAAPj/D3gAAAAAAAD4////AAAAAAAAAAAAAAAAAAD//x8AAAAAAPj/DzgAAAAAAAD4////AQAAAAAAAAAAAAAAAID//wMAAAAAAPD/DzgAAAAAAAD4////AwAAAAAAAAAAAAAAAID//wEAAAAAAPD/BwAAAAAAAAD4////BwAAAAAAAAAAAAAAAID//wEAAAAAAPD/AwAAAAAAAAD4////BwAAAAAAAAAAAAAAAID//wEAAAAAAOD/AwAAAAAAAAD4////BwAAAAAAAAAAAAAAAID//wAAAAAAAOD/AQAAAAAAAADw////BwAAAAAAAAAAAAAAAID//wAAAAAAAMD/AQAAAAAAAADw////BwAAAAAAAAAAAAAAAID/fwAAAAAAAMD/AAAAAAAAAADwf/7/AwAAAAAAAAAAAAAAAID/PwAAAAAAAMA/AAAAAAAAAADwD/j/AwAAAAAAAAAAAAAAAMD/HwAAAAAAAIABAAAAAAAAAADwAND/AQAAAAAAAAAAAAAAAMD/AwAAAAAAAAAAAAAAAAAAAAAAAID/AAAIAAAAAAAAAAAAAOD/BwAAAAAAAAAAAAAAAAAAAAAAAAD/AAAYAAAAAAAAAAAAAOD/AwAAAAAAAAAAAAAAAAAAAAAAAAA+AABwAAAAAAAAAAAAAOB/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAOA/AAAAAAAAAAAAAAAAAAAAAAAAAABAAAAQAAAAAAAAAAAAAOAPAAAAAAAAAAAAAAAAAAAAAAAAAABwAAAGAAAAAAAAAAAAAOAPAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAHAAAAAAAAAAAAAPAPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMABAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOABAAAAAAAAAAAAAPAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAPABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPCBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAA/AADw//8fvv8HAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAPz//4D///////8/AAAAAAAAAAAAAAAAAMA+AAAAAAAAAAAADP///+D//////////wAAAAAAAAAAAAAAAIB/AAAAAAAk+P/u////f/7//////////z8AAAAAAAAAAAAHAPB9AAAAAID/////////P/////////////8AAAAAAAAAAED/g9n/AAAAAPj///////////////////////8AAAAAAADYn4D///9/AAAAAPz//////////////////////w8AAAAA4P////////8fAAAA4P///////////////////////wMAAAAA/////////w8AAACA/////////////////////////wMAAAD8/////////x8AAB/4/////////////////////////y8AAODA/////////4cBgD/A/////////////////////////wEAAAAA/////////4/A4APw/////////////////////////wEAAADw//////////8fgMP//////////////////////////wMAAC78//////////9//v///////////////////////////38AAP7///////////////////////////////////////////8PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+  }
+  globeInit(reduce) {
+    const cv = this.node('glb', 'glb');
+    const ov = this.node('gll', 'gll');
+    const box = this.node('gls', 'gls');
+    if (!cv || !ov || this._g) return;
+    const RAD = Math.PI / 180;
+    const D = 4.2;
+    const T2 = 1.7;
+    const T3 = 3.4;
+    const T4 = 5.0;
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const vec = (lat, lon) => { const c = Math.cos(lat * RAD); return [c * Math.sin(lon * RAD), Math.sin(lat * RAD), c * Math.cos(lon * RAD)]; };
+    const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+    const g = { yaw: 0.66, pitch: 0.3, vy: reduce ? 0 : 0.06, auto: reduce ? 0 : 0.06, amb: [], hover: -1, reduce: !!reduce, vis: true, W: 0, H: 0, R: 1, cx: 0, cy: 0, fc: 0, m: [1, 0, 0, 0, 1, 0, 0, 0, 1] };
+    this._g = g;
+    // land dots, sampled row by row from a 1.25 degree land mask (Natural Earth, public domain)
+    const raw = atob(this.landBits());
+    const GW = 288;
+    const GH = 144;
+    const ROWS = 104;
+    const land = [];
+    for (let r = 0; r < ROWS; r++) {
+      const lat = -90 + (r + 0.5) * 180 / ROWS;
+      if (lat < -84) continue;
+      const n = Math.max(1, Math.round(Math.cos(lat * RAD) * ROWS * 2));
+      for (let k = 0; k < n; k++) {
+        const lon = -180 + (k + (r % 2) * 0.5) * 360 / n;
+        const x = Math.min(GW - 1, Math.floor((lon + 180) / 360 * GW));
+        const y = Math.min(GH - 1, Math.floor((90 - lat) / 180 * GH));
+        const i = y * GW + x;
+        if ((raw.charCodeAt(i >> 3) >> (i & 7)) & 1) { const v = vec(lat, lon); land.push(v[0], v[1], v[2]); }
+      }
+    }
+    g.land = new Float32Array(land);
+    g.nodes = [
+      ['São Paulo', -23.55, -46.63], ['Mexico City', 19.43, -99.13], ['San Francisco', 37.77, -122.42], ['Seattle', 47.61, -122.33],
+      ['New York', 40.71, -74.01], ['Toronto', 43.65, -79.38], ['London', 51.51, -0.13], ['Paris', 48.86, 2.35], ['Frankfurt', 50.11, 8.68],
+      ['Stockholm', 59.33, 18.07], ['Tel Aviv', 32.09, 34.78], ['Dubai', 25.2, 55.27], ['Lagos', 6.52, 3.38], ['Nairobi', -1.29, 36.82],
+      ['Bangalore', 12.97, 77.59], ['Singapore', 1.35, 103.82], ['Tokyo', 35.68, 139.69], ['Seoul', 37.57, 126.98], ['Sydney', -33.87, 151.21]
+    ].map((c) => ({ name: c[0], v: vec(c[1], c[2]) }));
+    const mat = () => {
+      const cy = Math.cos(g.yaw), sy = Math.sin(g.yaw), cx = Math.cos(g.pitch), sx = Math.sin(g.pitch);
+      g.m = [cy, 0, sy, sy * sx, cx, -cy * sx, -sy * cx, sx, cy * cx];
+    };
+    const rot = (v) => { const m = g.m; return [m[0] * v[0] + m[1] * v[1] + m[2] * v[2], m[3] * v[0] + m[4] * v[1] + m[5] * v[2], m[6] * v[0] + m[7] * v[1] + m[8] * v[2]]; };
+    const proj = (v) => { const p = rot(v); const f = D / (D - p[2]); return [g.cx + g.R * p[0] * f, g.cy - g.R * p[1] * f, p[2], f]; };
+    const pick = (sx, sy) => {
+      const X = (sx - g.cx) / g.R, Y = -(sy - g.cy) / g.R;
+      const A = X * X + Y * Y + D * D;
+      const disc = D * D * D * D - A * (D * D - 1);
+      if (disc < 0) return null;
+      const q = (D * D - Math.sqrt(disc)) / A;
+      const p = [X * q, Y * q, D * (1 - q)];
+      const m = g.m;
+      return [m[0] * p[0] + m[3] * p[1] + m[6] * p[2], m[1] * p[0] + m[4] * p[1] + m[7] * p[2], m[2] * p[0] + m[5] * p[1] + m[8] * p[2]];
+    };
+    const arc = (a, b, h) => {
+      const om = Math.acos(clamp(dot(a, b), -1, 1));
+      return { a: a, b: b, om: om, so: Math.max(0.02, Math.sin(om)), h: h === undefined ? 0.05 + 0.3 * om / Math.PI : h, dl: 0 };
+    };
+    const at = (c, u) => {
+      let p = 1 - u, q = u;
+      if (c.om > 0.002) { p = Math.sin((1 - u) * c.om) / c.so; q = Math.sin(u * c.om) / c.so; }
+      const x = p * c.a[0] + q * c.b[0], y = p * c.a[1] + q * c.b[1], z = p * c.a[2] + q * c.b[2];
+      const e = (1 + c.h * Math.sin(Math.PI * u)) / (Math.sqrt(x * x + y * y + z * z) || 1);
+      return [x * e, y * e, z * e];
+    };
+    // everything that moves is rebuilt each frame as a flat list of points: x y z r g b a size (negative size = ring)
+    const CAP = 7000;
+    const buf = new Float32Array(CAP * 8);
+    let cnt = 0;
+    const put = (v, col, a, size) => {
+      if (cnt >= CAP || a <= 0.004) return;
+      const o = cnt * 8;
+      buf[o] = v[0]; buf[o + 1] = v[1]; buf[o + 2] = v[2]; buf[o + 3] = col[0]; buf[o + 4] = col[1]; buf[o + 5] = col[2]; buf[o + 6] = a; buf[o + 7] = size;
+      cnt++;
+    };
+    const TEAL = [0.56, 0.83, 0.75];
+    const ORG = [0.95, 0.42, 0.11];
+    const WHT = [0.86, 1, 0.95];
+    const HOT = [1, 0.74, 0.5];
+    const comet = (c, u, col, len, n, size, amax) => {
+      for (let k = 0; k < n; k++) {
+        const uu = u - len * (1 - k / (n - 1));
+        if (uu < 0 || uu > 1) continue;
+        put(at(c, uu), col, amax * (k + 1) / n, size * (0.55 + 0.45 * k / n));
+      }
+    };
+    const path = (c, u, col, n, size, a, jit, t) => {
+      const m = Math.floor(n * Math.min(1, u));
+      for (let k = 0; k <= m; k++) {
+        let p = at(c, k / n);
+        let al = a;
+        if (jit) {
+          const h = Math.sin(k * 12.9898 + Math.floor(t * 8) * 78.233) * 43758.5453;
+          const f = h - Math.floor(h);
+          const e = 1 + (f - 0.5) * jit;
+          p = [p[0] * e, p[1] * e, p[2] * e];
+          al = a * (0.2 + 0.8 * f);
+        }
+        put(p, col, al, size);
+      }
+    };
+    const build = (t) => {
+      cnt = 0;
+      const A = g.atk;
+      const ta = A ? (g.reduce ? 99 : t - A.t0) : -1;
+      if (!g.reduce) {
+        const cap = A && ta < T4 + 2.5 ? 3 : 8;
+        if (g.amb.length < cap && t > (g.nextAmb || 0)) {
+          const i = Math.floor(Math.random() * g.nodes.length);
+          let j = Math.floor(Math.random() * (g.nodes.length - 1));
+          if (j >= i) j++;
+          const c = arc(g.nodes[i].v, g.nodes[j].v);
+          c.t0 = t;
+          c.dur = 1.1 + c.om * 0.8;
+          g.amb.push(c);
+          g.nextAmb = t + 0.18 + Math.random() * 0.4;
+        }
+        g.amb = g.amb.filter((c) => t - c.t0 < c.dur * 1.35);
+        g.amb.forEach((c) => comet(c, (t - c.t0) / c.dur, TEAL, 0.34, 16, 2.6, 0.85));
+      }
+      g.nodes.forEach((nd, i) => {
+        const k = A ? A.tix[i] : undefined;
+        const hit = k !== undefined && ta > A.arr[k];
+        const wt = A && k === undefined ? A.warn[i] : undefined;
+        put(nd.v, hit ? ORG : WHT, 0.95, i === g.hover ? 9 : 6.5);
+        if (hit && ta >= T3) put(nd.v, ORG, 0.9, -17);
+        else if (wt !== undefined && ta >= wt) {
+          put(nd.v, TEAL, 0.9, -15);
+          if (ta - wt < 0.7) put(nd.v, WHT, (1 - (ta - wt) / 0.7) * 0.8, -(15 + (ta - wt) * 44));
+        } else if (!g.reduce) {
+          const ph = (t * 0.45 + i * 0.37) % 1;
+          put(nd.v, TEAL, (1 - ph) * 0.42, -(9 + ph * 15));
+        }
+      });
+      if (!A) return;
+      put(A.p, ORG, 1, 8.5);
+      if (g.reduce) put(A.p, ORG, 0.8, -18);
+      else for (let k = 0; k < 2; k++) { const ph = (t * 0.8 + k * 0.5) % 1; put(A.p, ORG, (1 - ph) * 0.7, -(11 + ph * 26)); }
+      const scr = ta >= T4;
+      A.arcs.forEach((c, k) => {
+        const u = (ta - c.dl) / 0.9;
+        if (u <= 0) return;
+        path(c, u, ORG, 40, 2.6, scr ? 0.5 : 0.62, scr ? 0.06 : 0, t);
+        if (!g.reduce && u >= 1 && !scr) for (let j = 0; j < 3; j++) put(at(c, (t * 0.55 + j / 3 + k * 0.13) % 1), HOT, 0.95, 4.2);
+      });
+      if (ta >= T3) A.links.forEach((c, k) => { const u = (ta - T3 - k * 0.08) / 0.5; if (u > 0) path(c, u, WHT, 26, 2.2, 0.75, 0, t); });
+      if (ta >= T4) A.sig.forEach((c) => {
+        const u = (ta - T4 - c.dl) / 0.8;
+        if (u <= 0) return;
+        if (u < 1.3 && !g.reduce) comet(c, u, WHT, 0.4, 16, 3, 0.95);
+        path(c, u, TEAL, 30, 1.8, 0.3, 0, t);
+      });
+    };
+    g.attack = (p) => {
+      const now = performance.now() / 1000;
+      const order = g.nodes.map((nd, i) => ({ i: i, d: Math.acos(clamp(dot(nd.v, p), -1, 1)) })).sort((a, b) => a.d - b.d);
+      const tg = order.slice(0, 5).map((o) => o.i);
+      const A = { p: p, t0: now, tg: tg, tix: {}, arr: [], warn: {}, stage: 1 };
+      A.arcs = tg.map((i, k) => { const c = arc(p, g.nodes[i].v); c.dl = k * 0.16; A.tix[i] = k; A.arr.push(c.dl + 0.9); return c; });
+      const left = tg.slice(1);
+      let cur = tg[0];
+      A.links = [];
+      while (left.length) {
+        let best = 0;
+        left.forEach((i, k) => { if (dot(g.nodes[i].v, g.nodes[cur].v) > dot(g.nodes[left[best]].v, g.nodes[cur].v)) best = k; });
+        const nx = left.splice(best, 1)[0];
+        A.links.push(arc(g.nodes[cur].v, g.nodes[nx].v, 0.03));
+        cur = nx;
+      }
+      A.sig = [];
+      order.slice(5).forEach((o, rank) => {
+        let src = tg[0];
+        tg.forEach((i) => { if (dot(g.nodes[i].v, g.nodes[o.i].v) > dot(g.nodes[src].v, g.nodes[o.i].v)) src = i; });
+        const c = arc(g.nodes[src].v, g.nodes[o.i].v);
+        c.dl = rank * 0.07;
+        A.warn[o.i] = T4 + c.dl + 0.8;
+        A.sig.push(c);
+      });
+      const c = [p[0] * 2, p[1] * 2, p[2] * 2];
+      tg.forEach((i) => { c[0] += g.nodes[i].v[0]; c[1] += g.nodes[i].v[1]; c[2] += g.nodes[i].v[2]; });
+      const cl = Math.sqrt(dot(c, c)) || 1;
+      g.aim = { yaw: -Math.atan2(c[0], c[2]), pitch: clamp(Math.asin(clamp(c[1] / cl, -1, 1)) * 0.75, -0.7, 0.7) };
+      g.aimT = now;
+      g.atk = A;
+      if (g.reduce) A.stage = 4;
+      const st = this.state || {};
+      this.setState({ gs: A.stage, gn: (st.gn || 0) + 1, gused: true });
+    };
+    g.random = () => {
+      mat();
+      // the button sits below the globe on phones: bring the globe back into view before the attack plays
+      try { if (box && box.getBoundingClientRect().top < 60) box.scrollIntoView({ block: 'nearest', behavior: g.reduce ? 'auto' : 'smooth' }); } catch (e) { /* not essential */ }
+      const n = g.land.length / 3;
+      for (let k = 0; k < 300; k++) {
+        const i = Math.floor(Math.random() * n) * 3;
+        const v = [g.land[i], g.land[i + 1], g.land[i + 2]];
+        if (rot(v)[2] > 0.5 && Math.abs(v[1]) < 0.8) { g.attack(v); return; }
+      }
+      g.attack(vec(-10, -55));
+    };
+    // drawing: WebGL when the browser has it, plain 2D on the label canvas when it does not
+    let gl = null;
+    try { gl = cv.getContext('webgl', { alpha: false, antialias: true }); } catch (e) { gl = null; }
+    let P1 = null, P2 = null, bLand = null, bDyn = null, bQuad = null, U = null;
+    if (gl) {
+      const sh = (type, src) => { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); return gl.getShaderParameter(o, gl.COMPILE_STATUS) ? o : null; };
+      const prog = (vs, fs, first) => {
+        const a = sh(gl.VERTEX_SHADER, vs), b = sh(gl.FRAGMENT_SHADER, fs);
+        if (!a || !b) return null;
+        const p = gl.createProgram();
+        gl.attachShader(p, a); gl.attachShader(p, b);
+        gl.bindAttribLocation(p, 0, first);
+        gl.linkProgram(p);
+        return gl.getProgramParameter(p, gl.LINK_STATUS) ? p : null;
+      };
+      P1 = prog('attribute vec3 a_p;attribute vec4 a_c;attribute float a_s;uniform mat3 u_r;uniform vec2 u_k;uniform vec2 u_o;uniform float u_px;varying vec4 v_c;varying float v_k;void main(){vec3 p=u_r*a_p;float f=4.2/(4.2-p.z);gl_Position=vec4(u_o+p.xy*f*u_k,0.,1.);float fr=smoothstep(-.22,.18,p.z);v_c=vec4(a_c.rgb,a_c.a*mix(.13,1.,fr));gl_PointSize=max(1.,abs(a_s)*u_px*f*mix(.72,1.,fr));v_k=a_s<0.?1.:0.;}',
+        'precision mediump float;varying vec4 v_c;varying float v_k;void main(){float d=length(gl_PointCoord*2.-1.);if(d>1.)discard;float a=v_k>.5?smoothstep(1.,.88,d)*smoothstep(.66,.8,d):smoothstep(1.,.45,d);gl_FragColor=vec4(v_c.rgb*v_c.a*a,1.);}', 'a_p');
+      P2 = prog('attribute vec2 a_q;void main(){gl_Position=vec4(a_q,0.,1.);}',
+        'precision mediump float;uniform vec2 u_c;uniform float u_R;uniform float u_h;void main(){vec2 q=(gl_FragCoord.xy-u_c)/u_R;float d=length(q);float rim=1.033;vec3 bg=vec3(.031,.149,.125);float ed=smoothstep(0.,u_h*.17,min(gl_FragCoord.y,u_h-gl_FragCoord.y));vec3 o=bg+vec3(.07,.3,.24)*exp(-max(0.,d-rim)*4.2)*.55*ed;float z=sqrt(max(0.,1.-(d/rim)*(d/rim)));float lit=.5+.5*dot(normalize(vec3(q/rim,z)),normalize(vec3(-.45,.55,.7)));vec3 i=mix(vec3(.016,.085,.072),vec3(.05,.235,.19),lit)+vec3(.22,.6,.5)*pow(1.-z,3.2)*.42;float e=smoothstep(rim-1.5/u_R,rim+1.5/u_R,d);gl_FragColor=vec4(mix(i,o,e),1.);}', 'a_q');
+      if (!P1 || !P2) { gl = null; }
+      else {
+        bLand = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bLand); gl.bufferData(gl.ARRAY_BUFFER, g.land, gl.STATIC_DRAW);
+        bDyn = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bDyn); gl.bufferData(gl.ARRAY_BUFFER, buf, gl.DYNAMIC_DRAW);
+        bQuad = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bQuad); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+        U = { p: gl.getAttribLocation(P1, 'a_p'), c: gl.getAttribLocation(P1, 'a_c'), s: gl.getAttribLocation(P1, 'a_s'), r: gl.getUniformLocation(P1, 'u_r'), k: gl.getUniformLocation(P1, 'u_k'), o: gl.getUniformLocation(P1, 'u_o'), px: gl.getUniformLocation(P1, 'u_px'), q: gl.getAttribLocation(P2, 'a_q'), cc: gl.getUniformLocation(P2, 'u_c'), R: gl.getUniformLocation(P2, 'u_R'), h: gl.getUniformLocation(P2, 'u_h') };
+      }
+    }
+    g.webgl = !!gl;
+    const c2 = ov.getContext('2d');
+    const size = () => {
+      const r = ov.getBoundingClientRect();
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      if (!r.width || !r.height) return;
+      if (r.width === g.W && r.height === g.H && dpr === g.dpr) return;
+      g.W = r.width; g.H = r.height; g.dpr = dpr;
+      [cv, ov].forEach((el) => { el.width = Math.round(g.W * dpr); el.height = Math.round(g.H * dpr); });
+      g.R = Math.min(g.W * 0.44, g.H * 0.44);
+      g.cx = g.W >= 1180 ? g.W * (g.W < 1340 ? 0.6 : 0.57) : g.W * 0.5;
+      g.cy = g.H * 0.5;
+    };
+    const drawGl = () => {
+      const m = g.m, dpr = g.dpr;
+      gl.viewport(0, 0, cv.width, cv.height);
+      gl.disable(gl.BLEND);
+      gl.useProgram(P2);
+      gl.bindBuffer(gl.ARRAY_BUFFER, bQuad);
+      gl.enableVertexAttribArray(U.q);
+      gl.vertexAttribPointer(U.q, 2, gl.FLOAT, false, 0, 0);
+      gl.uniform2f(U.cc, g.cx * dpr, (g.H - g.cy) * dpr);
+      gl.uniform1f(U.R, g.R * dpr);
+      gl.uniform1f(U.h, cv.height);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE);
+      gl.useProgram(P1);
+      gl.uniformMatrix3fv(U.r, false, [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]]);
+      gl.uniform2f(U.k, g.R / (g.W / 2), g.R / (g.H / 2));
+      gl.uniform2f(U.o, (g.cx - g.W / 2) / (g.W / 2), -(g.cy - g.H / 2) / (g.H / 2));
+      gl.uniform1f(U.px, dpr * Math.max(0.72, g.R / 300));
+      gl.bindBuffer(gl.ARRAY_BUFFER, bLand);
+      gl.enableVertexAttribArray(U.p);
+      gl.vertexAttribPointer(U.p, 3, gl.FLOAT, false, 0, 0);
+      gl.disableVertexAttribArray(U.c);
+      gl.disableVertexAttribArray(U.s);
+      gl.vertexAttrib4f(U.c, 0.56, 0.83, 0.75, 0.9);
+      gl.vertexAttrib1f(U.s, 2.6);
+      gl.drawArrays(gl.POINTS, 0, g.land.length / 3);
+      if (!cnt) return;
+      gl.bindBuffer(gl.ARRAY_BUFFER, bDyn);
+      gl.bufferSubData(gl.ARRAY_BUFFER, 0, buf.subarray(0, cnt * 8));
+      gl.vertexAttribPointer(U.p, 3, gl.FLOAT, false, 32, 0);
+      gl.enableVertexAttribArray(U.c);
+      gl.vertexAttribPointer(U.c, 4, gl.FLOAT, false, 32, 12);
+      gl.enableVertexAttribArray(U.s);
+      gl.vertexAttribPointer(U.s, 1, gl.FLOAT, false, 32, 28);
+      gl.drawArrays(gl.POINTS, 0, cnt);
+    };
+    const draw2d = (c) => {
+      const R = g.R * 1.033, k = Math.max(0.72, g.R / 300);
+      let gr = c.createRadialGradient(g.cx, g.cy, R * 0.9, g.cx, g.cy, Math.min(R * 1.7, g.H * 0.5));
+      gr.addColorStop(0, 'rgba(26, 104, 86, 0.6)');
+      gr.addColorStop(1, 'rgba(8, 38, 32, 0)');
+      c.fillStyle = gr;
+      c.beginPath(); c.arc(g.cx, g.cy, Math.min(R * 1.7, g.H * 0.5), 0, 6.2832); c.fill();
+      gr = c.createRadialGradient(g.cx - R * 0.35, g.cy - R * 0.4, R * 0.1, g.cx, g.cy, R);
+      gr.addColorStop(0, '#0F4034');
+      gr.addColorStop(1, '#05201A');
+      c.fillStyle = gr;
+      c.beginPath(); c.arc(g.cx, g.cy, R, 0, 6.2832); c.fill();
+      c.strokeStyle = 'rgba(143, 211, 191, 0.4)';
+      c.lineWidth = 1.2;
+      c.stroke();
+      const L = g.land, m = g.m;
+      for (let pass = 0; pass < 2; pass++) {
+        c.fillStyle = pass ? 'rgba(143, 211, 191, 0.7)' : 'rgba(143, 211, 191, 0.12)';
+        const d = pass ? 2 * k : 1.5 * k;
+        for (let i = 0; i < L.length; i += 3) {
+          const z = m[6] * L[i] + m[7] * L[i + 1] + m[8] * L[i + 2];
+          if ((z > 0) !== !!pass) continue;
+          const f = D / (D - z);
+          c.fillRect(g.cx + g.R * (m[0] * L[i] + m[1] * L[i + 1] + m[2] * L[i + 2]) * f - d / 2, g.cy - g.R * (m[3] * L[i] + m[4] * L[i + 1] + m[5] * L[i + 2]) * f - d / 2, d, d);
+        }
+      }
+      for (let i = 0; i < cnt; i++) {
+        const o = i * 8;
+        const p = proj([buf[o], buf[o + 1], buf[o + 2]]);
+        const a = buf[o + 6] * (p[2] > 0 ? 1 : 0.14);
+        const col = 'rgba(' + Math.round(buf[o + 3] * 255) + ', ' + Math.round(buf[o + 4] * 255) + ', ' + Math.round(buf[o + 5] * 255) + ', ' + a.toFixed(3) + ')';
+        const rad = Math.abs(buf[o + 7]) * k * p[3] * 0.5;
+        c.beginPath();
+        if (buf[o + 7] < 0) { c.strokeStyle = col; c.lineWidth = Math.max(1, rad * 0.16); c.arc(p[0], p[1], rad * 0.9, 0, 6.2832); c.stroke(); }
+        else { c.fillStyle = col; c.arc(p[0], p[1], Math.max(0.6, rad * 0.7), 0, 6.2832); c.fill(); }
+      }
+    };
+    const labels = (c, t) => {
+      const A = g.atk;
+      if (!A && g.hover < 0) return;
+      const ta = A ? (g.reduce ? 99 : t - A.t0) : -1;
+      c.font = '500 12px "Host Grotesk", system-ui, sans-serif';
+      c.textBaseline = 'middle';
+      const placed = [];
+      const tag = (v, text, col) => {
+        const p = proj(v);
+        if (p[2] < 0.1) return;
+        const w = c.measureText(text).width + 14, h = 20;
+        const opts = [[10, -h / 2], [-w - 10, -h / 2], [-w / 2, -h - 10], [-w / 2, 10]];
+        for (let k = 0; k < opts.length; k++) {
+          const x = p[0] + opts[k][0], y = p[1] + opts[k][1];
+          if (x < 4 || x + w > g.W - 4 || y < 4 || y + h > g.H - 4) continue;
+          if (placed.some((r) => x < r[0] + r[2] && x + w > r[0] && y < r[1] + r[3] && y + h > r[1])) continue;
+          placed.push([x, y, w, h]);
+          c.fillStyle = 'rgba(5, 28, 23, 0.82)';
+          c.beginPath();
+          if (c.roundRect) c.roundRect(x, y, w, h, 6); else c.rect(x, y, w, h);
+          c.fill();
+          c.fillStyle = col;
+          c.fillText(text, x + 7, y + h / 2 + 0.5);
+          return;
+        }
+      };
+      if (A) {
+        tag(A.p, 'copier', '#FFA468');
+        A.tg.forEach((i, k) => { if (ta > A.arr[k]) tag(g.nodes[i].v, g.nodes[i].name, '#F6F8F5'); });
+      }
+      if (g.hover >= 0 && !(A && A.tix[g.hover] !== undefined)) tag(g.nodes[g.hover].v, g.nodes[g.hover].name, '#CFE5DC');
+    };
+    const loop = (now) => {
+      if (this._gone) return;
+      g.raf = requestAnimationFrame(loop);
+      if ((g.fc++ % 20) === 0) size();
+      if (!g.vis || !g.W) { g.last = now; return; }
+      const t = now / 1000;
+      const dt = Math.min(0.05, Math.max(0, (now - (g.last || now)) / 1000));
+      g.last = now;
+      const A = g.atk;
+      if (A && !g.reduce) {
+        const ta = t - A.t0;
+        const s = ta >= T4 ? 4 : ta >= T3 ? 3 : ta >= T2 ? 2 : 1;
+        if (s !== A.stage) { A.stage = s; this.setState({ gs: s }); }
+      }
+      if (!g.drag) {
+        if (g.aim && t - g.aimT < 2.4) {
+          const e = g.reduce ? 1 : Math.min(1, dt * 2.6);
+          const dy = g.aim.yaw - g.yaw;
+          g.yaw += Math.atan2(Math.sin(dy), Math.cos(dy)) * e;
+          g.pitch += (g.aim.pitch - g.pitch) * e;
+          g.vy = 0;
+        } else {
+          const hold = A && !g.reduce && t - A.t0 < T4 + 1.4;
+          g.vy += ((hold ? 0 : g.auto) - g.vy) * Math.min(1, dt * 1.6);
+          g.yaw += g.vy * dt;
+        }
+      }
+      if (g.yaw > Math.PI) g.yaw -= 2 * Math.PI;
+      if (g.yaw < -Math.PI) g.yaw += 2 * Math.PI;
+      mat();
+      build(t);
+      c2.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
+      c2.clearRect(0, 0, g.W, g.H);
+      if (gl) drawGl(); else draw2d(c2);
+      labels(c2, t);
+    };
+    const pos = (e) => { const r = ov.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    const down = (e) => {
+      if (e.button) return;
+      g.drag = { x: e.clientX, y: e.clientY, t: performance.now(), tm: performance.now(), moved: 0, mouse: e.pointerType === 'mouse' };
+      g.aim = null;
+      g.vy = 0;
+      ov.style.cursor = 'grabbing';
+      try { ov.setPointerCapture(e.pointerId); } catch (er) { /* older browsers */ }
+    };
+    const move = (e) => {
+      const d = g.drag;
+      if (d) {
+        const dx = e.clientX - d.x, dy = e.clientY - d.y;
+        d.x = e.clientX; d.y = e.clientY;
+        d.moved += Math.abs(dx) + Math.abs(dy);
+        g.yaw += dx / g.R;
+        if (d.mouse) g.pitch = clamp(g.pitch + dy / g.R, -0.95, 0.95);
+        const now = performance.now();
+        g.vy = 0.6 * g.vy + 0.4 * (dx / g.R) / (Math.max(8, now - d.tm) / 1000);
+        d.tm = now;
+        return;
+      }
+      if (e.pointerType !== 'mouse') return;
+      const q = pos(e);
+      let best = -1, bd = 18 * 18;
+      g.nodes.forEach((nd, i) => { const p = proj(nd.v); if (p[2] < 0.1) return; const dd = (p[0] - q[0]) * (p[0] - q[0]) + (p[1] - q[1]) * (p[1] - q[1]); if (dd < bd) { bd = dd; best = i; } });
+      g.hover = best;
+      ov.style.cursor = pick(q[0], q[1]) ? 'pointer' : 'grab';
+    };
+    const up = (e) => {
+      const d = g.drag;
+      g.drag = null;
+      ov.style.cursor = 'grab';
+      if (!d) return;
+      g.vy = clamp(g.vy, -3, 3);
+      if (performance.now() - d.tm > 120) g.vy = 0;
+      if (d.moved < 7 && performance.now() - d.t < 600) {
+        const q = pos(e);
+        const p = pick(q[0], q[1]);
+        if (p) { g.vy = 0; g.attack(p); }
+      }
+    };
+    const cancel = () => { g.drag = null; ov.style.cursor = 'grab'; };
+    const leave = () => { g.hover = -1; };
+    ov.addEventListener('pointerdown', down);
+    ov.addEventListener('pointermove', move);
+    ov.addEventListener('pointerup', up);
+    ov.addEventListener('pointercancel', cancel);
+    ov.addEventListener('pointerleave', leave);
+    if ('IntersectionObserver' in window && box) {
+      g.io = new IntersectionObserver((en) => { g.vis = en[en.length - 1].isIntersecting; }, { threshold: 0 });
+      g.io.observe(box);
+    }
+    g.stop = () => {
+      if (g.raf) cancelAnimationFrame(g.raf);
+      if (g.io) g.io.disconnect();
+      ov.removeEventListener('pointerdown', down);
+      ov.removeEventListener('pointermove', move);
+      ov.removeEventListener('pointerup', up);
+      ov.removeEventListener('pointercancel', cancel);
+      ov.removeEventListener('pointerleave', leave);
+    };
+    size();
+    g.raf = requestAnimationFrame(loop);
+  }
   componentDidMount() {
     this.handles();
     const reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -695,6 +1198,7 @@ class Component extends DCLogic {
     this._esc = (e) => { if (e.key === 'Escape' && this.state && this.state.theater) this.setState({ theater: false }); };
     window.addEventListener('keydown', this._esc);
     this.liveTick();
+    this.globeInit(reduce);
     if (reduce) {
       this.setState({ seal: true, phase: 4, n: 6 });
       setTimeout(() => {
@@ -774,6 +1278,7 @@ class Component extends DCLogic {
     if (this._io2) this._io2.disconnect();
     if (this._check) window.removeEventListener('resize', this._check);
     if (this._io) this._io.disconnect();
+    if (this._g && this._g.stop) this._g.stop();
   }
   renderVals() {
     const st = this.state || {};
@@ -966,6 +1471,23 @@ class Component extends DCLogic {
       + '&ctz=America/Sao_Paulo'
       + '&details=' + encodeURIComponent('Meeting booked through the SEAL website. Once you save, the invite goes to Gabriel, and the video link can be added in the event itself.')
       + '&add=' + encodeURIComponent('gabriel.matsumoto@aluno.lsb.com.br');
+    // globe section
+    const gs = st.gs || 0;
+    const gn = st.gn || 0;
+    vals.gKick = gs ? 'Copy attack ' + gn : 'Live network, 2035';
+    vals.gHead = ['19 providers. One signal.', 'A copier spreads out.', 'Each provider sees a customer.', 'The network sees one pattern.', 'Now all 19 providers know.'][gs];
+    vals.gBody = [
+      '38 billion calls scored a day. Pick any spot on the globe and try to copy a model from there.',
+      'It opens accounts at five providers and asks each one a few questions.',
+      'Looked at alone, every account stays near a copy risk of 118 of 1000.',
+      'Five providers compare signals. Together, the copy risk is 968.',
+      'Wherever this copier asks next, the reasoning it gets back is scrambled.'
+    ][gs];
+    vals.gPips = [1, 2, 3, 4].map((i) => ({ cls: i <= gs ? 'on' : '' }));
+    vals.gBtn = gs ? 'Attack from another spot' : 'Start a copy attack';
+    vals.gTally = gs === 4 ? 'Attacks started: ' + gn + '. Providers warned each time: 19 of 19.' : '';
+    vals.gHintCls = st.gused ? 'glhint off' : 'glhint';
+    vals.gAttack = () => { if (this._g && this._g.random) this._g.random(); };
     vals.booked = () => this.setState({ booked: true });
     vals.wasBooked = !!st.booked;
     return vals;
