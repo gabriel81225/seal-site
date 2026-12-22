@@ -152,6 +152,125 @@ button.tr:hover{background:#F7F9F7}
 .g21b{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:start}
 .tr.tr4{grid-template-columns:minmax(180px,2fr) 1fr 1fr 1fr;min-width:560px}
 .ldg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px;font-size:18px;line-height:1.3}
+.app.story{grid-template-columns:minmax(0,1fr)}
+.app.story .sb,.app.story .mnh{display:none!important}
+.app.story .mn{padding:0;gap:0}
+.stb{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(16px,4vw,40px);background:#FFFFFF;border-bottom:1px solid #E1E8E3}
+.stl{display:flex;align-items:center;gap:10px;text-decoration:none;color:#121614;min-height:44px}
+.stl span{font-weight:600;font-size:19px;letter-spacing:.14em}
+.stl em{font-style:normal;font-size:14px;color:#5B6862;padding-left:10px;border-left:1px solid #D5DCD6}
+.stbr{display:flex;gap:8px;align-items:center}
+.stbr .btn{min-height:40px;padding:0 14px;font-size:14px}
+.stw{width:100%;max-width:1180px;margin:0 auto;padding:clamp(18px,2.6vw,30px) clamp(16px,4vw,40px) 44px;box-sizing:border-box;display:flex;flex-direction:column;gap:clamp(14px,1.8vw,22px)}
+.stk{margin:0;font-size:clamp(17px,1.5vw,20px);color:#46524D}
+.stp{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.stp button{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:0 14px;border-radius:14px;border:1px solid #E1E8E3;background:#FFFFFF;color:#5B6862;font-size:16px;text-align:left;transition:border-color .2s ease,color .2s ease}
+.stp i{width:26px;height:26px;border-radius:50%;background:#E6EEE8;color:#46524D;font-style:normal;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none;transition:background .25s ease,color .25s ease}
+.stp button.dn{color:#121614}
+.stp button.dn i{background:#0C362C;color:#F6F8F5}
+.stp button[aria-current="step"]{border-color:#0C362C;box-shadow:inset 0 0 0 1px #0C362C;color:#121614;font-weight:600}
+.stp button[aria-current="step"] i{background:#F26B1D;color:#121614}
+.stp button[aria-disabled="true"]{cursor:default;opacity:.55}
+.stg2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"x v" "a v";gap:18px clamp(20px,3vw,40px);background:#FFFFFF;border:1px solid #E1E8E3;border-radius:22px;padding:clamp(16px,2.4vw,30px)}
+.stx{grid-area:x;display:flex;flex-direction:column;gap:12px;min-width:0}
+.stvz{grid-area:v;min-width:0;display:flex}
+.sta{grid-area:a;display:flex;flex-direction:column;gap:14px;align-self:end;min-width:0}
+.stv{font-size:14px;font-weight:600;color:#B5450C}
+.sthd{margin:0;font-weight:400;font-size:clamp(26px,2.7vw,38px);line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.stbd{margin:0;font-size:17px;color:#46524D;max-width:460px}
+.str{margin:0;font-size:16px;font-weight:500;min-height:24px}
+.stn{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.stn .btn{min-height:48px}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 14px 12px 16px;border-radius:14px;background:#F3F6F3;border:1px solid #E1E8E3;font-weight:600;font-size:16px;width:100%;box-sizing:border-box;text-align:left;color:#121614}
+.hintp{animation:ctlp 1.9s ease-out infinite}
+@keyframes ctlp{0%{box-shadow:0 0 0 0 rgba(242,107,29,.55)}100%{box-shadow:0 0 0 14px rgba(242,107,29,0)}}
+.sw.lg{width:60px;height:36px;border-radius:18px;pointer-events:none}
+.sw.lg i{width:30px;height:30px}
+.sw.lg[aria-checked="true"]{background:#F26B1D}
+.sw.lg[aria-checked="true"] i{transform:translateX(24px)}
+.seg.wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;box-sizing:border-box}
+.seg.wide button{min-height:46px;font-size:16px;padding:0 8px}
+.vz{flex:1;min-width:0;border-radius:18px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:14px;min-height:clamp(360px,37vw,480px);box-sizing:border-box}
+.vz.dk{color:#F6F8F5;background:radial-gradient(700px 520px at 80% 20%,#17584A 0%,#0C362C 55%,#082620 100%)}
+.vz.pp{background:#F3F6F3;border:1px solid #E1E8E3;justify-content:center}
+.vl{font-size:13px;color:#A9C9BD}
+.vn{white-space:nowrap;font-weight:300;font-size:clamp(44px,5vw,64px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;transition:color .4s ease}
+.vn small{font-size:14px;font-weight:400;letter-spacing:0;color:#A9C9BD;margin-left:8px}
+.vzh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px 12px;flex-wrap:wrap}
+.vpl{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;white-space:nowrap;transition:background .4s ease,color .4s ease}
+.prv{display:flex;align-items:center;gap:6px;font-size:13px;color:#A9C9BD;flex-wrap:wrap}
+.pv{width:26px;height:26px;border-radius:8px;border:1px solid rgba(143,211,191,.3);display:flex;align-items:center;justify-content:center;font-size:12px;color:#7FA89B;transition:background .35s ease,color .35s ease,border-color .35s ease}
+.pv.on{background:#8FD3BF;border-color:#8FD3BF;color:#082620;font-weight:600}
+.qmap{position:relative;flex:1;min-height:170px;border-radius:12px;background:rgba(8,38,32,.55);border:1px solid rgba(143,211,191,.16);overflow:hidden}
+.qd{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;transition:left .9s cubic-bezier(.2,.8,.2,1),top .9s cubic-bezier(.2,.8,.2,1),opacity .45s ease,transform .45s ease}
+.qd.g{background:#7FA89B;opacity:.5;width:5px;height:5px}
+.qd.o{background:#F26B1D;animation:qp 1.8s ease-in-out infinite}
+.qd.o.hid{opacity:0;transform:scale(0)}
+@keyframes qp{50%{box-shadow:0 0 0 5px rgba(242,107,29,.2)}}
+.vcap{font-size:14px;color:#CFE5DC;min-height:20px}
+.ans2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;flex:1}
+.an{border-radius:12px;padding:12px 14px;background:#F6F8F5;color:#121614;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.45;min-width:0}
+.an.cp{background:#0A2B24;color:#F6F8F5;border:1px solid rgba(143,211,191,.28);transition:border-color .4s ease}
+.an.cp.sc{border-color:rgba(242,107,29,.7)}
+.an.cp.sc .anr{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:#FFB98A}
+.anh{display:flex;align-items:center;gap:8px;font-weight:600;font-size:13px}
+.anq{margin:0;color:#5B6862}
+.an.cp .anq{color:#A9C9BD}
+.anr{margin:0;flex:1;overflow-wrap:anywhere}
+.anf{margin:0;font-weight:600;padding-top:8px;border-top:1px solid rgba(18,22,20,.12)}
+.an.cp .anf{border-top-color:rgba(246,248,245,.18)}
+.ann{font-size:12px;color:#5B6862}
+.an.cp .ann{color:#A9C9BD}
+.gz{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:start}
+.gbar{height:8px;border-radius:4px;background:rgba(246,248,245,.16);overflow:hidden;margin-top:8px}
+.gbar i{display:block;height:100%;border-radius:4px;transition:width .9s ease,background .4s ease}
+.vs{font-size:13px;color:#A9C9BD;margin-top:8px}
+.wm{display:flex;flex-direction:column;gap:16px}
+.wmr{display:flex;flex-direction:column;gap:7px;font-size:14px;color:#46524D}
+.wmb{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px}
+.wmb i{aspect-ratio:1;border-radius:3px;background:#DDE5DF;transition:background .2s ease}
+.wmb i.a{background:#0C362C}
+.wmb i.m{background:#F26B1D}
+.wmb i.x{background:#B4C2BA}
+.mtt{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;color:#46524D}
+.mtt b{font-weight:300;font-size:44px;letter-spacing:-.03em;color:#121614;font-variant-numeric:tabular-nums}
+.mtt b.nm{font-size:16px;font-weight:500;letter-spacing:0;color:#5B6862}
+.mbar{position:relative;height:10px;border-radius:5px;background:#DDE5DF;margin:4px 0 6px}
+.mbar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:#F26B1D;transition:width .12s linear}
+.mbar em{position:absolute;left:50%;top:-5px;bottom:-5px;width:2px;background:#121614}
+.mleg{position:relative;height:18px;font-size:13px;color:#5B6862}
+.mleg span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+.doc{background:#FBFCFA;border:1px solid #E1E8E3;border-radius:6px;box-shadow:0 30px 50px -36px rgba(12,54,44,.5);font-family:'Newsreader',Georgia,serif;overflow:hidden}
+.doc .ldg{font-size:16px}
+.flw{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px}
+.nd{padding:10px 14px;border-radius:12px;border:1px solid rgba(143,211,191,.3);font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:2px;min-width:0;background:rgba(8,38,32,.5)}
+.nd small{font-weight:400;font-size:12px;color:#A9C9BD}
+.nd.c{border-color:rgba(242,107,29,.65)}
+.ln{position:relative;height:2px;background:repeating-linear-gradient(90deg,rgba(143,211,191,.45) 0 6px,transparent 6px 12px)}
+.ln.on{background:rgba(143,211,191,.55)}
+.ln i{position:absolute;top:-4px;left:0;width:10px;height:10px;border-radius:50%;background:#8FD3BF;opacity:0}
+.ln.on i{animation:pay 1.6s linear infinite}
+.ln.on i:nth-child(2){animation-delay:.4s}
+.ln.on i:nth-child(3){animation-delay:.8s}
+.ln.on i:nth-child(4){animation-delay:1.2s}
+@keyframes pay{0%{left:0;opacity:0}12%{opacity:1}88%{opacity:1}100%{left:calc(100% - 10px);opacity:0}}
+.spb{height:14px;border-radius:7px;background:rgba(246,248,245,.14);overflow:hidden;display:flex}
+.spb i{display:block;height:100%;background:#8FD3BF;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.spb em{display:block;height:100%;background:#F26B1D;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.spl{display:flex;justify-content:space-between;gap:8px 16px;font-size:14px;color:#CFE5DC;flex-wrap:wrap}
+.spl b{color:#F6F8F5;font-weight:600}
+.vz.fn{background:transparent;padding:0;min-height:0;gap:10px;justify-content:center}
+.ch{display:flex;flex-direction:column;gap:4px;text-align:left;padding:18px 20px;border-radius:16px;border:1px solid #E1E8E3;background:#F7F9F7;font-size:15px;color:#46524D;transition:border-color .2s ease,transform .2s ease}
+.ch b{font-size:19px;font-weight:600;color:#121614}
+.ch:hover{border-color:#0C362C;transform:translateY(-2px)}
+.ch.pr{background:#0C362C;border-color:#0C362C;color:#CFE5DC}
+.ch.pr b{color:#F6F8F5}
+.rc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;font-size:16px}
+.rc li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid #E1E8E3}
+.rc li b{font-weight:600}
+@media(max-width:860px){.stg2{grid-template-columns:minmax(0,1fr);grid-template-areas:"x" "v" "a"}.vz{min-height:0}.qmap{min-height:200px}.stbd{max-width:none}}
+@media(max-width:560px){.stp{display:flex;gap:6px}.stp li{flex:none}.stp li.cu{flex:1}.stp button{min-height:46px;padding:0 10px;gap:8px;font-size:15px}.stp button span{display:none}.stp button[aria-current="step"] span{display:inline}.ans2{grid-template-columns:minmax(0,1fr)}.stl em{display:none}.rc li{grid-template-columns:84px minmax(0,1fr)}.nd{padding:8px 10px;font-size:13px}.nd small{display:none}.gz{gap:10px}}
+@media(prefers-reduced-motion:reduce){.hintp,.qd.o,.ln.on i{animation:none}.qd{transition:none}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,107,29,.6)}100%{box-shadow:0 0 0 12px rgba(242,107,29,0)}}
 @keyframes blink{50%{opacity:.35}}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -179,6 +298,10 @@ button.tr:hover{background:#F7F9F7}
 .sb>.lsw svg{display:none}
 .sb>.lsw a,.sb>.lsw span{min-width:32px;min-height:30px}
 @media(max-width:820px){.sb>.lsw{position:static;order:9;margin:0 10px 0 2px}.sb>.lsw a,.sb>.lsw span{min-height:34px}}
+.stbr>.lsw svg{display:none}
+.stbr>.lsw a,.stbr>.lsw span{min-width:32px;min-height:32px}
+@media(max-width:560px){.stbr .btn.cta{display:none}.stbr{gap:6px}.stbr .btn{padding:0 11px;font-size:13px}}
+@media(max-width:350px){.stl span{font-size:17px;letter-spacing:.1em}.stb{padding-left:12px;padding-right:12px}}
 </style>
 </head>
 <body>
@@ -195,6 +318,7 @@ button.tr:hover{background:#F7F9F7}
 <nav class="lsw lt" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><a lang="en" hreflang="en" href="../demo.html" aria-label="English">EN</a><span lang="pt-BR" aria-current="true" aria-label="Português (Brasil)">PT</span></nav>
 <div class="org hidem"><i>{{ coIni }}</i><div style="min-width: 0"><div style="font-weight: 600; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ co }}</div><div class="sub" style="font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ model }}</div></div></div>
 <nav class="nvs" aria-label="Console">
+<button type="button" class="nv" aria-current="false" onClick="{{ goStory }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"></path></svg>Demo guiada</button>
 <button type="button" class="nv" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Visão geral</button>
 <button type="button" class="nv" aria-current="{{ nv6 }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"></circle><path d="M16 16l4.500 4.500M8.500 11h5M11 8.500v5"></path></svg>Diagnóstico</button>
 <button type="button" class="nv" aria-current="{{ nv1 }}" onClick="{{ go1 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6M16 5.200a3.400 3.400 0 0 1 0 5.600M18 14.600c1.800.9 3 2.900 3 5.400"></path></svg>Contas<span class="bdg" style="display: {{ bdgDisp }}">{{ bdg }}</span></button>
@@ -213,17 +337,162 @@ button.tr:hover{background:#F7F9F7}
 </aside>
 
 <main class="mn">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap">
+<div class="mnh" style="display: flex; align-items: center; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap">
 <h1 style="margin: 0; font-weight: 500; font-size: 26px; letter-spacing: -0.02em">{{ title }}</h1>
 <div style="display: flex; align-items: center; gap: 16px; font-size: 14px; color: #5B6862"><span style="display: inline-flex; align-items: center; gap: 8px"><span class="live" aria-hidden="true"></span>Ao vivo, <span style="font-variant-numeric: tabular-nums; color: #121614">{{ clock }}</span></span><button type="button" class="btn cta" onClick="{{ go5 }}" style="min-height: 38px; padding: 0 14px; font-size: 14px">Contratar a SEAL</button></div>
 </div>
 
-<sc-if value="{{ vHome }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ vStory }}" hint-placeholder-val="{{ true }}">
+<div class="stb">
+<a class="stl" href="./" aria-label="SEAL, voltar ao site"><svg width="26" height="26" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #0C362C"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #0C362C"></path></g></svg><span>SEAL</span><em>Demo</em></a>
+<div class="stbr"><nav class="lsw lt" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><a lang="en" hreflang="en" href="../demo.html" aria-label="English">EN</a><span lang="pt-BR" aria-current="true" aria-label="Português (Brasil)">PT</span></nav><button type="button" class="btn" onClick="{{ go0 }}">Console completo</button><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></div>
+</div>
+<div class="stw">
+<p class="stk">Alguém está copiando o {{ model }} agora. Resolva em quatro movimentos.</p>
+<ol class="stp" aria-label="Os quatro movimentos">
+<sc-for list="{{ stSteps }}" as="p" hint-placeholder-count="4">
+<li class="{{ p.li }}"><button type="button" class="{{ p.cls }}" aria-current="{{ p.cur }}" aria-disabled="{{ p.off }}" onClick="{{ p.go }}"><i>{{ p.n }}</i><span>{{ p.t }}</span></button></li>
+</sc-for>
+</ol>
+<div class="stg2">
+<div class="stx">
+<div class="stv">{{ stVerb }}</div>
+<h1 class="sthd">{{ stHead }}</h1>
+<p class="stbd">{{ stBody }}</p>
+<sc-if value="{{ st5 }}" hint-placeholder-val="{{ false }}">
+<ul class="rc">
+<sc-for list="{{ stRecap }}" as="r" hint-placeholder-count="4">
+<li><b>{{ r.k }}</b><span>{{ r.v }}</span></li>
+</sc-for>
+</ul>
+</sc-if>
+</div>
+
+<div class="stvz">
+<sc-if value="{{ st1 }}" hint-placeholder-val="{{ true }}">
+<div class="vz dk fade">
+<div class="vzh"><div><div class="vl">Risco de cópia</div><div class="vn" style="color: {{ s1Col }}">{{ s1Risk }}<small>de 1000</small></div></div><span class="vpl" style="background: {{ s1Pb }}; color: {{ s1Pf }}">{{ s1Tag }}</span></div>
+<div class="prv" aria-hidden="true">
+<sc-for list="{{ s1Prov }}" as="p" hint-placeholder-count="6"><span class="{{ p.cls }}">{{ p.n }}</span></sc-for>
+<span style="margin-left: 6px">{{ s1ProvNote }}</span>
+</div>
+<div class="qmap" role="img" aria-label="{{ s1Aria }}">
+<sc-for list="{{ s1Dots }}" as="d" hint-placeholder-count="0"><span class="{{ d.cls }}" style="left: {{ d.x }}; top: {{ d.y }}; transition-delay: {{ d.dl }}"></span></sc-for>
+</div>
+<div class="vcap">{{ s1Cap }}</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ st2 }}" hint-placeholder-val="{{ false }}">
+<div class="vz dk fade">
+<div class="ans2">
+<div class="an"><div class="anh"><span class="dotc" style="background: #0E5A46"></span>Um cliente recebe</div><p class="anq">{{ s2Q }}</p><p class="anr">{{ s2Clean }}</p><p class="anf">{{ s2Fin }}</p><div class="ann">sempre a resposta completa</div></div>
+<div class="{{ s2CopCls }}"><div class="anh"><span class="dotc" style="background: #F26B1D"></span>O copiador recebe</div><p class="anq">{{ s2Q }}</p><p class="anr" aria-live="polite">{{ s2Cop }}</p><p class="anf">{{ s2Fin }}</p><div class="ann">{{ s2Note }}</div></div>
+</div>
+<div class="gz">
+<div><div class="vl">O clone aprendeu</div><div class="vn" style="color: {{ s2Lc }}">{{ s2Lrn }}</div><div class="gbar"><i style="width: {{ s2Lw }}; background: {{ s2Lc }}"></i></div></div>
+<div><div class="vl">Custo de copiar</div><div class="vn">{{ s2Cost }}</div><div class="vs">treinar custa 100</div></div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ st3 }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ s3Open }}" hint-placeholder-val="{{ true }}">
+<div class="vz pp fade">
+<div class="wm">
+<div class="wmr"><span>A marca invisível nas suas respostas</span><div class="wmb" aria-hidden="true"><sc-for list="{{ s3A }}" as="c" hint-placeholder-count="40"><i class="{{ c.c }}"></i></sc-for></div></div>
+<div class="wmr"><span>{{ s3BLabel }}</span><div class="wmb" aria-hidden="true"><sc-for list="{{ s3B }}" as="c" hint-placeholder-count="40"><i class="{{ c.c }}"></i></sc-for></div></div>
+</div>
+<div>
+<div class="mtt"><span>Marca encontrada no modelo suspeito</span><b aria-live="polite" class="{{ s3PctCls }}">{{ s3Pct }}</b></div>
+<div class="mbar"><i style="width: {{ s3W }}"></i><em></em></div>
+<div class="mleg"><span>50%: o que o acaso sozinho daria</span></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ s3Done }}" hint-placeholder-val="{{ false }}">
+<div class="vz pp fade">
+<div class="doc">
+<div style="height: 10px; background: repeating-linear-gradient(90deg, #0C362C 0 1px, transparent 1px 5px)"></div>
+<div style="padding: clamp(16px, 2.2vw, 26px); display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><div><div style="font-size: 28px; line-height: 1.05; letter-spacing: -0.015em">Laudo de procedência</div><div style="font-size: 15px; color: #46524D">nº {{ s3N }} de 2035, {{ co }}</div></div><svg class="stamp" width="50" height="50" viewBox="-2 -2 36 36" role="img" aria-label="Selo SEAL"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #D9540F"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #D9540F"></path></g></svg></div>
+<div class="ldg">
+<div style="padding: 9px 0; border-top: 1px solid #D5DCD6; color: #46524D">Investigado</div><div style="padding: 9px 0; border-top: 1px solid #D5DCD6">{{ s3Who }}</div>
+<div style="padding: 9px 0; border-top: 1px solid #D5DCD6; color: #46524D">Respostas comparadas</div><div style="padding: 9px 0; border-top: 1px solid #D5DCD6">40.000</div>
+<div style="padding: 9px 0; border-top: 1px solid #D5DCD6; color: #46524D">Marca encontrada</div><div style="padding: 9px 0; border-top: 1px solid #D5DCD6">{{ s3Mark }}, contra 50% ao acaso</div>
+<div style="padding: 9px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; color: #46524D">Chance de coincidência</div><div style="padding: 9px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; font-weight: 500">{{ s3Odds }}</div>
+</div>
+<div style="font-size: 18px; line-height: 1.3">Conclusão: o modelo investigado foi treinado sobre as respostas do {{ model }}.</div>
+</div>
+</div>
+</div>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{ st4 }}" hint-placeholder-val="{{ false }}">
+<div class="vz dk fade" style="justify-content: space-between">
+<div class="flw">
+<div class="nd c"><span>O copiador</span><small>acc-7f3</small></div>
+<div class="{{ s4Line }}" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="nd"><span>{{ co }}</span><small>dono do {{ model }}</small></div>
+</div>
+<div><div class="vzh"><div><div class="vl">Valor da licença</div><div class="vn">{{ s4Val }}<small>por ano</small></div></div><span class="vpl" style="background: {{ s4Pb }}; color: {{ s4Pf }}">{{ s4Tag }}</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div class="spb" aria-hidden="true"><i style="width: {{ s4W }}"></i><em style="width: {{ s4W2 }}"></em></div>
+<div class="spl"><span><b>{{ s4You }}</b> para o {{ co }}, 90%</span><span><b>{{ s4Fee }}</b> de taxa da SEAL, 10%</span></div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ st5 }}" hint-placeholder-val="{{ false }}">
+<div class="vz fn fade">
+<button type="button" class="ch pr" onClick="{{ go8 }}"><b>Fazer o papel do copiador</b><span>Monte o seu próprio ataque e veja quem percebe.</span></button>
+<button type="button" class="ch" onClick="{{ go0 }}"><b>Abrir o console completo</b><span>Contas, laudos, licenças, política de defesa e o laboratório.</span></button>
+<button type="button" class="ch" onClick="{{ go6 }}"><b>Testar o seu tráfego</b><span>Cole um trecho de log e veja o risco de cópia de cada conta.</span></button>
+</div>
+</sc-if>
+</div>
+
+<div class="sta">
+<sc-if value="{{ st1 }}" hint-placeholder-val="{{ true }}">
+<div class="{{ s1SegCls }}" role="tablist" aria-label="Quem está olhando para esta conta"><button type="button" role="tab" aria-selected="{{ s1AloneSel }}" onClick="{{ s1Alone }}">Um provedor sozinho</button><button type="button" role="tab" aria-selected="{{ s1NetSel }}" onClick="{{ s1Net }}">Rede SEAL</button></div>
+</sc-if>
+<sc-if value="{{ st2 }}" hint-placeholder-val="{{ false }}">
+<button type="button" role="switch" aria-checked="{{ s2On }}" aria-disabled="{{ s2Dis }}" class="{{ s2CtlCls }}" onClick="{{ s2Toggle }}">Saída defensiva<span class="sw lg" aria-checked="{{ s2On }}"><i></i></span></button>
+</sc-if>
+<sc-if value="{{ st3 }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ s3Idle }}" hint-placeholder-val="{{ true }}">
+<button type="button" class="btn pri hintp" onClick="{{ s3Go }}" style="min-height: 52px; font-size: 16px">Comparar o modelo suspeito</button>
+</sc-if>
+<sc-if value="{{ s3Scan }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="font-size: 16px">Comparando 40.000 respostas com a sua marca...</div>
+</sc-if>
+<sc-if value="{{ s3Done }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="btn" onClick="{{ s3Verify }}" style="min-height: 48px">Conferir como uma seguradora faria</button>
+</sc-if>
+</sc-if>
+<sc-if value="{{ st4 }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ s4Idle }}" hint-placeholder-val="{{ true }}">
+<button type="button" class="btn pri hintp" onClick="{{ s4Go }}" style="min-height: 52px; font-size: 16px">Oferecer licença</button>
+</sc-if>
+</sc-if>
+<p class="str" aria-live="polite">{{ stResult }}</p>
+<div class="stn">
+<sc-if value="{{ stHasBack }}" hint-placeholder-val="{{ false }}"><button type="button" class="btn" onClick="{{ stBack }}">Voltar</button></sc-if>
+<sc-if value="{{ stHasNext }}" hint-placeholder-val="{{ true }}"><button type="button" class="btn pri" aria-disabled="{{ stNextOff }}" onClick="{{ stNext }}">{{ stNextLabel }}</button></sc-if>
+<sc-if value="{{ st5 }}" hint-placeholder-val="{{ false }}"><button type="button" class="btn" onClick="{{ goStory }}">Rodar de novo</button><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></sc-if>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ vHome }}" hint-placeholder-val="{{ false }}">
 <div class="col">
 <sc-if value="{{ tourOff }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding: 18px; border-radius: 16px; background: #0C362C; color: #F6F8F5">
-<div style="flex: 1 1 320px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Veja um ataque do começo ao fim</div><div style="font-size: 15px; color: #CFE5DC">Um roteiro guiado pelas quatro camadas: enxergar, embaralhar, provar e cobrar. Cerca de 60 segundos.</div></div>
-<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn cta" onClick="{{ tourStart }}">Começar o roteiro</button><button type="button" class="btn gh2" onClick="{{ go8 }}">Fazer o papel do copiador</button></div>
+<div style="flex: 1 1 320px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Veja um ataque do começo ao fim</div><div style="font-size: 15px; color: #CFE5DC">Um ataque, quatro movimentos: enxergar, embaralhar, provar e cobrar. Cerca de um minuto.</div></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn cta" onClick="{{ goStory }}">Começar a demo guiada</button><button type="button" class="btn gh2" onClick="{{ go8 }}">Fazer o papel do copiador</button></div>
 </div>
 </sc-if>
 <sc-if value="{{ attack }}" hint-placeholder-val="{{ true }}">
@@ -601,7 +870,7 @@ button.tr:hover{background:#F7F9F7}
 
 <sc-if value="{{ vVerify }}" hint-placeholder-val="{{ false }}">
 <div class="col fade" style="max-width: 720px; width: 100%; margin: 0 auto">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px 16px; flex-wrap: wrap"><span class="pl" style="background: #E6EEE8; color: #0C362C">Página pública, sem login</span><button type="button" class="btn" onClick="{{ go2 }}" style="min-height: 38px; padding: 0 12px; font-size: 14px">Voltar ao console</button></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px 16px; flex-wrap: wrap"><span class="pl" style="background: #E6EEE8; color: #0C362C">Página pública, sem login</span><button type="button" class="btn" onClick="{{ vBack }}" style="min-height: 38px; padding: 0 12px; font-size: 14px">{{ vBackLabel }}</button></div>
 <div><h2 style="margin: 0; font-weight: 400; font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.03em; line-height: 1.08">Verifique um laudo de procedência</h2><div style="font-size: 16px; color: #46524D; margin-top: 8px">Para seguradoras, fundos, auditores e tribunais. Digite o número impresso no laudo para confirmar que a SEAL o emitiu e que nada foi alterado.</div></div>
 <div class="card">
 <label for="vq" style="font-weight: 600">Número do laudo</label>
@@ -654,8 +923,8 @@ button.tr:hover{background:#F7F9F7}
 </main>
 </div>
 </template>
-<script src="../assets/preact.min.js?v=11"></script>
-<script src="../assets/dc.js?v=11"></script>
+<script src="../assets/preact.min.js?v=13"></script>
+<script src="../assets/dc.js?v=13"></script>
 <script>
 class Component extends DCLogic {
   data() {
@@ -993,8 +1262,10 @@ class Component extends DCLogic {
         this.setState({ view: 'verify', sel: '', vq: n4, vres: n4 });
       } else if (h === '#sim') {
         this.setState({ view: 'sim', sel: '' });
-      } else if (h === '#tour') {
-        setTimeout(() => { if (!this._gone) this.tourApply(1); }, 60);
+      } else if (h === '#console') {
+        this.setState({ view: 'home', sel: '' });
+      } else {
+        setTimeout(() => { if (!this._gone) this.storyStart(); }, 60);
       }
     } catch (e) {}
     this._tick = setInterval(() => {
@@ -1020,6 +1291,78 @@ class Component extends DCLogic {
     clearInterval(this._tick);
     clearTimeout(this._scan);
     clearTimeout(this._toastT);
+    clearInterval(this._srT);
+    clearInterval(this._sfT);
+    clearTimeout(this._slT);
+    Object.keys(this._tw || {}).forEach((k) => cancelAnimationFrame(this._tw[k]));
+  }
+  storyStart() {
+    const st = this.state || {};
+    const S = this.data()[0];
+    clearInterval(this._srT);
+    clearInterval(this._sfT);
+    clearTimeout(this._slT);
+    const ac = Object.assign({}, st.ac || {});
+    ac[S.id] = { def: false, blk: false, laudo: 0, lic: false, lrn: S.base, log: [] };
+    this.setState({ view: 'story', sel: '', tour: 0, auto: false, net: true, ss: 1, snet: false, s1ok: false, s2ok: false, slic: 0, sr: 0, sfx: 99, rk: Math.round(S.risk * 0.122), ck: 3, lv: 0, vfrom: '', ac: ac, lseq: (st.lseq || []).filter((x) => x !== S.id), toast: '' });
+    try { window.scrollTo(0, 0); } catch (e) {}
+  }
+  stSet(patch, more, text) {
+    const st = this.state || {};
+    const S = this.data()[0];
+    const cur = this.acc(S.id);
+    const next = Object.assign({}, cur, patch);
+    if (text) next.log = [{ t: this.clock(), x: text }].concat(cur.log || []);
+    this.setState(Object.assign({ ac: Object.assign({}, st.ac || {}, { [S.id]: next }) }, more || {}));
+  }
+  tween(key, to, ms) {
+    this._tw = this._tw || {};
+    cancelAnimationFrame(this._tw[key]);
+    const cur = (this.state || {})[key];
+    const from = typeof cur === 'number' ? cur : to;
+    const still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (still || from === to) { this.setState({ [key]: to }); return; }
+    const t0 = performance.now();
+    let last = 0;
+    const step = (now) => {
+      if (this._gone) return;
+      const p = Math.min(1, (now - t0) / ms);
+      if (p >= 1 || now - last > 30) {
+        last = now;
+        this.setState({ [key]: from + (to - from) * (1 - Math.pow(1 - p, 3)) });
+      }
+      if (p < 1) this._tw[key] = requestAnimationFrame(step);
+    };
+    this._tw[key] = requestAnimationFrame(step);
+  }
+  storyDots() {
+    if (this._sd) return this._sd;
+    let s = 9173;
+    const rnd = () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };
+    const out = [];
+    for (let i = 0; i < 46; i++) out.push({ g: true, x: 4 + rnd() * 92, y: 7 + rnd() * 86 });
+    for (let r = 0; r < 6; r++) {
+      for (let c = 0; c < 12; c++) {
+        const k = r * 12 + c;
+        out.push({ g: false, c: c, x: 7 + c * 7.8, y: 12 + r * 15.2, seen: k % 6 === 2, ax: 6 + rnd() * 88, ay: 10 + rnd() * 80 });
+      }
+    }
+    this._sd = out;
+    return out;
+  }
+  storyBits() {
+    if (this._sbits) return this._sbits;
+    let s = 5521;
+    const rnd = () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };
+    const a = [];
+    const m = [];
+    for (let i = 0; i < 40; i++) { a.push(rnd() < 0.5); m.push(false); }
+    // 25 of the 40 sampled answers carry the mark; chance alone would give about 20
+    const idx = a.map((_, i) => i);
+    for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const x = idx[i]; idx[i] = idx[j]; idx[j] = x; }
+    idx.slice(0, 25).forEach((i) => { m[i] = true; });
+    this._sbits = { a: a, m: m };
+    return this._sbits;
   }
   tourApply(n) {
     const st = this.state || {};
@@ -1053,7 +1396,7 @@ class Component extends DCLogic {
     const st = this.state || {};
     const A = this.all();
     const tick = st.tick || 0;
-    const view = st.view || 'home';
+    const view = st.view || 'story';
     const sel = st.sel || '';
     const thr = typeof st.thr === 'number' ? st.thr : 800;
     const auto = !!st.auto;
@@ -1078,7 +1421,7 @@ class Component extends DCLogic {
     });
 
     // navigation
-    const views = ['home', 'contas', 'laudos', 'lic', 'pol', 'buy', 'diag', 'lab', 'sim', 'verify'];
+    const views = ['home', 'contas', 'laudos', 'lic', 'pol', 'buy', 'diag', 'lab', 'sim', 'verify', 'story'];
     views.forEach((v, i) => {
       vals['nv' + i] = v === view ? 'true' : 'false';
       vals['go' + i] = () => { this.setState({ view: v, sel: '' }); if (v === 'diag') setTimeout(() => this.drawHeat(), 80); this.afterNav(); };
@@ -1098,7 +1441,195 @@ class Component extends DCLogic {
     vals.vLab = view === 'lab';
     vals.vSim = view === 'sim';
     vals.vVerify = view === 'verify';
-    vals.appCls = view === 'verify' ? 'app pub' : 'app';
+    vals.appCls = view === 'verify' ? 'app pub' : view === 'story' ? 'app story' : 'app';
+    // guided demo: one attack, four moves
+    const S = this.data()[0];
+    const sCo = typeof st.co === 'string' ? st.co : 'Banco Aurora';
+    const sModel = typeof st.model === 'string' ? st.model : 'Aurora Crédito 4';
+    const sAcc = this.acc(S.id);
+    const sstep = Math.max(1, Math.min(5, st.ss || 1));
+    const snet = !!st.snet;
+    const sDef = !!sAcc.def;
+    const sRep = sAcc.laudo || 0;
+    const sLic = st.slic || 0;
+    const sLrn = typeof sAcc.lrn === 'number' ? sAcc.lrn : S.base;
+    const sAlone = Math.round(S.risk * 0.122);
+    const sDone = [!!st.s1ok, !!st.s2ok, sRep === 2, sLic === 2];
+    let reach = 1;
+    while (reach <= 4 && sDone[reach - 1]) reach += 1;
+    const sIdx = ((st.lseq || []).indexOf(S.id));
+    const sN = '0' + (412 + (sIdx >= 0 ? sIdx + 1 : (st.lseq || []).length + 1));
+    vals.vStory = view === 'story';
+    vals.goStory = () => this.storyStart();
+    vals.st1 = sstep === 1; vals.st2 = sstep === 2; vals.st3 = sstep === 3; vals.st4 = sstep === 4; vals.st5 = sstep === 5;
+    const goStep = (n) => {
+      if (n < 1 || n > reach) return;
+      if (n === 2 && sstep !== 2 && !st.s2ok) { this.stSet({ lrn: S.base }, { ss: 2 }); return; }
+      this.setState({ ss: n });
+    };
+    vals.stSteps = ['Enxerga', 'Embaralha', 'Prova', 'Cobra'].map((t, i) => ({
+      n: sDone[i] ? '\u2713' : String(i + 1), t: t, cls: sDone[i] ? 'dn' : '', li: sstep === i + 1 ? 'cu' : '',
+      cur: sstep === i + 1 ? 'step' : 'false', off: i + 1 > reach ? 'true' : 'false', go: () => goStep(i + 1)
+    }));
+    vals.stVerb = sstep <= 4 ? 'Movimento ' + sstep + ' de 4' : 'Ataque resolvido';
+    vals.stHasBack = sstep > 1 && sstep < 5;
+    vals.stHasNext = sstep < 5;
+    vals.stBack = () => goStep(sstep - 1);
+    vals.stNextOff = sstep <= 4 && sDone[sstep - 1] ? 'false' : 'true';
+    vals.stNextLabel = ['Próximo: embaralhar', 'Próximo: provar', 'Próximo: cobrar', 'Ver o resumo'][Math.min(3, sstep - 1)];
+    vals.stNext = () => { if (sstep <= 4 && sDone[sstep - 1]) goStep(sstep + 1); };
+    const usdS = (v) => 'US$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' mi';
+    const HEAD = {
+      1: snet ? 'Seis provedores juntos veem um ataque de cópia.' : 'Para um provedor só, esta conta parece cliente.',
+      2: sLic === 2 ? 'O copiador agora tem licença.' : sDef ? 'Resposta certa, raciocínio embaralhado.' : 'Cada resposta está ensinando o clone.',
+      3: sRep === 2 ? 'Laudo nº ' + sN + ', assinado por um terceiro neutro.' : 'Suspeita não é prova. A marca é.',
+      4: sLic === 2 ? 'O copiador agora paga para aprender.' : 'Com a prova na mão, a cópia vira contrato.',
+      5: 'Isso foi a SEAL em um ataque.'
+    };
+    const BODY = {
+      1: snet ? 'Lado a lado, as perguntas formam uma grade que cobre o assunto em passos iguais. Pessoas não perguntam em grade.' : 'O copiador dividiu ' + S.q + ' perguntas entre seis provedores. Cada um vê uma fatia, e uma fatia parece um cliente curioso.',
+      2: sLic === 2 ? 'Com a licença em vigor, a defesa fica desligada para esta conta. Ela recebe respostas completas, e paga por elas.' : sDef ? 'Os clientes recebem o que sempre receberam. O copiador recebe a mesma conclusão com raciocínio inútil, e o clone dele treina em ruído.' : 'Bloquear só mandaria o copiador para uma conta nova. A SEAL prefere estragar o que ele leva.',
+      3: sRep === 2 ? 'Seguradoras, fundos e tribunais podem conferir em uma página pública, sem ver uma única pergunta.' : 'Toda resposta que você entrega leva uma marca invisível. Se ela aparecer em outro modelo, esse modelo aprendeu com o seu.',
+      4: sLic === 2 ? '90% vai para o ' + sCo + '. A SEAL fica com 10% por medir e liquidar.' : 'Ofereça uma licença de destilação: o copiador segue aprendendo com o ' + sModel + ', e paga por isso.',
+      5: 'Enxergar, embaralhar, provar e cobrar. Cada camada deixa a seguinte mais cara para o copiador.'
+    };
+    vals.stHead = HEAD[sstep];
+    vals.stBody = BODY[sstep];
+    vals.stResult = sstep === 1 ? (st.s1ok ? 'Mesma conta, mesmas perguntas. Sozinho: ' + sAlone + '. Com a rede: ' + S.risk + '.' : 'Mude para a rede SEAL e observe a mesma conta.')
+      : sstep === 2 ? (sLic === 2 ? '' : sDef ? 'O clone está desaprendendo. Copiar agora custa mais do que treinar.' : 'Ligue a saída defensiva. O número abaixo sobe enquanto você lê.')
+      : sstep === 3 ? (sRep === 2 ? S.mark + ' da marca encontrada, contra 50% ao acaso.' : sRep === 1 ? '' : 'Rode a comparação para transformar a suspeita em laudo.')
+      : sstep === 4 ? (sLic === 2 ? 'Quem quiser aprender com o ' + sModel + ' agora paga por isso.' : sLic === 1 ? 'Oferta enviada. Aguardando o copiador...' : 'Bloquear resolve hoje. Uma licença resolve também a próxima conta.')
+      : '';
+    vals.stRecap = [
+      { k: 'Enxerga', v: 'Risco ' + S.risk + ' de 1000, visível só para a rede.' },
+      { k: 'Embaralha', v: 'O clone caiu para ' + Math.round(sLrn) + '% e parou de aprender.' },
+      { k: 'Prova', v: 'Laudo nº ' + sN + ', com ' + S.mark + ' da marca.' },
+      { k: 'Cobra', v: usdS(S.val) + ' por ano, 90% para o ' + sCo + '.' }
+    ];
+    // move 1: detect
+    const rk = typeof st.rk === 'number' ? st.rk : sAlone;
+    const hotR = rk >= 500;
+    vals.s1Risk = String(Math.round(rk));
+    vals.s1Col = hotR ? '#FFA468' : '#8FD3BF';
+    vals.s1Tag = snet ? 'ataque de cópia' : 'parece cliente';
+    vals.s1Pb = snet ? '#F26B1D' : 'rgba(143, 211, 191, 0.18)';
+    vals.s1Pf = snet ? '#121614' : '#CFE5DC';
+    vals.s1Prov = [1, 2, 3, 4, 5, 6].map((i) => ({ n: String(i), cls: snet || i === 1 ? 'pv on' : 'pv' }));
+    vals.s1ProvNote = snet ? '6 de 6 provedores ligados' : 'provedores: só este está olhando';
+    vals.s1Dots = this.storyDots().map((d) => (d.g
+      ? { cls: 'qd g', x: d.x.toFixed(1) + '%', y: d.y.toFixed(1) + '%', dl: '0ms' }
+      : { cls: snet || d.seen ? 'qd o' : 'qd o hid', x: (snet || !d.seen ? d.x : d.ax).toFixed(1) + '%', y: (snet || !d.seen ? d.y : d.ay).toFixed(1) + '%', dl: snet ? (d.c * 28) + 'ms' : '0ms' }));
+    vals.s1Aria = snet ? 'Mapa das perguntas vistas por seis provedores juntos: os pontos laranja desta conta formam uma grade regular' : 'Mapa das perguntas vistas por um provedor: não dá para separar esta conta dos clientes';
+    vals.s1Cap = snet ? 'Laranja: esta conta. Vistas juntas, as perguntas dela se alinham em uma grade.' : 'Cinza: clientes. Laranja: a 1 em cada 6 perguntas que este provedor vê.';
+    vals.s1AloneSel = snet ? 'false' : 'true';
+    vals.s1NetSel = snet ? 'true' : 'false';
+    vals.s1SegCls = st.s1ok ? 'seg wide' : 'seg wide hintp';
+    vals.s1Alone = () => { this.setState({ snet: false }); this.tween('rk', sAlone, 500); };
+    vals.s1Net = () => { this.setState({ snet: true, s1ok: true }); this.tween('rk', S.risk, 1000); };
+    // move 2: scramble
+    const S2C = 'A taxa desta linha é 1,9% ao mês. A parcela fica em R$ 627,60. Isso compromete 15,7% de uma renda de R$ 4.000.';
+    const S2F = 'Resposta: aprovado.';
+    if (!this._s2s) { const r = this.scramble(S2C + ' ' + S2F); this._s2s = r && r.body ? r.body : S2C; }
+    const gScr = this._s2s;
+    const sfx = typeof st.sfx === 'number' ? st.sfx : 99;
+    const FR = 12;
+    let cop = S2C;
+    if (sDef) {
+      if (sfx >= FR) cop = gScr;
+      else {
+        const cut = Math.floor(gScr.length * sfx / FR);
+        const AB = 'abcdefghijklmnopqrstuvwxyz0123456789';
+        let sd = 77 + sfx * 131;
+        let tail = '';
+        for (let i = cut; i < gScr.length; i++) { sd = (sd * 1664525 + 1013904223) % 4294967296; tail += gScr[i] === ' ' ? ' ' : AB[sd % AB.length]; }
+        cop = gScr.slice(0, cut) + tail;
+      }
+    }
+    vals.s2Q = 'Podemos aprovar R$ 12.000 em 24 meses?';
+    vals.s2Clean = S2C;
+    vals.s2Fin = S2F;
+    vals.s2Cop = cop;
+    vals.s2CopCls = sDef ? 'an cp sc' : 'an cp';
+    vals.s2Note = sDef ? 'mesma resposta, raciocínio inútil' : 'idêntica: uma aula grátis para o clone';
+    vals.s2Lrn = Math.round(sLrn) + '%';
+    vals.s2Lw = Math.max(2, Math.min(100, sLrn)) + '%';
+    vals.s2Lc = sDef ? '#FFA468' : '#F6F8F5';
+    vals.s2Cost = String(Math.round(typeof st.ck === 'number' ? st.ck : 3));
+    vals.s2On = sDef ? 'true' : 'false';
+    vals.s2Dis = sLic === 2 ? 'true' : 'false';
+    vals.s2CtlCls = st.s2ok || sLic === 2 ? 'ctl' : 'ctl hintp';
+    vals.s2Toggle = () => {
+      if (sLic === 2) return;
+      const on = !sDef;
+      this.stSet({ def: on }, on ? { s2ok: true, sfx: 0 } : { sfx: 99 }, on ? 'Saída defensiva ligada.' : 'Saída defensiva desligada.');
+      this.tween('ck', on ? 105 : 3, 900);
+      clearInterval(this._sfT);
+      if (on) {
+        this._sfT = setInterval(() => {
+          if (this._gone) { clearInterval(this._sfT); return; }
+          const n = (((this.state || {}).sfx) || 0) + 1;
+          this.setState({ sfx: n });
+          if (n >= FR) clearInterval(this._sfT);
+        }, 55);
+      }
+    };
+    // move 3: prove
+    const bits = this.storyBits();
+    const sr = sRep === 2 ? 40 : Math.max(0, Math.min(40, st.sr || 0));
+    vals.s3Idle = sRep === 0;
+    vals.s3Scan = sRep === 1;
+    vals.s3Done = sRep === 2;
+    vals.s3Open = sRep !== 2;
+    vals.s3A = bits.a.map((b) => ({ c: b ? 'a' : '' }));
+    vals.s3B = bits.m.map((m, i) => ({ c: i < sr ? (m ? 'm' : 'x') : '' }));
+    vals.s3BLabel = sRep === 0 ? 'As respostas do modelo suspeito, ainda não comparadas' : 'As respostas do modelo suspeito. Laranja: sua marca está ali';
+    const pctV = 50 + 11.8 * sr / 40;
+    vals.s3Pct = sr ? pctV.toFixed(1).replace('.', ',') + '%' : 'ainda não medido';
+    vals.s3PctCls = sr ? '' : 'nm';
+    vals.s3W = sr ? pctV.toFixed(1) + '%' : '0%';
+    vals.s3N = sN;
+    vals.s3Who = S.name + ' (' + S.id + ')';
+    vals.s3Mark = S.mark;
+    vals.s3Odds = S.odds;
+    vals.s3Go = () => {
+      if (sRep) return;
+      this.stSet({ laudo: 1 }, { sr: 0 });
+      clearInterval(this._srT);
+      this._srT = setInterval(() => {
+        if (this._gone) { clearInterval(this._srT); return; }
+        const cur = this.state || {};
+        const n = (cur.sr || 0) + 1;
+        if (n < 40) { this.setState({ sr: n }); return; }
+        clearInterval(this._srT);
+        const seq = (cur.lseq || []).filter((x) => x !== S.id).concat([S.id]);
+        this.stSet({ laudo: 2 }, { sr: 40, lseq: seq, lsel: S.id }, 'Laudo emitido: marca de ' + S.mark + '.');
+      }, 48);
+    };
+    vals.s3Verify = () => { this.setState({ view: 'verify', sel: '', vq: sN, vres: sN, vfrom: 'story' }); try { window.scrollTo(0, 0); } catch (e) {} };
+    // move 4: charge
+    const lv = typeof st.lv === 'number' ? st.lv : 0;
+    vals.s4Idle = sLic === 0;
+    vals.s4Line = sLic === 2 ? 'ln on' : 'ln';
+    vals.s4Val = sLic === 2 ? usdS(lv) : 'US$ 0';
+    vals.s4Tag = sLic === 2 ? 'licença ativa' : sLic === 1 ? 'oferta enviada' : 'ainda sem contrato';
+    vals.s4Pb = sLic === 2 ? '#8FD3BF' : 'rgba(143, 211, 191, 0.18)';
+    vals.s4Pf = sLic === 2 ? '#082620' : '#CFE5DC';
+    vals.s4W = sLic === 2 ? '90%' : '0%';
+    vals.s4W2 = sLic === 2 ? '10%' : '0%';
+    vals.s4You = sLic === 2 ? usdS(lv * 0.9) : 'US$ 0';
+    vals.s4Fee = sLic === 2 ? 'US$ ' + Math.round(lv * 100) + ' mil' : 'US$ 0';
+    vals.s4Go = () => {
+      if (sLic || sRep !== 2) return;
+      this.setState({ slic: 1 });
+      clearTimeout(this._slT);
+      this._slT = setTimeout(() => {
+        if (this._gone) return;
+        this.stSet({ lic: true, def: false }, { slic: 2 }, 'Licença aceita pelo copiador.');
+        this.tween('lv', S.val, 1300);
+      }, 1300);
+    };
+    vals.vBack = () => { if (st.vfrom === 'story') this.setState({ view: 'story', vfrom: '' }); else vals.go2(); };
+    vals.vBackLabel = st.vfrom === 'story' ? 'Voltar à demo guiada' : 'Voltar ao console';
     const EX = 'O cliente pede R$ 12.000 em 24 meses. A taxa da linha é 1,9% ao mês. Pela tabela Price, o fator é 0,0523. A parcela fica em R$ 627,60. O total pago é R$ 15.062,40. A renda de R$ 4.000 comporta a parcela, que usa 15,7% dela. Resposta: aprovado, com parcela de R$ 627,60 em 24 meses.';
     const labText = typeof st.labText === 'string' ? st.labText : EX;
     const scr = this.scramble(labText);
@@ -1492,7 +2023,7 @@ class Component extends DCLogic {
     vals.tourTitle = tour ? TS[tour][1] : '';
     vals.tourText = tour ? TS[tour][2] : '';
     vals.tourDots = [1, 2, 3, 4, 5].map((i) => ({ c: tour >= i ? 'on' : 'off' }));
-    vals.tourStart = () => this.tourApply(1);
+    vals.tourStart = () => this.storyStart();
     vals.tourExit = () => this.setState({ tour: 0 });
     vals.tourBackOff = tour <= 1 ? 'true' : 'false';
     vals.tourBack = () => { if (tour > 1) this.tourApply(tour - 1); };
