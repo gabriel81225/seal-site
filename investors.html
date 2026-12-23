@@ -153,6 +153,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 .wave .wn{font-weight:300;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.035em;line-height:1.05;margin-bottom:10px}
 .wave .wl{font-size:13px;opacity:.7;margin-top:6px}
 .wave .wv{font-size:16px;line-height:1.25}
+.wave .wa{position:relative;width:2px;height:14px;background:currentColor;opacity:.55;margin:6px 0 8px 5px}
+.wave .wa:after{content:"";position:absolute;left:-3px;bottom:0;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
 .wave[aria-pressed="true"]{background:#0C362C;border-color:#0C362C;color:#F6F8F5}
 .ic{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;border:2px solid;box-sizing:border-box;vertical-align:middle}
 @keyframes march{to{stroke-dashoffset:-22}}
@@ -164,6 +166,37 @@ button{font:inherit;cursor:pointer;color:inherit}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,107,29,.7)}100%{box-shadow:0 0 0 14px rgba(242,107,29,0)}}
 @keyframes growx{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @supports (animation-timeline:scroll()){.sd .prog{animation:growx linear both;animation-timeline:scroll(root block)}}
+.tldr .g3{gap:14px 28px}
+.tldr{display:flex;flex-direction:column;gap:16px;padding:clamp(40px,5vw,68px) 0 clamp(36px,4.5vw,60px)}
+.tl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
+.tl3:before{content:"";position:absolute;left:7px;right:0;top:6px;height:2px;background:linear-gradient(90deg,#B4C2BA 0%,#B4C2BA 60%,#D9540F 100%)}
+.tl3>div{position:relative;display:flex;flex-direction:column;gap:2px;padding:26px 16px 0 0}
+.tl3 i{position:absolute;left:0;top:0;width:14px;height:14px;border-radius:50%;background:#F6F8F5;border:2px solid #121614;box-sizing:border-box}
+.tl3 b{font-weight:400;font-size:22px;letter-spacing:-.02em;line-height:1.15}
+.tl3 .hot i{background:#F26B1D;border-color:#F26B1D}
+.tl3 .hot .sm{color:#B5450C}
+.why{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:18px;background:#FFFFFF;min-width:0}
+.why .ic,.nope .ic{flex:none;width:44px;height:44px;border-radius:12px;background:#E6EEE8;color:#0C362C;display:flex;align-items:center;justify-content:center}
+.why b,.nope b{display:block;font-weight:600;font-size:19px;line-height:1.2}
+.why em,.nope em{display:block;font-style:normal;font-size:16px;color:#46524D;margin-top:4px}
+.nope{display:flex;gap:14px;align-items:center;padding-top:14px;border-top:2px solid #121614;min-width:0}
+.nope .ic{background:transparent;border:1.5px solid #121614;border-radius:50%;color:#121614}
+.fun{gap:14px}
+.fun svg{width:100%;height:auto;display:block}
+.fun .ln{fill:none;stroke:#F26B1D;stroke-width:1.5;stroke-opacity:.7;stroke-dasharray:4 7;animation:funm 1.4s linear infinite}
+@keyframes funm{to{stroke-dashoffset:-22}}
+.funl{display:flex;justify-content:space-between;gap:16px;font-size:16px;color:#CFE5DC}
+.funl b{display:block;color:#F6F8F5;font-weight:600;font-size:19px}
+.funl span:last-child{text-align:right}
+.funl span:last-child b{color:#FFA468}
+.vs{display:flex;flex-direction:column;gap:8px;border-top:1px solid rgba(143,211,191,.35);padding-top:16px;min-width:0}
+.vs svg{width:100%;max-width:360px;height:auto;display:block;margin-bottom:6px}
+.vs b{font-weight:600}
+.flowc{position:relative}
+@media(min-width:861px){.flowc:not(:last-child):after{content:"";position:absolute;right:-12px;top:50%;width:8px;height:8px;border-top:2px solid #121614;border-right:2px solid #121614;transform:translateY(-50%) rotate(45deg);z-index:1}}
+@media(max-width:600px){.wv4{grid-template-columns:repeat(2,minmax(0,1fr))}.wv4 .wave{padding:14px}}
+@media(max-width:620px){.tl3{grid-template-columns:minmax(0,1fr);gap:16px}.tl3:before{left:6px;right:auto;top:6px;bottom:6px;width:2px;height:auto;background:linear-gradient(180deg,#B4C2BA 0%,#B4C2BA 60%,#D9540F 100%)}.tl3>div{padding:0 0 0 30px}.tl3 i{top:4px}}
+@media(prefers-reduced-motion:reduce){.fun .ln{animation:none}}
 @media(prefers-reduced-motion:reduce){.fade,.ring,.pulse,.gok,.half1,.half2,.trail,.orbit{animation:none}html{scroll-behavior:auto}}
 @media(max-width:1040px){.lay{grid-template-columns:minmax(0,1fr)}.rail{display:none}}
 @media(max-width:860px){.mtg,.fyg{grid-template-columns:minmax(0,1fr)}.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.hidem{display:none!important}}
@@ -273,38 +306,35 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 <div style="min-width: 0">
 
+<div class="tldr">
+<h2 class="h3">The rationale in three sentences</h2>
+<div class="g3">
+<sc-for list="{{ lines }}" as="l" hint-placeholder-count="3">
+<div style="border-top: 2px solid #F26B1D; padding-top: 14px; display: flex; flex-direction: column; gap: 8px"><div style="font-weight: 400; font-size: 26px; letter-spacing: -0.025em; line-height: 1.12">{{ l.t }}</div><div class="sm">{{ l.d }}</div></div>
+</sc-for>
+</div>
+</div>
+
 <section id="s-porque" class="sec">
 <p class="lab"><b>01</b>Why now</p>
 <h2 class="h2">Every technology wave creates its own security layer. This is AI's.</h2>
-<p class="lead">In the 2020s, companies raced to use AI. In the 2030s, what they built became the asset to protect.</p>
 
 <div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><h3 class="h3">Four waves, the same sequence</h3><span class="sm">Tap a wave</span></div>
-<div class="g4">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><h3 class="h3">Four waves: what got exposed, and the layer that followed</h3><span class="sm">Tap a wave</span></div>
+<div class="g4 wv4">
 <sc-for list="{{ waves }}" as="w" hint-placeholder-count="4">
-<button type="button" class="wave" aria-pressed="{{ w.on }}" onClick="{{ w.go }}"><span class="we">{{ w.era }}</span><span class="wn">{{ w.name }}</span><span class="wl">What got exposed</span><span class="wv">{{ w.asset }}</span><span class="wl">Layer that emerged</span><span class="wv" style="font-weight: 600">{{ w.layer }}</span></button>
+<button type="button" class="wave" aria-pressed="{{ w.on }}" onClick="{{ w.go }}"><span class="we">{{ w.era }}</span><span class="wn">{{ w.name }}</span><span class="wv">{{ w.asset }}</span><span class="wa" aria-hidden="true"></span><span class="wv" style="font-weight: 600">{{ w.layer }}</span></button>
 </sc-for>
 </div>
 <p aria-live="polite" style="margin: 0; font-size: 20px; max-width: 760px; min-height: 60px">{{ waveText }}</p>
 </div>
 
-<div class="mist" style="gap: 18px">
-<h3 class="h3">From 2023 to 2035, in three stages</h3>
-<div class="g3" style="gap: 20px">
-<div style="border-top: 2px solid #121614; padding-top: 12px"><div class="sm">2023 to 2027</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The race</div><div style="font-size: 16px">AI-native companies are born, and traditional ones start using AI every day.</div></div>
-<div style="border-top: 2px solid #121614; padding-top: 12px"><div class="sm">2028 to 2031</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The model becomes the asset</div><div style="font-size: 16px">Every company trains its own on its own data. Agents talk to agents over APIs.</div></div>
-<div style="border-top: 2px solid #B5450C; padding-top: 12px"><div class="sm" style="color: #B5450C">2032 to 2035</div><div style="font-weight: 400; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 6px">The asset is exposed</div><div style="font-size: 16px">Whoever can ask can copy. Protecting the model enters the budget, the insurance policy and the due diligence.</div></div>
-</div>
+<div class="tl3" role="list" aria-label="From 2023 to 2035, in three stages">
+<div role="listitem"><i></i><span class="sm">2023 to 2027</span><b>The race</b></div>
+<div role="listitem"><i></i><span class="sm">2028 to 2031</span><b>The model becomes the asset</b></div>
+<div role="listitem" class="hot"><i></i><span class="sm">2032 to 2035</span><b>The asset is exposed</b></div>
 </div>
 
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 class="h3">Why we chose this problem</h3>
-<div class="g3">
-<div class="card" style="gap: 6px"><div style="font-weight: 600; font-size: 20px">It is inevitable</div><div class="sm" style="font-size: 16px">The more a model is worth, the bigger the incentive to copy it. The problem grows along with AI.</div></div>
-<div class="card" style="gap: 6px"><div style="font-weight: 600; font-size: 20px">Nobody solves it alone</div><div class="sm" style="font-size: 16px">Each provider sees only its own traffic. The solution has to be a network, and networks are a scale business.</div></div>
-<div class="card" style="gap: 6px"><div style="font-weight: 600; font-size: 20px">It becomes infrastructure</div><div class="sm" style="font-size: 16px">Like anti-fraud in payments: once insurers and auditors require it, nobody operates without it.</div></div>
-</div>
-</div>
 </section>
 
 <section id="s-tese" class="sec">
@@ -345,7 +375,6 @@ button{font:inherit;cursor:pointer;color:inherit}
 <dl class="kv" style="margin: 0; grid-template-columns: 116px minmax(0, 1fr); gap: 10px 16px">
 <dt>We sell</dt><dd>{{ actSell }}</dd>
 <dt>Who pays</dt><dd>{{ actPay }}</dd>
-<dt>Role of the network</dt><dd>{{ actNet }}</dd>
 <dt>Where we are</dt><dd style="font-weight: 500">{{ actNow }}</dd>
 </dl>
 </div>
@@ -353,7 +382,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 </div>
 
 <div class="card" style="gap: 18px">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><h3 class="h3">The network effect</h3><span class="sm">Every new provider improves the defense for all. Tap a step.</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><h3 class="h3">The network effect</h3><span class="sm">Tap a step</span></div>
 <div class="mtg fyg">
 <div class="fy">
 <svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="140" style="fill: none; stroke: #E6EEE8; stroke-width: 24"></circle><path d="M200.0 60.0A140 140 0 0 1 333.1 156.7" style="fill: none; stroke: {{ fa0 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M294.6 96.8L283.9 73.2L270.6 93.3Z" style="fill: {{ fa0 }}; transition: fill 0.4s ease"></path><path d="M333.1 156.7A140 140 0 0 1 282.3 313.3" style="fill: none; stroke: {{ fa1 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M327.4 258.1L346.5 240.6L323.3 234.2Z" style="fill: {{ fa1 }}; transition: fill 0.4s ease"></path><path d="M282.3 313.3A140 140 0 0 1 117.7 313.3" style="fill: none; stroke: {{ fa2 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M184.2 339.1L206.6 351.9L205.6 327.9Z" style="fill: {{ fa2 }}; transition: fill 0.4s ease"></path><path d="M117.7 313.3A140 140 0 0 1 66.9 156.7" style="fill: none; stroke: {{ fa3 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M62.8 227.9L57.6 253.2L80.1 244.8Z" style="fill: {{ fa3 }}; transition: fill 0.4s ease"></path><path d="M66.9 156.7A140 140 0 0 1 200.0 60.0" style="fill: none; stroke: {{ fa4 }}; stroke-width: 6; stroke-linecap: round; transition: stroke 0.4s ease"></path><path d="M131.1 78.2L105.4 81.0L120.3 99.8Z" style="fill: {{ fa4 }}; transition: fill 0.4s ease"></path><g class="orbit"><circle cx="200" cy="60" r="5" style="fill: #F26B1D"></circle><circle cx="200" cy="60" r="11" style="fill: #F26B1D; opacity: 0.25"></circle></g></svg>
@@ -377,9 +406,9 @@ button{font:inherit;cursor:pointer;color:inherit}
 </div>
 
 <div class="g3">
-<div style="border-top: 2px solid #121614; padding-top: 14px"><div style="font-weight: 600">We don't read content.</div><div class="sm">The network receives distances between questions, never the text.</div></div>
-<div style="border-top: 2px solid #121614; padding-top: 14px"><div style="font-weight: 600">We don't train models.</div><div class="sm">The referee cannot compete with those it protects.</div></div>
-<div style="border-top: 2px solid #121614; padding-top: 14px"><div style="font-weight: 600">We don't sell data.</div><div class="sm">The traffic belongs to the provider. SEAL returns only the risk.</div></div>
+<div class="nope"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z"></path><circle cx="12" cy="12" r="2"></circle><path d="M4 4l16 16" style="stroke: #D9540F; stroke-width: 2.2"></path></svg></span><div><b>We don't read content.</b><em>Only distances between questions.</em></div></div>
+<div class="nope"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round"><rect x="7" y="7" width="10" height="10" rx="2"></rect><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"></path><path d="M4 4l16 16" style="stroke: #D9540F; stroke-width: 2.2"></path></svg></span><div><b>We don't train models.</b><em>A referee cannot compete.</em></div></div>
+<div class="nope"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round"><ellipse cx="12" cy="6" rx="7" ry="3"></ellipse><path d="M5 6v12c0 2 3 3 7 3s7-1 7-3V6"></path><path d="M5 12c0 2 3 3 7 3s7-1 7-3"></path><path d="M4 4l16 16" style="stroke: #D9540F; stroke-width: 2.2"></path></svg></span><div><b>We don't sell data.</b><em>Traffic stays with the provider.</em></div></div>
 </div>
 </section>
 
@@ -389,14 +418,14 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div class="g2" style="align-items: stretch">
 <div class="card">
 <h3 class="h3">AI infrastructure for inference</h3>
-<div class="sm">Global revenue, in $ billions. Projected to grow 39% a year through 2030.</div>
+<div class="sm">In $ billions a year, growing 39% a year through 2030.</div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: end; height: 240px; margin-top: 8px">
 <sc-for list="{{ mkBars }}" as="b" hint-placeholder-count="3">
 <div style="display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; height: 100%"><div class="big" style="font-size: 30px">{{ b.v }}</div><div style="height: {{ b.h }}; border-radius: 10px 10px 0 0; background: {{ b.bg }}; transition: height 1s cubic-bezier(.2,.7,.2,1)"></div></div>
 </sc-for>
 </div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; border-top: 1px solid #C9D3CC; padding-top: 8px; font-size: 15px"><span>2025</span><span>2030, projected</span><span>2035, SEAL estimate</span></div>
-<p class="note">Source for 2025 and 2030: 451 Research, S&amp;P Global, May 2026. Payments anti-fraud, for comparison: $32 billion a year (MarketsandMarkets, 2025).</p>
+<p class="note">Source: 451 Research, S&amp;P Global, May 2026. Payments anti-fraud today: $32 billion a year (MarketsandMarkets, 2025).</p>
 </div>
 <div class="card">
 <h3 class="h3">How much of it is our market</h3>
@@ -423,14 +452,18 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div style="border-top: 2px solid {{ p.c }}; padding-top: 14px; display: flex; flex-direction: column; gap: 6px"><div class="big" style="font-size: clamp(40px, 4.4vw, 60px); color: {{ p.c }}">{{ p.v }}</div><div style="font-weight: 500; line-height: 1.3">{{ p.t }}</div><div class="sm">{{ p.s }}</div></div>
 </sc-for>
 </div>
+<div class="dark fun" role="img" aria-label="24,000 accounts that each look like a customer feed one copied model">
+<svg viewBox="0 0 720 190" aria-hidden="true"><circle cx="22" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="44" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="66" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="88" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="110" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="132" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="154" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="176" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="198" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="220" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="242" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="264" cy="20" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="22" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="44" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="66" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="88" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="110" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="132" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="154" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="176" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="198" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="220" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="242" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="264" cy="50" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="22" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="44" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="66" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="88" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="110" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="132" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="154" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="176" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="198" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="220" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="242" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="264" cy="80" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="22" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="44" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="66" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="88" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="110" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="132" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="154" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="176" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="198" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="220" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="242" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="264" cy="110" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="22" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="44" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="66" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="88" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="110" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="132" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="154" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="176" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="198" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="220" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="242" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="264" cy="140" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="22" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="44" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="66" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="88" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="110" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="132" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="154" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><circle cx="176" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.85"></circle><circle cx="198" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.55"></circle><circle cx="220" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.75"></circle><circle cx="242" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.45"></circle><circle cx="264" cy="170" r="4" style="fill: #8FD3BF; opacity: 0.65"></circle><path class="ln" d="M278 20 C 420 20, 480 95, 602 95"></path><path class="ln" d="M278 50 C 420 50, 480 95, 602 95"></path><path class="ln" d="M278 80 C 420 80, 480 95, 602 95"></path><path class="ln" d="M278 110 C 420 110, 480 95, 602 95"></path><path class="ln" d="M278 140 C 420 140, 480 95, 602 95"></path><path class="ln" d="M278 170 C 420 170, 480 95, 602 95"></path><circle cx="650" cy="95" r="44" style="fill: none; stroke: #F26B1D; stroke-opacity: 0.35; stroke-width: 1.5"></circle><circle cx="650" cy="95" r="30" style="fill: #F26B1D"></circle></svg>
+<div class="funl"><span><b>24,000 accounts</b>each one looks like a customer</span><span><b>One clone</b>built from what they asked</span></div>
+</div>
 <div class="mist">
 <h3 class="h3">Vitamin or painkiller?</h3>
-<p style="margin: 0">Take SEAL away from a provider for a week. What happens?</p>
+<p style="margin: 0">Take SEAL away from a provider for a week.</p>
 <div class="chips">
 <button type="button" class="chip" aria-pressed="{{ isVit }}" onClick="{{ pickVit }}">If it were a vitamin</button>
 <button type="button" class="chip" aria-pressed="{{ isAsp }}" onClick="{{ pickAsp }}">What actually happens</button>
 </div>
-<p aria-live="polite" style="margin: 0; font-size: 20px; max-width: 720px; min-height: 90px">{{ aspText }}</p>
+<p aria-live="polite" style="margin: 0; font-size: 20px; max-width: 720px; min-height: 58px">{{ aspText }}</p>
 </div>
 </section>
 
@@ -439,24 +472,15 @@ button{font:inherit;cursor:pointer;color:inherit}
 <h2 class="h2">Four layers. Each one makes the next more expensive.</h2>
 <div class="g4">
 <sc-for list="{{ pieces }}" as="p" hint-placeholder-count="4">
-<div class="card" style="gap: 8px"><div class="sm wasl">Instead of {{ p.was }}</div><h3 class="h3" style="font-weight: 300; font-size: 34px; letter-spacing: -0.035em">{{ p.name }}</h3><p style="margin: 0; font-size: 16px">{{ p.text }}</p></div>
+<div class="card flowc" style="gap: 8px"><div class="sm wasl">Instead of {{ p.was }}</div><h3 class="h3" style="font-weight: 300; font-size: 34px; letter-spacing: -0.035em">{{ p.name }}</h3><p style="margin: 0; font-size: 16px">{{ p.text }}</p></div>
 </sc-for>
 </div>
 <div class="mist" style="gap: 20px">
-<div><h3 class="h3">How SEAL makes money</h3><div class="sm">Four revenue lines, one network. 2035 numbers.</div></div>
+<div><h3 class="h3">How SEAL makes money</h3><div class="sm">2035 numbers</div></div>
 <div class="g4">
 <sc-for list="{{ payers }}" as="p" hint-placeholder-count="4">
 <div class="card" style="gap: 6px; padding: 18px"><div class="sm">{{ p.who }}</div><div class="prl" style="font-weight: 600; font-size: 19px; line-height: 1.2">{{ p.price }}</div><div class="sm">{{ p.note }}</div><div style="margin-top: auto; padding-top: 10px; display: flex; flex-direction: column; gap: 6px"><span style="height: 8px; border-radius: 4px; background: #E6EEE8; overflow: hidden; overflow: clip"><span style="display: block; height: 100%; width: {{ p.m }}; background: #0C362C; border-radius: 4px"></span></span><span style="font-size: 14px"><b style="font-weight: 600">{{ p.m }}</b> gross margin</span></div></div>
 </sc-for>
-</div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<div style="font-weight: 500">Where every $100 that comes in goes</div>
-<div style="display: flex; gap: 3px; padding-top: 10px">
-<sc-for list="{{ split }}" as="g" hint-placeholder-count="7">
-<button type="button" class="slice" aria-pressed="{{ g.on }}" aria-label="{{ g.l }}" onClick="{{ g.go }}" style="flex: {{ g.v }} 1 0; background: {{ g.bg }}; border-radius: 8px"></button>
-</sc-for>
-</div>
-<div aria-live="polite" style="display: flex; gap: 8px 20px; align-items: baseline; flex-wrap: wrap; min-height: 64px"><span class="big" style="font-size: 40px">{{ mmVal }}</span><span style="flex: 1 1 320px"><span style="font-weight: 600">{{ mmTitle }}</span> <span style="color: #46524D">{{ mmText }}</span></span></div>
 </div>
 </div>
 </section>
@@ -508,33 +532,15 @@ button{font:inherit;cursor:pointer;color:inherit}
 </div>
 </div>
 
-<div class="card">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><h3 class="h3">Where each one stands</h3><span class="sm">Tap a dot</span></div>
-<div class="g2" style="align-items: stretch; gap: 24px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="position: relative; height: 300px; border-left: 1px solid #7FA89B; border-bottom: 1px solid #7FA89B">
-<div aria-hidden="true" style="position: absolute; right: 0; top: 0; width: 50%; height: 50%; background: rgba(242, 107, 29, 0.1); border-radius: 0 14px 0 14px"></div>
-<span class="sm" style="position: absolute; left: 10px; top: 8px; font-size: 13px">more proof</span>
-<span class="sm" style="position: absolute; right: 10px; bottom: 8px; font-size: 13px">more providers in view</span>
-<sc-for list="{{ dots }}" as="d" hint-placeholder-count="5">
-<button type="button" class="mdot" aria-pressed="{{ d.on }}" onClick="{{ d.go }}" style="left: {{ d.x }}; bottom: {{ d.y }}"><i style="background: {{ d.bg }}"></i>{{ d.name }}</button>
-</sc-for>
-</div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 14px; justify-content: space-between">
-<div aria-live="polite" style="display: flex; flex-direction: column; gap: 8px"><div style="font-weight: 400; font-size: 30px; letter-spacing: -0.03em; line-height: 1.1">{{ dotName }}</div><p style="margin: 0">{{ dotText }}</p></div>
-<div style="border-top: 2px solid #B5450C; padding-top: 12px"><div style="font-weight: 600">Where we still lose</div><div class="sm" style="margin-top: 4px">Open-weight models, weights leaked from the inside and providers barred from joining a neutral network.</div></div>
-</div>
-</div>
-</div>
+<div style="border-top: 2px solid #B5450C; padding-top: 12px; display: flex; gap: 4px 18px; flex-wrap: wrap; align-items: baseline"><b style="font-weight: 600">Where we still lose</b><span class="sm" style="flex: 1 1 320px">Open-weight models, weights leaked from the inside, providers barred from a neutral network.</span></div>
 
 <div class="dark" style="gap: 20px; padding: clamp(22px, 3.4vw, 40px)">
 <div style="display: flex; flex-direction: column; gap: 10px"><div style="font-size: 15px; color: #A9C9BD">The inevitable question</div><h3 style="margin: 0; font-weight: 400; font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.03em; line-height: 1.08; max-width: 720px">Why don't the big labs do this themselves?</h3><p style="margin: 0; color: #CFE5DC; max-width: 640px">They do, each one in-house. The problem is that the copier doesn't stay in one house.</p></div>
 <div class="g2">
-<div style="border-top: 1px solid rgba(143, 211, 191, 0.35); padding-top: 14px; display: flex; flex-direction: column; gap: 10px"><div style="font-weight: 600; color: #FFA468">Each on their own</div><div>Sees only its own traffic.</div><div>Won't hand data to a competitor.</div><div>Proof produced by the victim itself carries little weight in arbitration.</div></div>
-<div style="border-top: 1px solid rgba(143, 211, 191, 0.35); padding-top: 14px; display: flex; flex-direction: column; gap: 10px"><div style="font-weight: 600; color: #8FD3BF">On the network</div><div>The same pattern shows up across 19 providers.</div><div>Distances travel, not text. Nobody gives up a secret.</div><div>A report from a neutral third party, accepted in 91 of 97 cases.</div></div>
+<div class="vs"><svg viewBox="0 0 300 112" aria-hidden="true"><circle cx="40" cy="22" r="11" style="fill: none; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="95" cy="22" r="11" style="fill: none; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="150" cy="22" r="11" style="fill: none; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="205" cy="22" r="11" style="fill: none; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="260" cy="22" r="11" style="fill: none; stroke: #8FD3BF; stroke-width: 1.5"></circle><rect x="21" y="46" width="38" height="56" rx="9" style="fill: none; stroke: #8FD3BF; stroke-opacity: 0.5; stroke-dasharray: 3 4"></rect><rect x="76" y="46" width="38" height="56" rx="9" style="fill: none; stroke: #8FD3BF; stroke-opacity: 0.5; stroke-dasharray: 3 4"></rect><rect x="131" y="46" width="38" height="56" rx="9" style="fill: none; stroke: #8FD3BF; stroke-opacity: 0.5; stroke-dasharray: 3 4"></rect><rect x="186" y="46" width="38" height="56" rx="9" style="fill: none; stroke: #8FD3BF; stroke-opacity: 0.5; stroke-dasharray: 3 4"></rect><rect x="241" y="46" width="38" height="56" rx="9" style="fill: none; stroke: #8FD3BF; stroke-opacity: 0.5; stroke-dasharray: 3 4"></rect><circle cx="40" cy="68" r="4" style="fill: #F26B1D"></circle><circle cx="95" cy="79" r="4" style="fill: #F26B1D"></circle><circle cx="150" cy="72" r="4" style="fill: #F26B1D"></circle><circle cx="205" cy="81" r="4" style="fill: #F26B1D"></circle><circle cx="260" cy="70" r="4" style="fill: #F26B1D"></circle></svg><b style="color: #FFA468">Each on their own</b><div>Five views, one question each. No pattern.</div><div>Proof from the victim carries little weight.</div></div>
+<div class="vs"><svg viewBox="0 0 300 112" aria-hidden="true"><path d="M40 22H260" style="stroke: #8FD3BF; stroke-width: 1.5"></path><circle cx="40" cy="22" r="11" style="fill: #0C362C; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="95" cy="22" r="11" style="fill: #0C362C; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="150" cy="22" r="11" style="fill: #0C362C; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="205" cy="22" r="11" style="fill: #0C362C; stroke: #8FD3BF; stroke-width: 1.5"></circle><circle cx="260" cy="22" r="11" style="fill: #0C362C; stroke: #8FD3BF; stroke-width: 1.5"></circle><rect x="21" y="46" width="258" height="56" rx="12" style="fill: rgba(143, 211, 191, 0.08); stroke: #8FD3BF; stroke-width: 1.5"></rect><path d="M40 68 L95 79 L150 72 L205 81 L260 70" style="fill: none; stroke: #F26B1D; stroke-width: 2"></path><circle cx="40" cy="68" r="4" style="fill: #F26B1D"></circle><circle cx="95" cy="79" r="4" style="fill: #F26B1D"></circle><circle cx="150" cy="72" r="4" style="fill: #F26B1D"></circle><circle cx="205" cy="81" r="4" style="fill: #F26B1D"></circle><circle cx="260" cy="70" r="4" style="fill: #F26B1D"></circle></svg><b style="color: #8FD3BF">On the network</b><div>One shared view. The pattern shows.</div><div>Neutral reports: 91 of 97 accepted.</div></div>
 </div>
-<p style="margin: 0; color: #CFE5DC; max-width: 700px">It was the same with credit and with cards: competitors share the fraud signal through a third party that doesn't compete with them.</p>
+<p style="margin: 0; color: #CFE5DC; max-width: 700px">Credit bureaus and card networks already work this way.</p>
 </div>
 </section>
 
@@ -631,32 +637,9 @@ button{font:inherit;cursor:pointer;color:inherit}
 <div style="border-radius: 16px; padding: 18px; background: {{ r.bg }}; color: {{ r.fg }}; display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 600">{{ r.n }}</div><div class="big" style="font-size: 52px">{{ r.m }}</div><div style="font-size: 15px; opacity: 0.85">{{ r.d }}</div></div>
 </sc-for>
 </div>
-<p class="note">2038 revenue × EBITDA margin × multiple × 10.5% (the round's 12%, diluted). Exit in 2040. Not a promise of results.</p>
+<p class="note">Illustrative: exit in 2040, with a 10.5% stake after dilution. Not a promise of results.</p>
 </div>
 
-<div class="mist" style="gap: 20px">
-<div><h3 class="h3">Test the thesis: move the assumptions</h3><div class="sm">The starting values are those of 2035.</div></div>
-<div class="g3">
-<sc-for list="{{ sliders }}" as="s" hint-placeholder-count="3">
-<label style="display: flex; flex-direction: column; gap: 2px; font-size: 16px"><span style="display: flex; justify-content: space-between; gap: 10px"><span>{{ s.label }}</span><span style="font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap">{{ s.value }}</span></span><input type="range" min="{{ s.min }}" max="{{ s.max }}" step="{{ s.step }}" value="{{ s.v }}" onInput="{{ s.on }}" style="width: 100%; height: 44px; margin: 0; accent-color: #0C362C"></label>
-</sc-for>
-</div>
-<div class="g3" aria-live="polite">
-<sc-for list="{{ outs }}" as="o" hint-placeholder-count="3">
-<div class="card" style="gap: 4px; padding: 18px"><div class="sm">{{ o.l }}</div><div class="big" style="font-size: clamp(34px, 3.8vw, 52px); color: {{ o.c }}">{{ o.v }}</div><div class="sm">{{ o.s }}</div></div>
-</sc-for>
-</div>
-<p class="note">Illustrative math: providers × calls × 365 × price, plus 36% from the other lines. EBITDA starts at 8% and reaches 26% with scale.</p>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 class="h3">If you remember only three sentences</h3>
-<div class="g3">
-<sc-for list="{{ lines }}" as="l" hint-placeholder-count="3">
-<div style="border-top: 2px solid #F26B1D; padding-top: 14px; display: flex; flex-direction: column; gap: 8px"><div style="font-weight: 400; font-size: 26px; letter-spacing: -0.025em; line-height: 1.12">{{ l.t }}</div><div class="sm">{{ l.d }}</div></div>
-</sc-for>
-</div>
-</div>
 <div class="chips"><button type="button" class="chip" onClick="{{ goOrigem }}">Read SEAL's origin story</button><a class="chip" href="./" onClick="{{ leave }}" style="display: inline-flex; align-items: center; text-decoration: none">Back to the site</a></div>
 </section>
 
@@ -760,8 +743,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 </div>
 </template>
-<script src="assets/preact.min.js?v=11"></script>
-<script src="assets/dc.js?v=11"></script>
+<script src="assets/preact.min.js?v=14"></script>
+<script src="assets/dc.js?v=14"></script>
 <script>
 class Component extends DCLogic {
   handles() {
@@ -1339,10 +1322,10 @@ class Component extends DCLogic {
 
     const wv = typeof st.wv === 'number' ? st.wv : 3;
     const waves = [
-      { era: '1990s', name: 'Internet', asset: 'The company network', layer: 'Firewall and antivirus', text: 'Companies connected their networks to the internet. Within a few years, none operated without a firewall.' },
-      { era: '2000s', name: 'E-commerce', asset: 'Payments', layer: 'Anti-fraud', text: 'Money started moving by card and by link. Anti-fraud became a fixed cost for anyone who sells.' },
-      { era: '2010s', name: 'Cloud', asset: 'The data', layer: 'Cloud security', text: 'Data left the building. Protecting the cloud became an industry of its own.' },
-      { era: '2020s', name: 'AI', asset: 'The model', layer: 'SEAL, since 2031', text: 'Company knowledge became a model that answers over an API. Whoever can ask can copy, and that is where we come in.' }
+      { era: '1990s', name: 'Internet', asset: 'The company network', layer: 'Firewall and antivirus', text: 'Networks went online. Within a few years, nobody ran without a firewall.' },
+      { era: '2000s', name: 'E-commerce', asset: 'Payments', layer: 'Anti-fraud', text: 'Money moved by card and by link. Anti-fraud became a fixed cost.' },
+      { era: '2010s', name: 'Cloud', asset: 'The data', layer: 'Cloud security', text: 'Data left the building. Protecting it became an industry.' },
+      { era: '2020s', name: 'AI', asset: 'The model', layer: 'SEAL, since 2031', text: 'Knowledge became a model behind an API. Whoever can ask can copy.' }
     ];
     vals.waves = waves.map((w, i) => ({ era: w.era, name: w.name, asset: w.asset, layer: w.layer, on: i === wv, go: pick('wv', i) }));
     vals.waveText = waves[wv].text;
@@ -1350,9 +1333,9 @@ class Component extends DCLogic {
     // three acts
     const act = typeof st.act === 'number' ? st.act : 1;
     const acts = [
-      { title: 'Defense', tag: '73% of revenue', sell: 'Risk scoring and defensive output, per call.', pay: 'Those with their own model: labs, banks, retail, healthcare.', net: 'Cross-checks the traffic of 19 providers without reading the content.', now: 'Operating since 2031. It funds everything else.' },
-      { title: 'Proof', tag: '17% of revenue', sell: 'Provenance report and Provenance Seal.', pay: 'Insurers, law firms, funds and banks.', net: 'The watermark in the answers and the network\'s history become evidence.', now: 'We are here: 91 of 97 reports accepted.' },
-      { title: 'Market', tag: '10% of revenue', sell: 'Distillation license: learning from a model, and paying for it.', pay: 'Those who want to train on someone else\'s model. SEAL keeps 10%.', net: 'Measures how much was learned and settles between the parties.', now: 'Started in 2035. It is the summit.' }
+      { title: 'Defense', tag: '73% of revenue', sell: 'Risk scoring and defensive output, per call.', pay: 'Anyone with their own model.', net: 'Cross-checks the traffic of 19 providers without reading the content.', now: 'Since 2031. It funds everything else.' },
+      { title: 'Proof', tag: '17% of revenue', sell: 'Provenance reports and seals.', pay: 'Insurers, law firms, funds and banks.', net: 'The watermark in the answers and the network\'s history become evidence.', now: 'We are here: 91 of 97 reports accepted.' },
+      { title: 'Market', tag: '10% of revenue', sell: 'Distillation licenses.', pay: 'Whoever trains on someone else\'s model. SEAL keeps 10%.', net: 'Measures how much was learned and settles between the parties.', now: 'Started in 2035. The summit.' }
     ];
     for (let i = 0; i < 3; i++) {
       vals['a' + i] = i === act;
@@ -1368,11 +1351,11 @@ class Component extends DCLogic {
     // flywheel
     const fw = st.fw || 0;
     const fws = [
-      { t: 'More providers', text: 'Every provider that joins brings traffic the others don\'t see.', num: '19', lab: 'providers on the network' },
-      { t: 'More traffic seen', text: 'The network scores all the traffic without reading a single question.', num: '38B', lab: 'calls a day' },
-      { t: 'Better scoring', text: 'A copier spread over six providers shows up in minutes. In 2031 it took nine days.', num: '40 min', lab: 'to recognize an attack' },
-      { t: 'More proof', text: 'What gets caught becomes a report. An accepted report becomes precedent.', num: '91 of 97', lab: 'reports accepted' },
-      { t: 'Seal required', text: 'Insurers and funds start asking for the seal. Whoever is outside has to join.', num: '6', lab: 'insurers require the seal' }
+      { t: 'More providers', text: 'Each new provider brings traffic the others don\'t see.', num: '19', lab: 'providers on the network' },
+      { t: 'More traffic seen', text: 'All of it scored without reading a single question.', num: '38B', lab: 'calls a day' },
+      { t: 'Better scoring', text: 'A spread-out copier shows up in minutes. In 2031 it took nine days.', num: '40 min', lab: 'to recognize an attack' },
+      { t: 'More proof', text: 'What gets caught becomes a report, then precedent.', num: '91 of 97', lab: 'reports accepted' },
+      { t: 'Seal required', text: 'Insurers ask for the seal. Outsiders have to join.', num: '6', lab: 'insurers require the seal' }
     ];
     for (let i = 0; i < 5; i++) {
       vals['fwOn' + i] = i === fw;
@@ -1395,9 +1378,9 @@ class Component extends DCLogic {
     ];
     const mk = typeof st.mk === 'number' ? st.mk : 1;
     const mks = [
-      { n: 'TAM, 2035', v: '$13B', t: '1% of global inference spend. That is what it costs to protect what the models deliver.' },
-      { n: 'SAM, 2035', v: '$3.9B', t: 'Only traffic served over APIs by providers that can join a neutral network: 30% of the total.' },
-      { n: 'SOM, 2038', v: '$300M', t: 'About 8% of the SAM, with 40 providers. Today we are at $94 million, 2.4% of the SAM.' }
+      { n: 'TAM, 2035', v: '$13B', t: '1% of global inference spend: the cost of protecting what models deliver.' },
+      { n: 'SAM, 2035', v: '$3.9B', t: 'API traffic from providers that can join a neutral network: 30% of the total.' },
+      { n: 'SOM, 2038', v: '$300M', t: '8% of the SAM, with 40 providers. Today: $94 million, 2.4%.' }
     ];
     for (let i = 0; i < 3; i++) { vals['m' + i] = i === mk; vals['goM' + i] = pick('mk', i); }
     vals.mkName = mks[mk].n;
@@ -1406,10 +1389,10 @@ class Component extends DCLogic {
 
     // problem
     vals.pains = [
-      { v: '16M', t: 'interactions to copy a single lab', s: 'Anthropic\'s public report, February 2026.', c: INK },
-      { v: '24K', t: 'fake accounts in the same attack', s: 'Each one looked like a customer.', c: INK },
-      { v: '3%', t: 'of the training cost is what copying costs', s: 'SEAL illustrative index.', c: INK },
-      { v: '0', t: 'providers can see their neighbor\'s traffic', s: 'That is how the attack spreads.', c: RUST }
+      { v: '16M', t: 'interactions to copy a single lab', s: 'Anthropic, February 2026', c: INK },
+      { v: '24K', t: 'fake accounts in the same attack', s: '', c: INK },
+      { v: '3%', t: 'of the training cost is what copying costs', s: 'SEAL illustrative index', c: INK },
+      { v: '0', t: 'providers can see their neighbor\'s traffic', s: '', c: RUST }
     ];
     const asp = st.asp === 'vit' ? 'vit' : 'asp';
     vals.isVit = asp === 'vit';
@@ -1417,15 +1400,15 @@ class Component extends DCLogic {
     vals.pickVit = pick('asp', 'vit');
     vals.pickAsp = pick('asp', 'asp');
     vals.aspText = asp === 'vit'
-      ? 'Nothing would change. Traffic would stay the same, and so would revenue. It would be a nice-to-have product.'
-      : 'On day one, the intellectual property policy is suspended, because the insurer requires the seal. Within nine days, a coordinated attack rebuilds the model for 3% of the cost. It is a painkiller.';
+      ? 'Nothing changes. Same traffic, same revenue. A nice-to-have.'
+      : 'Day one: the insurer suspends the IP policy. Within nine days, an attack rebuilds the model for 3% of the cost. A painkiller.';
 
     // solution
     vals.pieces = [
-      { was: 'per-account limits', name: 'Detect', text: 'Copy risk from 0 to 1000 for every call, cross-checked across providers.' },
-      { was: 'blocking and getting it wrong', name: 'Scramble', text: 'Right answer, scrambled reasoning, only above the risk level the customer sets.' },
-      { was: 'suspicion without evidence', name: 'Prove', text: 'Invisible watermark in the answers. If it shows up in another model, it becomes a report.' },
-      { was: 'banning', name: 'Charge', text: 'Distillation license: whoever wants to learn pays, and SEAL settles.' }
+      { was: 'per-account limits', name: 'Detect', text: 'Copy risk from 0 to 1000 on every call, across providers.' },
+      { was: 'blocking and getting it wrong', name: 'Scramble', text: 'Right answer, scrambled reasoning, above a set risk.' },
+      { was: 'suspicion without evidence', name: 'Prove', text: 'An invisible watermark that turns up inside the clone.' },
+      { was: 'banning', name: 'Charge', text: 'A license: whoever learns pays, and SEAL settles.' }
     ];
     vals.payers = [
       { who: 'Model owners', price: '$5 per million calls', note: '$69M in revenue', m: '72%' },
@@ -1471,9 +1454,9 @@ class Component extends DCLogic {
       { l: 'EBITDA, 8%', v: 8, bg: ORANGE, w: 600 }
     ].map((b) => ({ l: b.l, v: b.v, bg: b.bg, w: b.w, wd: (b.v / 94 * 100).toFixed(1) + '%' }));
     vals.risks = [
-      { h: 'A big lab leaves', t: 'The three largest customers are 41% of revenue.' },
-      { h: 'The defense is beaten', t: 'That is why research takes 32% of revenue.' },
-      { h: 'The law changes', t: 'A signal shared for free by mandate would crash the network\'s price.' },
+      { h: 'A big lab leaves', t: 'Top three customers: 41% of revenue.' },
+      { h: 'The defense is beaten', t: 'Why research gets 32% of revenue.' },
+      { h: 'The law changes', t: 'A mandated free signal would crash the price.' },
       { h: 'Open weights advance', t: 'A public model has no API to protect.' }
     ];
 
@@ -1500,11 +1483,11 @@ class Component extends DCLogic {
     ];
     const dot = typeof st.dot === 'number' ? st.dot : 4;
     const dots = [
-      { name: 'In-house defense', x: 9, y: 30, text: 'Knows its own traffic better than anyone. Cannot see the neighbor\'s, which is how the attack spreads.' },
-      { name: 'API gateways', x: 34, y: 14, text: 'They see the customers that pass through them. They block abuse, but produce no proof.' },
-      { name: 'Watermarking', x: 14, y: 56, text: 'Marks the answer. Without the network, it doesn\'t know which model to look in.' },
-      { name: 'Forensics', x: 7, y: 80, text: 'Proves case by case, after the damage and without traffic data.' },
-      { name: 'SEAL', x: 76, y: 78, text: 'The only position that combines cross-provider vision and proof. It is the bureau position: it only works if it is neutral.' }
+      { name: 'In-house defense', x: 9, y: 30, text: 'Knows its own traffic. Blind to the neighbor\'s.' },
+      { name: 'API gateways', x: 34, y: 14, text: 'Block abuse, but produce no proof.' },
+      { name: 'Watermarking', x: 14, y: 56, text: 'Marks the answer, but doesn\'t know where to look.' },
+      { name: 'Forensics', x: 7, y: 80, text: 'Proves case by case, after the damage.' },
+      { name: 'SEAL', x: 76, y: 78, text: 'The only one with cross-provider vision and proof. It works because it is neutral.' }
     ];
     vals.dots = dots.map((d, i) => ({ name: d.name, x: d.x + '%', y: d.y + '%', on: i === dot, bg: i === 4 ? ORANGE : (i === dot ? GREEN : MINT), go: pick('dot', i) }));
     vals.dotName = dots[dot].name;
@@ -1512,11 +1495,11 @@ class Component extends DCLogic {
 
     // team
     vals.team = [
-      { role: 'Founder and CEO', name: 'Gabriel Matsumoto', text: 'Came from financial markets. Brought the insight that model copying is fraud, not intrusion.' },
-      { role: 'Technology', name: 'Real-time anti-fraud lead', text: 'Built the scoring engine of a payment acquirer. Today it runs on 38 billion calls a day.' },
-      { role: 'Research', name: 'PhD in machine learning', text: 'Work on defense against extraction. Owns the defensive output and the watermark.' },
-      { role: 'Forensics', name: 'Former intellectual property expert witness', text: 'Signed the first report accepted in arbitration, in 2032.' },
-      { role: 'Network and partnerships', name: 'Twenty years at a card network', text: 'Negotiated the entry of the 19 providers.' }
+      { role: 'Founder and CEO', name: 'Gabriel Matsumoto', text: 'From financial markets. Saw that model copying is fraud, not intrusion.' },
+      { role: 'Technology', name: 'Real-time anti-fraud lead', text: 'Built a payment acquirer\'s scoring engine.' },
+      { role: 'Research', name: 'PhD in machine learning', text: 'Owns the defensive output and the watermark.' },
+      { role: 'Forensics', name: 'Former intellectual property expert witness', text: 'Signed the first report accepted in arbitration.' },
+      { role: 'Network and partnerships', name: 'Twenty years at a card network', text: 'Brought in all 19 providers.' }
     ];
 
     // traction
@@ -1533,7 +1516,7 @@ class Component extends DCLogic {
       { v: '134%', l: 'net revenue retention' },
       { v: '0', l: 'providers lost since 2031' },
       { v: '91 of 97', l: 'reports accepted' },
-      { v: '40 min', l: 'to recognize an attack. It used to be nine days.' }
+      { v: '40 min', l: 'to recognize an attack, down from nine days' }
     ];
 
     // feedback
@@ -1554,10 +1537,10 @@ class Component extends DCLogic {
     // ask
     const ask = typeof st.ask === 'number' ? st.ask : 0;
     const uses = [
-      { name: 'Network and expansion', pct: 40, text: 'Nodes in Asia and Europe, and the integration of 21 new providers.' },
-      { name: 'Defense research', pct: 30, text: 'Keeping the defensive output and the watermark ahead of attacks that adapt.' },
-      { name: 'Forensics and certification', pct: 20, text: 'Reports accepted in more jurisdictions and a seal recognized by regulators.' },
-      { name: 'Cash', pct: 10, text: 'Runway for eighteen months of operations.' }
+      { name: 'Network and expansion', pct: 40, text: 'Nodes in Asia and Europe, 21 new providers.' },
+      { name: 'Defense research', pct: 30, text: 'Keeping the defense ahead of attacks that adapt.' },
+      { name: 'Forensics and certification', pct: 20, text: 'Reports and seals accepted in more jurisdictions.' },
+      { name: 'Cash', pct: 10, text: 'Eighteen months of runway.' }
     ];
     vals.uses = uses.map((s, i) => ({ name: s.name, pct: s.pct + '%', on: i === ask, w: i === ask ? 600 : 400, bg: i === ask ? ORANGE : GREEN, go: pick('ask', i) }));
     vals.askName = uses[ask].name + ', ' + uses[ask].pct + '% of the round';
@@ -1575,7 +1558,7 @@ class Component extends DCLogic {
       { n: 'Optimistic', rev: 450, mg: 0.28, mult: 30, bg: '#EEF2EE', fg: INK }
     ].map((r) => {
       const stake = r.rev * r.mg * r.mult * 0.105;
-      return { n: r.n, bg: r.bg, fg: r.fg, m: num(stake / 60, 1) + 'x', d: 'Revenue of $' + r.rev + 'M, EBITDA of ' + Math.round(r.mg * 100) + '%, exit at ' + r.mult + 'x EBITDA.' };
+      return { n: r.n, bg: r.bg, fg: r.fg, m: num(stake / 60, 1) + 'x', d: '$' + r.rev + 'M revenue, ' + Math.round(r.mg * 100) + '% EBITDA, ' + r.mult + 'x exit' };
     });
 
     // sliders
