@@ -105,6 +105,14 @@ button.tr:hover{background:#F7F9F7}
 .sweep{position:absolute;top:0;bottom:0;width:24%;left:-28%;background:linear-gradient(90deg,transparent,rgba(245,138,75,.3),transparent);animation:sweep 2.6s linear infinite;pointer-events:none}
 @keyframes sweep{0%{left:-28%}100%{left:106%}}
 .s3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sw5{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.2);max-width:760px}
+.sw5>div{display:grid;grid-template-columns:minmax(0,1fr) 64px 118px;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px;color:#DCEAE4}
+.sw5>div:last-child{border-bottom:0}
+.sw5 .swh{font-size:13px;color:#BFE0D3}
+.sw5 b{font-weight:500;font-variant-numeric:tabular-nums;text-align:right;color:#F6F8F5;white-space:nowrap}
+.sw5 .swh span+span{text-align:right}
+.sw5 b i{font-style:normal;font-size:13px;color:#9FC4B6}
+@media(max-width:520px){.sw5>div{grid-template-columns:minmax(0,1fr) 44px 96px;gap:8px;font-size:14px}}
 .s3>div{border-top:1px solid rgba(255,255,255,.2);padding-top:10px;min-width:0}
 .s3 span{display:block;font-size:13px;color:#BFE0D3}
 .s3 b{display:block;font-size:clamp(20px,2.2vw,28px);font-weight:500;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-top:2px}
@@ -271,6 +279,101 @@ button.tr:hover{background:#F7F9F7}
 @media(max-width:860px){.stg2{grid-template-columns:minmax(0,1fr);grid-template-areas:"x" "v" "a"}.vz{min-height:0}.qmap{min-height:200px}.stbd{max-width:none}}
 @media(max-width:560px){.stp{display:flex;gap:6px}.stp li{flex:none}.stp li.cu{flex:1}.stp button{min-height:46px;padding:0 10px;gap:8px;font-size:15px}.stp button span{display:none}.stp button[aria-current="step"] span{display:inline}.ans2{grid-template-columns:minmax(0,1fr)}.stl em{display:none}.rc li{grid-template-columns:84px minmax(0,1fr)}.nd{padding:8px 10px;font-size:13px}.nd small{display:none}.gz{gap:10px}}
 @media(prefers-reduced-motion:reduce){.hintp,.qd.o,.ln.on i{animation:none}.qd{transition:none}}
+.rw{display:flex;justify-content:space-between;align-items:flex-start;gap:12px 16px;flex-wrap:wrap}
+.ct{font-weight:600;font-size:17px}
+.lgd{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:14px;color:#5B6862;align-items:center}
+.lgd i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.ovh{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:18px 20px;border-radius:18px;background:#FDE9DC;border:1px solid #F5B78F}
+.ovh.ok{background:#DDEFE7;border-color:#B4DCCB}
+.ovt{font-weight:600;font-size:20px;letter-spacing:-.01em}
+.cq,.cqr{display:grid;align-items:center;gap:10px 14px;width:100%;text-align:left;background:transparent;border:0;border-top:1px solid #E1E8E3;padding:12px 2px;font-size:15px;color:#121614}
+.cq{grid-template-columns:54px minmax(0,1fr) auto}
+.cq:hover,.cqr:hover{background:#F7F9F7}
+.cqs{font-size:24px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.cqm{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cqm b,.cqn b{font-weight:600}
+.cqt{padding-top:10px;padding-bottom:6px;gap:0}
+.cqh,.cqr{grid-template-columns:minmax(0,2.4fr) minmax(0,.9fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1fr)}
+.cqh{display:grid;gap:10px 14px;font-size:13px;color:#5B6862;padding:6px 2px 10px}
+.cqr{padding:14px 2px}
+.cqn{display:flex;flex-direction:column;gap:2px;font-variant-numeric:tabular-nums}
+.cqn b{font-size:19px}
+.cth{margin:2px 0 4px;font-weight:400;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.03em;line-height:1.1}
+.cta2{display:flex;gap:8px;flex-wrap:wrap}
+.stp6{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.stp6 li{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#5B6862}
+.stp6 i{display:block;height:6px;border-radius:3px;background:#E1E8E3;transition:background .3s ease}
+.stp6 li.dn i{background:#0C362C}
+.stp6 li.cu i{background:#F26B1D}
+.stp6 li.cu{color:#121614;font-weight:600}
+.g21c{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}
+.sco{display:flex;align-items:baseline;gap:8px}
+.sco b{font-weight:300;font-size:clamp(48px,5vw,68px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;transition:color .3s ease}
+.sgs{display:flex;flex-direction:column;gap:16px}
+.sg{display:flex;flex-direction:column;gap:6px}
+.sgh{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.sgh b{font-weight:600}
+.sgp{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.sgb{display:flex;height:10px;border-radius:5px;background:#E6EEE8;overflow:hidden}
+.sgb i{display:block;height:100%;background:#0C362C;transition:width .5s ease}
+.sgb em{display:block;height:100%;background:#F26B1D;transition:width .5s ease}
+.qmap.lt{background:#F3F6F3;border-color:#E1E8E3;min-height:230px;flex:none}
+.qd.c1{background:#F26B1D}
+.qd.c2{background:#F26B1D;opacity:.5}
+.qd.c2.hid{opacity:0;transform:scale(0)}
+.prv2{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.prv2 i{width:26px;height:26px;border-radius:8px;border:1px solid #C9D3CC;display:flex;align-items:center;justify-content:center;font-size:12px;font-style:normal;color:#7B8A83}
+.prv2 i.on{background:#0C362C;border-color:#0C362C;color:#F6F8F5;font-weight:600}
+.tlc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.tlc li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid #E1E8E3;font-size:15px}
+.tlc li:first-child{border-top:0}
+.ill{font-size:13px;color:#5B6862}
+.pfl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px}
+.pfl dt{color:#5B6862}
+.pfl dd{margin:0;font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.mbar2{position:relative;height:10px;border-radius:5px;background:#E6EEE8}
+.mbar2 i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:#F26B1D}
+.mbar2 em{position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:#121614}
+@media(max-width:900px){.g21c{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.cqh{display:none}.cqr{grid-template-columns:repeat(3,minmax(0,1fr))}.cqr .cqm{grid-column:1 / -1}.cqr>span:last-child{grid-column:1 / -1}.stp6{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 6px}.tlc li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.g21p{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);align-items:start}
+.psl{display:flex;flex-direction:column;gap:6px;font-size:16px}
+.psl input{width:100%;accent-color:#0C362C}
+.psv{font-weight:600;font-variant-numeric:tabular-nums}
+.pch{position:relative;height:200px;border-radius:12px;background:#F7F9F7;border:1px solid #E1E8E3;overflow:hidden}
+.pzone{position:absolute;top:0;bottom:0;right:0;transition:left .25s ease}
+.pd{position:absolute;border-radius:50%;transform:translate(-50%,-50%)}
+.pd.c{width:5px;height:5px;background:#3E7A69;opacity:.55}
+.pd.a{width:11px;height:11px;background:#F26B1D;box-shadow:0 0 0 3px rgba(242,107,29,.18)}
+.pln{position:absolute;top:0;bottom:0;width:0;border-left:1.5px solid #121614;transition:left .25s ease}
+.pln em{position:absolute;bottom:4px;left:5px;font-style:normal;font-size:12px;font-weight:600;white-space:nowrap}
+.plane{position:absolute;left:8px;font-size:12px;color:#5B6862}
+.pax{display:flex;justify-content:space-between;font-size:12px;color:#5B6862;font-variant-numeric:tabular-nums;margin-top:-10px}
+.k4p{gap:10px}
+.ptile{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:14px;background:#F3F6F3;min-width:0}
+@media(max-width:1000px){.g21p{grid-template-columns:minmax(0,1fr)}}
+.code{margin:0;background:#0A2B24;color:#DDEFE7;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.55;border-radius:12px;padding:14px 16px;white-space:pre;overflow:auto;max-height:340px}
+.codeh{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:#46524D}
+.dflow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:stretch}
+.dflow>div{padding:14px 16px;border-radius:14px;background:#F3F6F3;display:flex;flex-direction:column;gap:4px;font-size:15px;min-width:0}
+.dflow>div.me{background:#0C362C;color:#F6F8F5}
+.dflow>div b{font-weight:600}
+.dflow>div span{color:#5B6862}
+.dflow>div.me span{color:#CFE5DC}
+.dflow>i{align-self:center;width:18px;height:2px;background:#121614;position:relative}
+.dflow>i:after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:2px solid #121614;border-right:2px solid #121614;transform:rotate(45deg)}
+.dsel{min-height:44px;border-radius:12px;border:1px solid #C9D3CC;background:#FFFFFF;padding:0 12px;font-size:16px;font-family:inherit;color:#121614;width:100%}
+.dact{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:6px 14px;border-radius:999px}
+.devl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.devl li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid #E1E8E3;font-size:15px}
+.devl li:first-child{border-top:0}
+.devl code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+.dnev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 24px;font-size:15px}
+.dnev ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.dnev li{display:flex;gap:8px;align-items:baseline}
+.dnev li:before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#3E7A69;transform:translateY(-1px)}
+.dnev .no li:before{background:#D9540F}
+@media(max-width:900px){.dflow{grid-template-columns:minmax(0,1fr)}.dflow>i{width:2px;height:14px;justify-self:center}.dflow>i:after{right:-3px;top:auto;bottom:0;transform:rotate(135deg)}.devl li{grid-template-columns:minmax(0,1fr);gap:2px}.dnev{grid-template-columns:minmax(0,1fr)}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,107,29,.6)}100%{box-shadow:0 0 0 12px rgba(242,107,29,0)}}
 @keyframes blink{50%{opacity:.35}}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -318,15 +421,15 @@ button.tr:hover{background:#F7F9F7}
 <nav class="lsw lt" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><a lang="en" hreflang="en" href="../demo.html" aria-label="English">EN</a><span lang="pt-BR" aria-current="true" aria-label="Português (Brasil)">PT</span></nav>
 <div class="org hidem"><i>{{ coIni }}</i><div style="min-width: 0"><div style="font-weight: 600; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ co }}</div><div class="sub" style="font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ model }}</div></div></div>
 <nav class="nvs" aria-label="Console">
-<button type="button" class="nv" aria-current="false" onClick="{{ goStory }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"></path></svg>Demo guiada</button>
 <button type="button" class="nv" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Visão geral</button>
-<button type="button" class="nv" aria-current="{{ nv6 }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"></circle><path d="M16 16l4.500 4.500M8.500 11h5M11 8.500v5"></path></svg>Diagnóstico</button>
+<button type="button" class="nv" aria-current="{{ nv11 }}" onClick="{{ goCases }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"></path></svg>Casos<span class="bdg" style="display: {{ cBdgDisp }}">{{ cBdg }}</span></button>
 <button type="button" class="nv" aria-current="{{ nv1 }}" onClick="{{ go1 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6M16 5.200a3.400 3.400 0 0 1 0 5.600M18 14.600c1.800.9 3 2.900 3 5.400"></path></svg>Contas<span class="bdg" style="display: {{ bdgDisp }}">{{ bdg }}</span></button>
 <button type="button" class="nv" aria-current="{{ nv2 }}" onClick="{{ go2 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 14.500l2 2 4-4"></path></svg>Laudos</button>
 <button type="button" class="nv" aria-current="{{ nv3 }}" onClick="{{ go3 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M8 15h4"></path></svg>Licenças</button>
 <button type="button" class="nv" aria-current="{{ nv4 }}" onClick="{{ go4 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg>Política</button>
-<button type="button" class="nv" aria-current="{{ nv7 }}" onClick="{{ go7 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3M7.500 15h9"></path></svg>Laboratório</button>
-<button type="button" class="nv" aria-current="{{ nv8 }}" onClick="{{ go8 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.500"></circle><circle cx="12" cy="12" r="2.200"></circle><path d="M12 2v3.500M12 18.500V22M2 12h3.500M18.500 12H22"></path></svg>Simulador</button>
+<button type="button" class="nv" aria-current="{{ nv12 }}" onClick="{{ go12 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"></path></svg>Integrar</button>
+<button type="button" class="nv" aria-current="{{ nvTest }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3M7.500 15h9"></path></svg>Testar</button>
+<button type="button" class="nv" aria-current="false" onClick="{{ goStory }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"></path></svg>Roteiro guiado</button>
 </nav>
 <div class="hidem" style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 14px; background: #0C362C; color: #F6F8F5">
 <div style="font-weight: 600">Ambiente de demonstração</div>
@@ -344,8 +447,8 @@ button.tr:hover{background:#F7F9F7}
 
 <sc-if value="{{ vStory }}" hint-placeholder-val="{{ true }}">
 <div class="stb">
-<a class="stl" href="./" aria-label="SEAL, voltar ao site"><svg width="26" height="26" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #0C362C"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #0C362C"></path></g></svg><span>SEAL</span><em>Demo</em></a>
-<div class="stbr"><nav class="lsw lt" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><a lang="en" hreflang="en" href="../demo.html" aria-label="English">EN</a><span lang="pt-BR" aria-current="true" aria-label="Português (Brasil)">PT</span></nav><button type="button" class="btn" onClick="{{ go0 }}">Console completo</button><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></div>
+<a class="stl" href="./" aria-label="SEAL, voltar ao site"><svg width="26" height="26" viewBox="-2 -2 36 36" aria-hidden="true"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #0C362C"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #0C362C"></path></g></svg><span>SEAL</span><em>Primeiros passos</em></a>
+<div class="stbr"><nav class="lsw lt" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><a lang="en" hreflang="en" href="../demo.html" aria-label="English">EN</a><span lang="pt-BR" aria-current="true" aria-label="Português (Brasil)">PT</span></nav><button type="button" class="btn" onClick="{{ go0 }}">Pular para o console</button><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></div>
 </div>
 <div class="stw">
 <p class="stk">Alguém está copiando o {{ model }} agora. Resolva em quatro movimentos.</p>
@@ -446,8 +549,8 @@ button.tr:hover{background:#F7F9F7}
 
 <sc-if value="{{ st5 }}" hint-placeholder-val="{{ false }}">
 <div class="vz fn fade">
-<button type="button" class="ch pr" onClick="{{ go8 }}"><b>Fazer o papel do copiador</b><span>Monte o seu próprio ataque e veja quem percebe.</span></button>
-<button type="button" class="ch" onClick="{{ go0 }}"><b>Abrir o console completo</b><span>Contas, laudos, licenças, política de defesa e o laboratório.</span></button>
+<button type="button" class="ch pr" onClick="{{ goCases }}"><b>Abrir a sua fila</b><span>Os outros casos, em ordem de prioridade, cada um com a nota explicada.</span></button>
+<button type="button" class="ch" onClick="{{ go8 }}"><b>Fazer o papel do copiador</b><span>Monte o seu próprio ataque e veja quem percebe.</span></button>
 <button type="button" class="ch" onClick="{{ go6 }}"><b>Testar o seu tráfego</b><span>Cole um trecho de log e veja o risco de cópia de cada conta.</span></button>
 </div>
 </sc-if>
@@ -489,46 +592,109 @@ button.tr:hover{background:#F7F9F7}
 
 <sc-if value="{{ vHome }}" hint-placeholder-val="{{ false }}">
 <div class="col">
-<sc-if value="{{ tourOff }}" hint-placeholder-val="{{ true }}">
-<div style="display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding: 18px; border-radius: 16px; background: #0C362C; color: #F6F8F5">
-<div style="flex: 1 1 320px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Veja um ataque do começo ao fim</div><div style="font-size: 15px; color: #CFE5DC">Um ataque, quatro movimentos: enxergar, embaralhar, provar e cobrar. Cerca de um minuto.</div></div>
-<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn cta" onClick="{{ goStory }}">Começar a demo guiada</button><button type="button" class="btn gh2" onClick="{{ go8 }}">Fazer o papel do copiador</button></div>
-</div>
-</sc-if>
-<sc-if value="{{ attack }}" hint-placeholder-val="{{ true }}">
-<div class="ban hot" role="status"><span class="pulse" aria-hidden="true"></span><div style="flex: 1 1 320px"><span style="font-weight: 600">Ataque de cópia em curso.</span> {{ banText }}</div><button type="button" class="btn pri" onClick="{{ openHot }}">Abrir a conta</button></div>
-</sc-if>
-<sc-if value="{{ calm }}" hint-placeholder-val="{{ false }}">
-<div class="ban ok fade" role="status"><div style="flex: 1 1 320px"><span style="font-weight: 600">Nenhum ataque ativo.</span> Hoje, copiar o {{ model }} custa mais do que treinar um igual.</div><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></div>
-</sc-if>
-<div class="card" style="flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px"><div style="flex: 1 1 340px"><div style="font-weight: 600">Teste com o seu tráfego</div><div class="sub" style="font-size: 15px">Cole um trecho do seu log e veja o risco de cada conta calculado na hora, no seu navegador.</div></div><button type="button" class="btn pri" onClick="{{ go6 }}">Fazer um diagnóstico</button></div>
+<div class="{{ ovCls }}" role="status"><div><div class="ovt">{{ ovHead }}</div><div class="sub" style="font-size: 15px; color: #46524D">{{ ovSub }}</div></div><button type="button" class="btn pri" onClick="{{ ovGo }}">{{ ovBtn }}</button></div>
 <div class="k4">
-<sc-for list="{{ kpis }}" as="k" hint-placeholder-count="4">
-<div class="card" style="gap: 8px"><div class="lbl">{{ k.l }}</div><div class="kv">{{ k.v }}</div><div class="sub" style="color: {{ k.c }}">{{ k.s }}</div></div>
+<sc-for list="{{ ovKpis }}" as="k" hint-placeholder-count="4">
+<div class="card" style="gap: 6px"><div class="lbl">{{ k.l }}</div><div class="kv">{{ k.v }}</div><div class="sub">{{ k.s }}</div></div>
 </sc-for>
 </div>
 <div class="g21">
 <div class="card">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap"><div style="font-weight: 600">Tráfego do {{ model }}</div><div class="sub">chamadas por segundo, último minuto</div></div>
+<div class="rw"><div><div class="ct">Tráfego do {{ model }}</div><div class="sub">chamadas por minuto, últimos 30 minutos</div></div><div class="lgd"><span><i style="background: #8FD3BF"></i>clientes</span><span><i style="background: #F26B1D"></i>copiando, sem defesa</span></div></div>
 <div class="bars" aria-hidden="true">
-<sc-for list="{{ bars }}" as="b" hint-placeholder-count="40">
-<span style="height: {{ b.h }}"><i style="height: {{ b.o }}"></i></span>
+<sc-for list="{{ ovBars }}" as="b" hint-placeholder-count="30">
+<span style="height: {{ b.h }}"><i style="height: {{ b.c }}"></i></span>
 </sc-for>
 </div>
-<div style="display: flex; gap: 6px 18px; flex-wrap: wrap; font-size: 14px; color: #5B6862"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #8FD3BF; display: inline-block"></span>clientes</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #F26B1D; display: inline-block"></span>cópia sem defesa</span></div>
+<div class="sub">{{ ovTraffic }}</div>
 </div>
-<div class="card" style="padding: 0; gap: 0">
-<div style="font-weight: 600; padding: 18px 18px 10px">Contas para olhar agora</div>
-<sc-for list="{{ watch }}" as="r" hint-placeholder-count="3">
-<button type="button" onClick="{{ r.open }}" style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; padding: 12px 18px; border: 0; border-top: 1px solid #EEF2EE; background: transparent; text-align: left"><span style="font-weight: 600; font-size: 15px">{{ r.name }}</span><span style="font-size: 20px; font-variant-numeric: tabular-nums; color: {{ r.rc }}">{{ r.risk }}</span><span class="sub">{{ r.note }}</span><span class="pl" style="background: {{ r.pb }}; color: {{ r.pf }}; justify-self: end">{{ r.st }}</span></button>
+<div class="card" style="gap: 4px">
+<div class="ct" style="padding-bottom: 8px">Casos que precisam de você</div>
+<sc-for list="{{ ovCases }}" as="c" hint-placeholder-count="3">
+<button type="button" class="cq" onClick="{{ c.open }}"><span class="cqs" style="color: {{ c.col }}">{{ c.score }}</span><span class="cqm"><b>{{ c.title }}</b><span class="sub">{{ c.note }}</span></span><span class="pl" style="background: {{ c.pb }}; color: {{ c.pf }}">{{ c.st }}</span></button>
 </sc-for>
-<div style="padding: 12px 18px 16px; border-top: 1px solid #EEF2EE; margin-top: auto"><button type="button" class="btn" onClick="{{ go1 }}" style="width: 100%">Ver todas as contas</button></div>
+<sc-if value="{{ ovNone }}" hint-placeholder-val="{{ false }}"><div class="sub" style="padding: 12px 2px">Nada esperando. Casos encerrados ficam na fila.</div></sc-if>
+<div style="padding-top: 10px"><button type="button" class="btn" onClick="{{ goCases }}">Abrir a fila</button></div>
+</div>
+</div>
+<div class="rw" style="align-items: center"><div class="ill">Todos os números desta página são calculados a partir de um mesmo fluxo simulado de chamadas. Dados ilustrativos.</div><div style="display: flex; gap: 8px; flex-wrap: wrap"><button type="button" class="btn" onClick="{{ goStory }}">Rever o roteiro guiado</button><button type="button" class="btn" onClick="{{ go6 }}">Testar o seu tráfego</button></div></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ vCases }}" hint-placeholder-val="{{ false }}">
+<div class="col">
+<div class="rw" style="align-items: center"><div class="seg" role="tablist" aria-label="Quais casos"><button type="button" role="tab" aria-selected="{{ cfOpen }}" onClick="{{ cfGoOpen }}">Abertos ({{ nOpen }})</button><button type="button" role="tab" aria-selected="{{ cfClosed }}" onClick="{{ cfGoClosed }}">Encerrados ({{ nClosed }})</button></div><div class="sub">Um caso é uma campanha: todas as contas com a mesma impressão digital. Em ordem de prioridade.</div></div>
+<div class="card cqt">
+<div class="cqh" aria-hidden="true"><span>Caso</span><span>Nota</span><span>Alcance</span><span>Clone</span><span>Estado</span></div>
+<sc-for list="{{ cRows }}" as="c" hint-placeholder-count="3">
+<button type="button" class="cqr" onClick="{{ c.open }}"><span class="cqm"><b>{{ c.title }}</b><span class="sub">{{ c.sub }}</span></span><span class="cqn"><b style="color: {{ c.col }}">{{ c.score }}</b><span class="sub">{{ c.own }}</span></span><span class="cqn"><b>{{ c.reach }}</b><span class="sub">{{ c.reachS }}</span></span><span class="cqn"><b>{{ c.lrn }}</b><span class="sub">{{ c.lrnS }}</span></span><span><span class="pl" style="background: {{ c.pb }}; color: {{ c.pf }}">{{ c.st }}</span></span></button>
+</sc-for>
+<sc-if value="{{ cEmpty }}" hint-placeholder-val="{{ false }}"><div class="sub" style="padding: 18px 2px">Nenhum caso aqui.</div></sc-if>
+</div>
+<div class="ill">Notas, alcance e avanço do clone vêm do mesmo fluxo simulado da visão geral. Dados ilustrativos.</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ vCase }}" hint-placeholder-val="{{ false }}">
+<div class="col">
+<div><button type="button" class="btn" onClick="{{ goCases }}" style="min-height: 40px">Todos os casos</button></div>
+<div class="card">
+<div class="rw"><div style="min-width: 0"><div class="sub">{{ kId }}</div><h2 class="cth">{{ kTitle }}</h2><div class="sub">{{ kMeta }}</div></div><div class="cta2"><button type="button" class="btn pri" aria-disabled="{{ kNextOff }}" onClick="{{ kNext }}">{{ kNextLabel }}</button><sc-if value="{{ kHasAlt }}" hint-placeholder-val="{{ true }}"><button type="button" class="btn" onClick="{{ kAlt }}">Bloquear a conta</button></sc-if></div></div>
+<ol class="stp6" aria-label="Status do caso">
+<sc-for list="{{ kSteps }}" as="p" hint-placeholder-count="6">
+<li class="{{ p.cls }}"><i></i><span>{{ p.t }}</span></li>
+</sc-for>
+</ol>
+<div aria-live="polite" style="font-size: 15px; color: #46524D">{{ kHint }}</div>
+</div>
+<div class="g21 g21c">
+<div class="card" style="gap: 18px">
+<div class="rw"><div><div class="ct">Por que esta nota</div><div class="sub">Cinco sinais, pesos fixos. Modelo ilustrativo.</div></div><div class="seg" role="tablist" aria-label="De onde vem a nota"><button type="button" role="tab" aria-selected="{{ kOwnSel }}" onClick="{{ kOwnGo }}">Só o seu tráfego</button><button type="button" role="tab" aria-selected="{{ kNetSel }}" onClick="{{ kNetGo }}">Com a rede</button></div></div>
+<div class="sco" aria-live="polite"><b style="color: {{ kCol }}">{{ kScore }}</b><span class="sub">de 1000, {{ kScoreS }}</span></div>
+<div class="sgs">
+<sc-for list="{{ kSignals }}" as="g" hint-placeholder-count="5">
+<div class="sg"><div class="sgh"><b>{{ g.name }}</b><span class="sgp">{{ g.pts }}</span></div><div style="width: {{ g.track }}"><div class="sgb"><i style="width: {{ g.wOwn }}"></i><em style="width: {{ g.wNet }}"></em></div></div><div class="sub">{{ g.why }}</div></div>
+</sc-for>
+</div>
+<div class="lgd"><span><i style="background: #0C362C"></i>do seu tráfego</span><span><i style="background: #F26B1D"></i>acrescentado pela rede</span><span>O comprimento da barra é o peso do sinal.</span></div>
+</div>
+<div class="col">
+<div class="card"><div><div class="ct">As perguntas, no mapa</div><div class="sub">{{ kMapSub }}</div></div>
+<div class="qmap lt" role="img" aria-label="{{ kMapSub }}">
+<sc-for list="{{ kDots }}" as="d" hint-placeholder-count="0"><span class="{{ d.cls }}" style="left: {{ d.x }}; top: {{ d.y }}"></span></sc-for>
+</div>
+</div>
+<div class="card"><div class="ct">Alcance</div>
+<div class="prv2" aria-hidden="true"><sc-for list="{{ kProv }}" as="p" hint-placeholder-count="6"><i class="{{ p.cls }}">{{ p.n }}</i></sc-for></div>
+<div style="font-size: 15px">{{ kReach }}</div>
+<div class="sub">Os outros provedores aparecem como impressões digitais. Nomes, perguntas e respostas nunca saem deles.</div>
+<div><button type="button" class="btn" onClick="{{ kOpenAcc }}" style="min-height: 40px">Abrir a conta {{ kLead }}</button></div>
+</div>
+<div class="card"><div class="rw"><div class="ct">Prova</div><span class="pl" style="background: {{ kPfPb }}; color: {{ kPfPf }}">{{ kPfTag }}</span></div>
+<sc-if value="{{ kPfNo }}" hint-placeholder-val="{{ true }}"><div style="font-size: 15px; color: #46524D">{{ kPfHint }}</div></sc-if>
+<sc-if value="{{ kPfYes }}" hint-placeholder-val="{{ false }}">
+<dl class="pfl">
+<sc-for list="{{ kPfRows }}" as="r" hint-placeholder-count="5"><dt>{{ r.k }}</dt><dd>{{ r.v }}</dd></sc-for>
+</dl>
+<div class="mbar2" aria-hidden="true"><i style="width: {{ kPfW }}"></i><em></em></div>
+<div class="sub">A linha marca 50%, o que o acaso sozinho daria.</div>
+<div class="cta2"><button type="button" class="btn" onClick="{{ kPfOpen }}" style="min-height: 40px">Abrir o laudo</button><button type="button" class="btn" onClick="{{ kPfVerify }}" style="min-height: 40px">Conferir na página pública</button></div>
+</sc-if>
+</div>
+<div class="card" style="gap: 6px"><div class="ct" style="padding-bottom: 4px">Linha do tempo</div>
+<ol class="tlc">
+<sc-for list="{{ kEvents }}" as="e" hint-placeholder-count="3">
+<li><span class="sub">{{ e.t }}</span><span>{{ e.x }}</span></li>
+</sc-for>
+</ol>
+</div>
 </div>
 </div>
 </div>
 </sc-if>
 
 <sc-if value="{{ vDiag }}" hint-placeholder-val="{{ false }}">
+<div class="rw" style="align-items: center"><div class="seg" role="tablist" aria-label="O que testar"><button type="button" role="tab" aria-selected="{{ tDiag }}" onClick="{{ go6 }}">O seu tráfego</button><button type="button" role="tab" aria-selected="{{ tLab }}" onClick="{{ go7 }}">Embaralhar e marcar</button><button type="button" role="tab" aria-selected="{{ tSim }}" onClick="{{ go8 }}">Fazer o papel do copiador</button></div><div class="sub">{{ tSub }}</div></div>
 <div class="col fade">
 <div class="g21 g21a">
 <div class="card">
@@ -550,11 +716,11 @@ button.tr:hover{background:#F7F9F7}
 </div>
 <div class="card" style="gap: 8px">
 <div style="font-weight: 600">O que a análise mede</div>
-<div style="font-size: 15px">Quão parecidas as perguntas de uma conta são entre si.</div>
-<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Se a mesma abertura e o pedido de raciocínio se repetem.</div>
-<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Se os intervalos são regulares, como os de um robô.</div>
-<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Se o mesmo padrão aparece em outra conta.</div>
-<div class="sub" style="border-top: 1px solid #EEF2EE; padding-top: 8px">Roda no seu navegador. O texto não é enviado nem guardado: a conta usa a distância entre as perguntas, não o conteúdo.</div>
+<div style="font-size: 15px">Se as perguntas ficam em passos iguais, como em uma grade.</div>
+<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Se elas cobrem o assunto por igual.</div>
+<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Com que frequência a conta pede o raciocínio.</div>
+<div style="font-size: 15px; border-top: 1px solid #EEF2EE; padding-top: 8px">Contas que perguntam do mesmo jeito são somadas, como a rede soma provedores.</div>
+<div class="sub" style="border-top: 1px solid #EEF2EE; padding-top: 8px">Mesmo motor e mesmos pesos dos seus casos. Dois dos cinco sinais pedem mais do que um trecho: o histórico da conta e a rede. Roda no seu navegador: o texto não é enviado nem guardado.</div>
 </div>
 </div>
 </div>
@@ -569,7 +735,7 @@ button.tr:hover{background:#F7F9F7}
 <div class="card" style="padding: 0; gap: 0">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 16px 18px 10px"><div style="font-weight: 600">Risco por conta</div><div class="sub">Toque para ver as perguntas comparadas</div></div>
 <sc-for list="{{ dRows }}" as="r" hint-placeholder-count="3">
-<button type="button" class="dr" aria-pressed="{{ r.on }}" onClick="{{ r.go }}"><span style="font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ r.id }}</span><span class="sub" style="font-variant-numeric: tabular-nums">{{ r.n }}</span><span class="rk"><span class="rkb"><i style="width: {{ r.rw }}; background: {{ r.rc }}"></i></span>{{ r.score }}</span><span style="grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{ r.sig }}" as="g" hint-placeholder-count="2"><span class="sgc">{{ g.t }}</span></sc-for></span></button>
+<button type="button" class="dr" aria-pressed="{{ r.on }}" onClick="{{ r.go }}"><span style="font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ r.id }}</span><span class="sub" style="font-variant-numeric: tabular-nums; white-space: nowrap">{{ r.n }}</span><span class="rk"><span class="rkb"><i style="width: {{ r.rw }}; background: {{ r.rc }}"></i></span>{{ r.score }}</span><span style="grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{ r.sig }}" as="g" hint-placeholder-count="2"><span class="sgc">{{ g.t }}</span></sc-for></span></button>
 </sc-for>
 <div style="display: flex; gap: 10px 16px; flex-wrap: wrap; align-items: center; padding: 14px 18px; border-top: 1px solid #EEF2EE"><button type="button" class="btn pri" aria-disabled="{{ impOff }}" onClick="{{ importSus }}">{{ impLabel }}</button><span class="sub" style="font-size: 15px">{{ impHint }}</span></div>
 </div>
@@ -579,12 +745,22 @@ button.tr:hover{background:#F7F9F7}
 <div style="font-size: 15px">{{ heatText }}</div>
 </div>
 </div>
+<div class="card" style="gap: 18px">
+<div class="rw"><div><div class="ct">{{ dgTitle }}</div><div class="sub">Os cinco sinais de um caso, com os mesmos pesos. Modelo ilustrativo.</div></div><div class="sco" aria-live="polite"><b style="color: {{ dgCol }}">{{ dgScore }}</b><span class="sub">de 1000, {{ dgScoreS }}</span></div></div>
+<div class="sgs">
+<sc-for list="{{ dgSignals }}" as="g" hint-placeholder-count="5">
+<div class="sg"><div class="sgh"><b>{{ g.name }}</b><span class="sgp">{{ g.pts }}</span></div><div style="width: {{ g.track }}"><div class="sgb"><i style="width: {{ g.wOwn }}"></i><em style="width: {{ g.wNet }}"></em></div></div><div class="sub">{{ g.why }}</div></div>
+</sc-for>
+</div>
+<div class="lgd"><span><i style="background: #0C362C"></i>só desta conta</span><span><i style="background: #F26B1D"></i>acrescentado ao somar as contas</span><span>O comprimento da barra é o peso do sinal.</span></div>
+</div>
 </div>
 </sc-if>
 </div>
 </sc-if>
 
 <sc-if value="{{ vLab }}" hint-placeholder-val="{{ false }}">
+<div class="rw" style="align-items: center"><div class="seg" role="tablist" aria-label="O que testar"><button type="button" role="tab" aria-selected="{{ tDiag }}" onClick="{{ go6 }}">O seu tráfego</button><button type="button" role="tab" aria-selected="{{ tLab }}" onClick="{{ go7 }}">Embaralhar e marcar</button><button type="button" role="tab" aria-selected="{{ tSim }}" onClick="{{ go8 }}">Fazer o papel do copiador</button></div><div class="sub">{{ tSub }}</div></div>
 <div class="col fade">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap">
 <div style="font-size: 16px; color: #46524D; max-width: 520px">Duas defesas da SEAL para testar com as próprias mãos. Tudo roda no seu navegador.</div>
@@ -725,7 +901,7 @@ button.tr:hover{background:#F7F9F7}
 <sc-for list="{{ laudos }}" as="l" hint-placeholder-count="2">
 <button type="button" class="lr" aria-pressed="{{ l.on }}" onClick="{{ l.go }}"><span style="font-weight: 600">Laudo nº {{ l.n }}</span><span style="font-size: 15px">{{ l.who }}</span><span class="sub">{{ l.when }}</span></button>
 </sc-for>
-<div class="sub" style="padding: 14px 18px; border-top: 1px solid #EEF2EE">Para emitir um novo, abra uma conta com risco acima de 500 e clique em "Gerar laudo".</div>
+<div class="sub" style="padding: 14px 18px; border-top: 1px solid #EEF2EE">Os laudos são emitidos a partir de um caso: abra a fila e leve um caso até "Laudo emitido".</div>
 <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 18px 16px"><button type="button" class="btn" onClick="{{ goVerify }}">Abrir a página pública de verificação</button><div class="sub">O que uma seguradora, um fundo ou um tribunal vê ao conferir este laudo.</div></div>
 </div>
 <div style="background: #FBFCFA; border: 1px solid #E1E8E3; border-radius: 6px; box-shadow: 0 30px 50px -36px rgba(12, 54, 44, 0.5); font-family: 'Newsreader', Georgia, serif; overflow: hidden; overflow: clip">
@@ -734,8 +910,12 @@ button.tr:hover{background:#F7F9F7}
 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><div><div style="font-size: 32px; line-height: 1.05; letter-spacing: -0.015em">Laudo de procedência</div><div style="font-size: 16px; color: #46524D">nº {{ lN }} de 2035, {{ co }}</div></div><svg class="stamp" width="56" height="56" viewBox="-2 -2 36 36" role="img" aria-label="Selo SEAL"><g transform="rotate(-35 16 16)"><path d="M5 14.6A14 14 0 0 1 33 14.6Z" style="fill: #D9540F"></path><path d="M-1 17.4A14 14 0 0 0 27 17.4Z" style="fill: #D9540F"></path></g></svg></div>
 <div class="ldg">
 <div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Modelo titular</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ model }}</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Caso</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lCase }}</div>
 <div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Investigado</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lWho }}</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Alcance</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lReach }}</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Risco de cópia na emissão</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lScore }}</div>
 <div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Respostas comparadas</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">40.000</div>
+<div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Com a sua marca</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lHits }}</div>
 <div style="padding: 10px 0; border-top: 1px solid #D5DCD6; color: #46524D">Marca encontrada</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6">{{ lMark }}, contra 50% ao acaso</div>
 <div style="padding: 10px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; color: #46524D">Chance de coincidência</div><div style="padding: 10px 0; border-top: 1px solid #D5DCD6; border-bottom: 1px solid #D5DCD6; font-weight: 500">{{ lOdds }}</div>
 </div>
@@ -764,19 +944,92 @@ button.tr:hover{background:#F7F9F7}
 </sc-if>
 
 <sc-if value="{{ vPol }}" hint-placeholder-val="{{ false }}">
-<div class="g2 fade">
+<div class="col fade">
+<div class="g21 g21p">
 <div class="card" style="gap: 18px">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px"><div><div style="font-weight: 600">Saída defensiva automática</div><div class="sub">Liga a defesa sozinha acima do limite de risco.</div></div><button type="button" class="sw" role="switch" aria-checked="{{ auto }}" aria-label="Saída defensiva automática" onClick="{{ tgAuto }}"><i></i></button></div>
-<label style="display: flex; flex-direction: column; gap: 2px"><span style="display: flex; justify-content: space-between; gap: 10px"><span style="font-weight: 600">Limite de risco</span><span style="font-variant-numeric: tabular-nums; font-weight: 600">{{ thr }}</span></span><input type="range" min="150" max="950" step="10" value="{{ thr }}" onChange="{{ setThr }}" style="width: 100%; height: 44px; margin: 0; accent-color: #0C362C"><span class="sub">Abaixo de 500 você começa a pegar cliente de verdade.</span></label>
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #EEF2EE; padding-top: 14px"><div><div style="font-weight: 600">Marca invisível</div><div class="sub">Vai em todas as respostas. É o que permite o laudo.</div></div><span class="pl" style="background: #DDEFE7; color: #0E5A46">sempre ligada</span></div>
+<div><div class="ct">Limiares</div><div class="sub">O que acontece com uma conta conforme a nota sobe.</div></div>
+<sc-for list="{{ pSliders }}" as="p" hint-placeholder-count="3">
+<label class="psl"><span class="rw"><b style="font-weight: 600">{{ p.name }}</b><span class="psv">{{ p.v }}</span></span><input type="range" min="200" max="950" step="10" value="{{ p.v }}" onChange="{{ p.set }}" style="accent-color: {{ p.col }}"><span class="sub">{{ p.note }}</span></label>
+</sc-for>
+<div class="rw" style="align-items: center; flex-wrap: nowrap; border-top: 1px solid #E1E8E3; padding-top: 16px"><div><div style="font-weight: 600">Embaralhar automaticamente</div><div class="sub">Desligado: contas acima do limiar de embaralhar esperam por você na fila.</div></div><button type="button" class="sw" role="switch" aria-checked="{{ auto }}" aria-label="Embaralhar automaticamente" onClick="{{ tgAuto }}"><i></i></button></div>
+<div class="rw" style="align-items: center; flex-wrap: nowrap"><div><div style="font-weight: 600">Marca invisível</div><div class="sub">Em toda resposta. É o que torna o laudo possível.</div></div><span class="pl" style="background: #DDEFE7; color: #0E5A46">sempre ligada</span></div>
+<div class="sub" role="status" style="border-top: 1px solid #E1E8E3; padding-top: 14px; font-size: 15px; color: #46524D">{{ pNow }}</div>
 </div>
-<div class="col">
-<div class="g2" style="gap: 14px">
-<div class="card" style="gap: 8px"><div class="lbl">Contas em saída defensiva</div><div class="kv">{{ polDef }}</div></div>
-<div class="card" style="gap: 8px"><div class="lbl">Clientes legítimos afetados</div><div class="kv" style="color: {{ polBadC }}">{{ polBad }}</div></div>
+<div class="card" style="gap: 16px">
+<div class="rw"><div><div class="ct">Os últimos 30 dias com esta política</div><div class="sub">{{ pPopSub }}</div></div><button type="button" class="btn" onClick="{{ pReset }}" style="min-height: 40px">Restaurar limiares</button></div>
+<div class="pch" role="img" aria-label="{{ pChartAria }}">
+<div class="pzone" style="left: {{ pWx }}; background: #EAF1EA"></div>
+<div class="pzone" style="left: {{ pRx }}; background: #FBF0D4"></div>
+<div class="pzone" style="left: {{ pSx }}; background: #FDE1CF"></div>
+<span class="plane" style="top: 8px">ataques</span>
+<span class="plane" style="top: 42%">clientes</span>
+<sc-for list="{{ pDots }}" as="d" hint-placeholder-count="0"><i class="{{ d.cls }}" style="left: {{ d.x }}; top: {{ d.y }}"></i></sc-for>
+<span class="pln" style="left: {{ pWx }}"><em style="bottom: 40px">observar</em></span>
+<span class="pln" style="left: {{ pRx }}"><em style="bottom: 22px">revisar</em></span>
+<span class="pln" style="left: {{ pSx }}"><em>embaralhar</em></span>
 </div>
-<div class="card" role="status" style="background: {{ polBg }}; border-color: {{ polBd }}"><div style="font-weight: 600">{{ polTitle }}</div><div style="font-size: 15px">{{ polText }}</div></div>
+<div class="pax" aria-hidden="true"><span>0</span><span>250</span><span>500</span><span>750</span><span>1000</span></div>
+<div class="k4 k4p">
+<sc-for list="{{ pTiles }}" as="k" hint-placeholder-count="4">
+<div class="ptile"><div class="lbl">{{ k.l }}</div><div class="kv" style="color: {{ k.c }}">{{ k.v }}</div><div class="sub">{{ k.s }}</div></div>
+</sc-for>
 </div>
+<div role="status" style="font-size: 17px">{{ pSummary }}</div>
+<div class="ill">Um mês simulado: {{ pPopN }}, com notas do mesmo motor da fila. Dados ilustrativos, não uma previsão.</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ vDev }}" hint-placeholder-val="{{ false }}">
+<div class="col fade">
+<div class="card">
+<div><div class="ct">Uma chamada antes de cada resposta</div><div class="sub">A SEAL fica ao lado da sua API. Ela nunca vê a pergunta nem a resposta.</div></div>
+<div class="dflow">
+<div><b>1. A sua API recebe uma pergunta</b><span>Você envia à SEAL a conta e a posição da pergunta, em números.</span></div><i aria-hidden="true"></i>
+<div class="me"><b>2. A SEAL devolve uma nota e uma ação</b><span>Em poucos milissegundos, usando o seu tráfego e a rede.</span></div><i aria-hidden="true"></i>
+<div><b>3. O seu modelo responde</b><span>Normalmente, ou com o raciocínio embaralhado quando a ação mandar.</span></div>
+</div>
+</div>
+<div class="g2">
+<div class="card" style="gap: 16px">
+<div class="rw" style="align-items: center"><div><div class="ct">Playground</div><div class="sub">Roda o mesmo motor da fila e da política.</div></div></div>
+<label class="psl"><span style="font-weight: 600">Conta</span><select class="dsel" value="{{ dAcc }}" onChange="{{ dSetAcc }}"><sc-for list="{{ dAccs }}" as="o" hint-placeholder-count="13"><option value="{{ o.v }}">{{ o.t }}</option></sc-for></select></label>
+<sc-if value="{{ dCustom }}" hint-placeholder-val="{{ false }}">
+<div class="col" style="gap: 14px">
+<sc-for list="{{ dSliders }}" as="p" hint-placeholder-count="4">
+<label class="psl"><span class="rw"><span>{{ p.name }}</span><span class="psv">{{ p.show }}</span></span><input type="range" min="{{ p.min }}" max="{{ p.max }}" step="1" value="{{ p.v }}" onChange="{{ p.set }}"></label>
+</sc-for>
+</div>
+</sc-if>
+<div class="rw" style="align-items: center; flex-wrap: nowrap"><div><div style="font-weight: 600">Usar a rede</div><div class="sub">Desligado: nota só com o seu tráfego.</div></div><button type="button" class="sw" role="switch" aria-checked="{{ dNet }}" aria-label="Usar a rede" onClick="{{ dTgNet }}"><i></i></button></div>
+<div class="col" style="gap: 6px"><div class="codeh"><span>POST /v1/score</span><span>chamada</span></div><pre class="code">{{ dReq }}</pre></div>
+<div><button type="button" class="btn pri" onClick="{{ dSend }}" style="min-height: 48px">Enviar a chamada</button></div>
+</div>
+<div class="card" style="gap: 16px">
+<div class="rw" style="align-items: center"><div><div class="ct">Resposta</div><div class="sub">{{ dResSub }}</div></div><span class="dact" style="background: {{ dActBg }}; color: {{ dActFg }}">{{ dAct }}</span></div>
+<pre class="code" aria-live="polite">{{ dRes }}</pre>
+<div style="font-size: 15px; color: #46524D">{{ dExplain }}</div>
+</div>
+</div>
+<div class="g2">
+<div class="card" style="gap: 10px">
+<div><div class="ct">Eventos enviados ao seu webhook</div><div class="sub">O que você faz na fila sai como evento. Os mais recentes primeiro.</div></div>
+<sc-if value="{{ dNoEv }}" hint-placeholder-val="{{ true }}"><div class="sub" style="padding: 8px 0">Nenhum evento ainda. Aja em um caso e eles aparecem aqui.</div></sc-if>
+<ol class="devl">
+<sc-for list="{{ dEvents }}" as="e" hint-placeholder-count="0"><li><code>{{ e.type }}</code><span>{{ e.t }}, {{ e.who }}: {{ e.x }}</span></li></sc-for>
+</ol>
+<div class="sub">Tipos de evento: case.opened, case.status_changed, account.scrambled, report.issued, license.accepted, account.blocked.</div>
+</div>
+<div class="card">
+<div><div class="ct">O que sai dos seus sistemas</div><div class="sub">A mesma regra para todos os provedores da rede.</div></div>
+<div class="dnev">
+<div><div style="font-weight: 600; padding-bottom: 6px">Enviado à SEAL</div><ul><li>Um identificador de conta que você escolhe</li><li>A posição da pergunta, em números</li><li>Se a chamada pede o raciocínio</li><li>O horário da chamada</li></ul></div>
+<div class="no"><div style="font-weight: 600; padding-bottom: 6px">Nunca enviado</div><ul><li>O texto da pergunta</li><li>O texto da resposta</li><li>Quem é o seu cliente</li><li>O seu modelo ou os pesos dele</li></ul></div>
+</div>
+</div>
+</div>
+<div class="ill">O endpoint, os campos e a latência são um esboço da API real. As notas vêm do motor da demo. Dados ilustrativos.</div>
 </div>
 </sc-if>
 
@@ -819,6 +1072,7 @@ button.tr:hover{background:#F7F9F7}
 </sc-if>
 
 <sc-if value="{{ vSim }}" hint-placeholder-val="{{ false }}">
+<div class="rw" style="align-items: center"><div class="seg" role="tablist" aria-label="O que testar"><button type="button" role="tab" aria-selected="{{ tDiag }}" onClick="{{ go6 }}">O seu tráfego</button><button type="button" role="tab" aria-selected="{{ tLab }}" onClick="{{ go7 }}">Embaralhar e marcar</button><button type="button" role="tab" aria-selected="{{ tSim }}" onClick="{{ go8 }}">Fazer o papel do copiador</button></div><div class="sub">{{ tSub }}</div></div>
 <div class="col fade">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px 20px; flex-wrap: wrap">
 <div style="max-width: 560px"><div style="font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Agora o copiador é você.</div><div style="font-size: 16px; color: #46524D">Monte o seu ataque ao {{ model }} e veja quem percebe.</div></div>
@@ -863,8 +1117,14 @@ button.tr:hover{background:#F7F9F7}
 </sc-for>
 </div>
 <div style="font-size: 15px; color: #DCEAE4; max-width: 760px">{{ simLine }}</div>
+<div class="sw5" role="table" aria-label="Por que estas notas">
+<div class="swh" role="row"><span role="columnheader">Por que estas notas</span><span role="columnheader">Sozinho</span><span role="columnheader">Rede</span></div>
+<sc-for list="{{ simWhy }}" as="g" hint-placeholder-count="5">
+<div role="row"><span role="cell">{{ g.n }}</span><b role="cell">{{ g.a }}</b><b role="cell" style="color: {{ g.c }}">{{ g.b }} <i>{{ g.w }}</i></b></div>
+</sc-for>
 </div>
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px 20px; flex-wrap: wrap"><div class="sub">Modelo ilustrativo. O risco vai de 0 a 1000 e o alarme toca em 500. Treinar do zero custa 100.</div><div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn pri" onClick="{{ tourStart }}">Ver um ataque dentro do console</button><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></div></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px 20px; flex-wrap: wrap"><div class="sub" style="max-width: 620px">{{ simNote }}</div><div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn pri" onClick="{{ tourStart }}">Ver um ataque dentro do console</button><button type="button" class="btn cta" onClick="{{ go5 }}">Contratar a SEAL</button></div></div>
 </div>
 </sc-if>
 
@@ -923,10 +1183,346 @@ button.tr:hover{background:#F7F9F7}
 </main>
 </div>
 </template>
-<script src="../assets/preact.min.js?v=13"></script>
-<script src="../assets/dc.js?v=13"></script>
+<script src="../assets/preact.min.js?v=15"></script>
+<script src="../assets/dc.js?v=15"></script>
 <script>
 class Component extends DCLogic {
+  // SEAL demo engine v0 (illustrative). Pure functions: no DOM, no timers, no clock of its own.
+  //
+  // INPUT   sealEngine(cfg).snapshot(sec, state)
+  //   cfg.seed      number   seed of the simulated stream
+  //   cfg.tune      object   per-campaign generator parameters (see PROFILES)
+  //   sec           number   seconds since 00:00 of the demo day: the only clock
+  //   state         object   what the analyst did, by account id: { def, blk, laudo, lic, watch, lrn, log[] }
+  // OUTPUT  { accounts[], cases[], totals, series[], weights[] }
+  //   account : { id, name, kind, camp, age, calls72, callsToday, own, risk, signals[], pts[] }
+  //   case    : { camp, lead, providers, netAccounts, calls72, own, score, signals[], pool[], learned, proof }
+  //   proof   : { n, hits, share, z, log10odds }   the watermark test: answers compared, how many carry the mark, and how unlikely that is by chance
+  //   signal  : { key, own, net, vOwn, vNet }   points this signal adds with the tenant's traffic alone, and with the network
+  //   totals  : { callsToday, accounts, copyShare }
+  //   series  : last 30 minutes, { m, ok, copy } calls per minute
+  //         sealEngine(cfg).score(profile)   one account described by its behaviour -> { own, risk, signals[] }
+  //   profile       object   { kind: 'copier' | 'suite' | 'customer', age, rate, reason, prov, jit, fill } or, for a customer, { topics, spread }
+  //         sealEngine(cfg).scorePoints(input)   questions you already have, as positions -> { own, risk, signals[] }
+  //   input         object   { own: [[x, y]...], pool: [[x, y]...] or null, reason: 0..1, calls72, net72, age, prov }
+  //         sealEngine(cfg).simulate(scenario)    a campaign described by three numbers -> { own, risk, signals[], action, minutes, minutesOwn, stopped, learned, days }
+  //   scenario      object   { accounts, perDay (questions per account per day), providers (1 to 6), watch, review, scramble (policy), plan (questions the clone needs, default 16 million) }
+  //   action        string   what the policy does with the network score: 'scramble' | 'review' | 'watch' | 'none'
+  //   minutes       number   time until the network score crosses the watch threshold at this pace, or null if it never does
+  //   stopped       number   minutes until the answers come out scrambled (review adds the analyst's half day), or null
+  //   learned       number   share of the plan the clone gets before that, 0 to 1
+  //         sealEngine(cfg).assess(accounts)      accounts read from a log -> rows[] { id, n, own, risk, group[], measured, signals[] }
+  //   accounts      array    [{ id, questions: [text] }]
+  //         sealEngine(cfg).backtest(policy)
+  //   policy        object   { watch, review, scramble }: thresholds on the 0 to 1000 score, watch <= review <= scramble
+  // OUTPUT  { days, customers: { n, scrambled, reviewed, watched, trafficHit }, attacks: { n, scrambled, reviewed, watched, missed, learned },
+  //           reviewsPerWeek, dots[] }   dots: every simulated account as { score, bad } for the chart
+  //   The 30-day population (customers of several kinds, campaigns of several sizes) is scored by the same signals as the live stream.
+  // The scoring is a stand-in for a real model: five measurable signals, fixed weights, 0 to 1000.
+  sealEngine(cfg) {
+    cfg = cfg || {};
+    const SEED = cfg.seed || 20351206;
+    const rng = (s) => () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };
+    const hash = (a, b) => { let x = (a * 374761393 + b * 668265263 + SEED) % 4294967296; x = ((x ^ (x >>> 13)) * 1274126177) % 4294967296; return ((x ^ (x >>> 16)) >>> 0) / 4294967296; };
+    const clamp = (v) => Math.max(0, Math.min(1, v));
+    const WEIGHTS = [
+      { key: 'match', w: 320 },   // the same fingerprint at other providers (network only)
+      { key: 'grid', w: 260 },    // questions spaced at even steps
+      { key: 'even', w: 220 },    // the subject covered evenly, cell by cell
+      { key: 'pace', w: 110 },    // volume for the age of the account
+      { key: 'reason', w: 90 }    // share of calls that ask for the reasoning
+    ];
+    const K = 6; // providers the tenant can see through the network
+    const PROFILES = cfg.profiles || [
+      { id: 'acc-7f3', kind: 'copier', camp: 'c1', age: 3, rate: 24.65, reason: 0.6375, prov: 6, jit: 0.1, fill: 1, learned: 24 },
+      { id: 'acc-2c9', kind: 'copier', camp: 'c2', age: 9, rate: 15.68, reason: 0.86, prov: 5, jit: 0.2, fill: 1, learned: 11 },
+      { id: 'acc-b41', kind: 'copier', camp: 'c3', age: 35, rate: 8.96, reason: 0.7, prov: 4, jit: 0.3, fill: 0.86, learned: 4 },
+      { id: 'acc-104', kind: 'customer', age: 410, rate: 23.2, reason: 0.22, topics: 5, spread: 0.07 },
+      { id: 'acc-0a2', kind: 'customer', age: 700, rate: 96.0, reason: 0.08, topics: 7, spread: 0.06 },
+      { id: 'acc-311', kind: 'customer', age: 520, rate: 17.6, reason: 0.12, topics: 4, spread: 0.05 },
+      { id: 'acc-08c', kind: 'customer', age: 260, rate: 11.6, reason: 0.18, topics: 6, spread: 0.06 },
+      { id: 'acc-5d0', kind: 'customer', age: 330, rate: 12.8, reason: 0.3, topics: 3, spread: 0.05 },
+      { id: 'acc-77e', kind: 'customer', age: 150, rate: 6.8, reason: 0.35, topics: 4, spread: 0.08 },
+      { id: 'acc-001', kind: 'customer', age: 1100, rate: 372.0, reason: 0.04, topics: 9, spread: 0.07 },
+      { id: 'acc-9b3', kind: 'customer', age: 90, rate: 2.8, reason: 0.4, topics: 3, spread: 0.06 },
+      { id: 'acc-e12', kind: 'customer', age: 60, rate: 0.92, reason: 0.3, topics: 2, spread: 0.09 }
+    ];
+    if (cfg.tune) PROFILES.forEach((p) => { if (cfg.tune[p.id]) Object.assign(p, cfg.tune[p.id]); });
+    const N = 240; // sampled questions kept per account
+    // ---- stream: where each sampled question falls in the subject (unit square), and whether it asks for reasoning
+    const lattice = (p, idx, n, nOwn, nPool) => {
+      n = n || N;
+      const r = rng(SEED + idx * 7919);
+      // one provider: the whole plan lands in one place, laid out in whole measuring cells
+      const total = p.prov * n, nx = p.prov === 1 ? Math.round(Math.sqrt(n / 1.667)) : Math.round(Math.sqrt(total * 1.11)), ny = Math.round(total / nx);
+      const all = [];
+      for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+        const x = (i + 0.5 + (r() - 0.5) * p.jit) / nx * p.fill, y = (j + 0.5 + (r() - 0.5) * p.jit) / ny;
+        all.push([x, y]);
+      }
+      for (let i = all.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); const t = all[i]; all[i] = all[j]; all[j] = t; }
+      return { own: all.slice(0, nOwn || n), pool: nPool ? all.slice(0, nPool) : all };
+    };
+    const clusters = (p, idx, n) => {
+      n = n || N;
+      const r = rng(SEED + idx * 7919);
+      const c = [];
+      for (let i = 0; i < p.topics; i++) c.push([0.1 + r() * 0.8, 0.1 + r() * 0.8]);
+      const out = [];
+      for (let i = 0; i < n; i++) {
+        const k = c[Math.floor(r() * r() * c.length)];
+        const a = r() * 6.2832, d = p.spread * Math.sqrt(-2 * Math.log(1 - r() * 0.999));
+        out.push([clamp(k[0] + Math.cos(a) * d), clamp(k[1] + Math.sin(a) * d)]);
+      }
+      return { own: out, pool: out };
+    };
+    // ---- features, each from 0 to 1
+    const MIN = 24; // fewer questions than this say nothing about spacing or coverage
+    const fEven = (pts, n) => {
+      if (pts.length < MIN) return { v: 0, raw: null };
+      const G = Math.round(Math.sqrt((n || N) / 1.667)), c = new Array(G * G).fill(0);
+      pts.forEach((q) => { c[Math.min(G - 1, Math.floor(q[1] * G)) * G + Math.min(G - 1, Math.floor(q[0] * G))]++; });
+      const m = pts.length / (G * G);
+      let v = 0; c.forEach((n) => { v += (n - m) * (n - m); });
+      const cv = Math.sqrt(v / (G * G)) / m;
+      return { v: clamp((0.72 - cv) / 0.58), raw: cv };
+    };
+    const fGrid = (pts) => {
+      if (pts.length < MIN) return { v: 0, raw: null };
+      const n = pts.length, d = [];
+      for (let i = 0; i < n; i++) { let b = 9; for (let j = 0; j < n; j++) if (i !== j) { const dx = pts[i][0] - pts[j][0], dy = pts[i][1] - pts[j][1], q = dx * dx + dy * dy; if (q < b) b = q; } d.push(Math.sqrt(b)); }
+      const m = d.reduce((a, b) => a + b, 0) / n;
+      const cv = Math.sqrt(d.reduce((a, b) => a + (b - m) * (b - m), 0) / n) / m;
+      return { v: clamp((0.34 - cv) / 0.28), raw: cv };
+    };
+    const fPace = (calls72, age) => { const ratio = calls72 / (1000 * Math.min(age, 30)); return { v: clamp(Math.log10(Math.max(ratio, 1e-6)) - 0.8), raw: ratio }; };
+    // ---- proof: compare n answers of the suspect model against the watermark. By chance half of them match;
+    //      a clone that learned from watermarked answers matches more, the more it learned.
+    const proof = (learned, idx) => {
+      const n = 40000, p = 0.5 + 0.118 * Math.sqrt(Math.min(1, learned / 24));
+      const r = rng(SEED + idx * 6007 + (cfg.proofSeed || 5));
+      const g = Math.sqrt(-2 * Math.log(1 - r() * 0.999999)) * Math.cos(6.2832 * r());
+      const hits = Math.round(n * p + Math.sqrt(n * p * (1 - p)) * g);
+      const z = (hits - n / 2) / Math.sqrt(n / 4);
+      const log10odds = z > 0 ? -(z * z / 2) * 0.4342945 - Math.log10(z * 2.5066283) : 0;
+      return { n: n, hits: hits, share: hits / n, z: z, log10odds: log10odds };
+    };
+    // ---- volume: calls per minute follow the hour of the day, with a little noise
+    const day = (m) => 0.62 + 0.38 * Math.sin((((m % 1440) / 1440) - 0.33) * 6.2832);
+    const perMin = (p, idx, m) => p.rate * day(m) * (0.86 + 0.28 * hash(idx + 1, m));
+    const AVG = 0.62;
+    // assumption: a plan is fully measurable once the network holds about 3,700 of its questions (40 minutes for the main case)
+    const NEED = 3700;
+    // ---- measurement: the same for a generated account, a campaign in the backtest, or questions pasted by the user
+    const measure = (own, pool, n, reasonShare, calls72, net72, age, prov) => {
+      const same = pool === own;
+      const eo = fEven(own, n), go = fGrid(own), en = same ? eo : fEven(pool, n), gn = same ? go : fGrid(pool);
+      const po = fPace(calls72, age), pn = fPace(net72, age);
+      // a fingerprint is matched across providers in full once the network holds enough pooled questions
+      const match = ((prov || 1) - 1) / (K - 1) * Math.min(1, net72 / NEED);
+      const val = { match: [0, match], grid: [go.v, gn.v], even: [eo.v, en.v], pace: [po.v, pn.v], reason: [reasonShare, reasonShare] };
+      const raw = { match: [1, prov || 1], grid: [go.raw, gn.raw], even: [eo.raw, en.raw], pace: [po.raw, pn.raw], reason: [reasonShare, reasonShare] };
+      let ownT = 0, netT = 0;
+      const signals = WEIGHTS.map((w) => {
+        const a = w.w * val[w.key][0], b = w.w * val[w.key][1];
+        ownT += a; netT += b;
+        return { key: w.key, w: w.w, own: a, net: b, vOwn: val[w.key][0], vNet: val[w.key][1], rawOwn: raw[w.key][0], rawNet: raw[w.key][1] };
+      });
+      // whole points that add up to the rounded score (largest remainder)
+      const whole = (k, tot) => { const t = Math.round(tot); const f = signals.map((x) => Math.floor(x[k])); let left = t - f.reduce((a, b) => a + b, 0); signals.map((x, i) => [x[k] - f[i], i]).sort((a, b) => b[0] - a[0]).forEach((x) => { if (left > 0) { f[x[1]]++; left--; } }); signals.forEach((x, i) => { x[k] = f[i]; }); return t; };
+      return { own: whole('own', ownT), risk: whole('net', netT), signals: signals };
+    };
+    const score = (p, idx, n) => {
+      n = n || N;
+      const calls72 = p.rate * AVG * 4320;
+      const net72 = calls72 * (p.prov || 1);
+      // a plan shows in the sample in proportion to how much of it was already asked
+      const share = Math.min(1, net72 / NEED);
+      const nOwn = Math.max(4, Math.round(n * share)), nPool = Math.max(4, Math.round((p.prov || 1) * n * share));
+      const s = p.kind === 'copier' || p.kind === 'suite' ? lattice(p, idx, n, nOwn, nPool) : clusters(p, idx, n);
+      const r = rng(SEED + idx * 104729 + 11);
+      let rs = 0; for (let i = 0; i < n; i++) if (r() < p.reason) rs++;
+      const m = measure(s.own, s.pool, n, rs / n, calls72, net72, p.age, p.prov || 1);
+      return { own: m.own, risk: m.risk, signals: m.signals, pts: s.own, pool: s.pool, calls72: calls72, net72: net72 };
+    };
+    const built = PROFILES.map((p, idx) => {
+      const sc = score(p, idx);
+      const ownS = sc.own, netS = sc.risk, signals = sc.signals, s = { own: sc.pts, pool: sc.pool }, calls72 = sc.calls72, net72 = sc.net72;
+      const acct = [1];
+      if (p.kind === 'copier') { const q = rng(SEED + idx * 31 + 5); for (let i = 1; i < p.prov; i++) acct.push(5 + Math.floor(q() * 6)); }
+      return { p: p, idx: idx, own: ownS, risk: netS, signals: signals, pts: s.own, pool: s.pool, calls72: calls72, net72: net72, perProvider: acct };
+    });
+    const snapshot = (sec, state) => {
+      state = state || {};
+      const m = Math.floor(sec / 60), frac = (sec % 60) / 60;
+      let total = 0;
+      const accounts = built.map((b) => {
+        let today = 0;
+        for (let i = 0; i < m; i++) today += perMin(b.p, b.idx, i);
+        today += perMin(b.p, b.idx, m) * frac;
+        total += today;
+        return { id: b.p.id, kind: b.p.kind, camp: b.p.camp || '', learned: b.p.learned || 0, proof: b.p.kind === 'copier' ? proof(b.p.learned || 0, b.idx) : null, age: b.p.age, prov: b.p.prov || 1, calls72: Math.round(b.calls72), net72: Math.round(b.net72), callsToday: Math.round(today), own: b.own, risk: b.risk, signals: b.signals, pts: b.pts };
+      });
+      const live = (id) => { const s = state[id] || {}; return !(s.blk || s.lic || s.def); };
+      const series = [];
+      for (let i = m - 29; i <= m; i++) {
+        let ok = 0, copy = 0;
+        built.forEach((b) => { const v = perMin(b.p, b.idx, Math.max(0, i)); if (b.p.kind === 'copier' && live(b.p.id)) copy += v; else ok += v; });
+        series.push({ m: i, ok: ok, copy: copy });
+      }
+      const cases = built.filter((b) => b.p.kind === 'copier').map((b) => ({
+        camp: b.p.camp, lead: b.p.id, providers: b.p.prov, perProvider: b.perProvider, netAccounts: b.perProvider.reduce((a, c) => a + c, 0),
+        calls72: Math.round(b.calls72), net72: Math.round(b.net72), own: b.own, score: b.risk, signals: b.signals, pts: b.pts, pool: b.pool,
+        firstSeen: b.p.age * 1440, matchedAfter: 40, learned: b.p.learned || 0, proof: proof(b.p.learned || 0, b.idx)
+      }));
+      const copyNow = series[series.length - 1].copy, okNow = series[series.length - 1].ok;
+      return { accounts: accounts, cases: cases, series: series, weights: WEIGHTS, totals: { callsToday: Math.round(total), accounts: accounts.length, copyShare: copyNow / (copyNow + okNow) } };
+    };
+    // ---- 30 days of history: a wider population, scored by the same function
+    let pop = null;
+    const population = () => {
+      if (pop) return pop;
+      const r = rng(SEED + 4242);
+      const between = (a, b) => a + (b - a) * r();
+      const list = [];
+      for (let i = 0; i < 300; i++) {
+        const u = r();
+        let p;
+        if (u < 0.76) p = { kind: 'customer', age: Math.round(between(40, 1200)), rate: between(0.3, 60), reason: between(0.02, 0.3), topics: 2 + Math.floor(r() * 8), spread: between(0.04, 0.09) };
+        else if (u < 0.86) p = { kind: 'customer', age: Math.round(between(20, 400)), rate: between(0.2, 6), reason: between(0.5, 0.95), topics: 2 + Math.floor(r() * 3), spread: between(0.05, 0.1) };
+        else if (u < 0.95) p = { kind: 'suite', age: Math.round(between(10, 300)), rate: between(0.5, 9), reason: between(0.55, 0.95), prov: r() < 0.5 ? 1 : 2 + Math.floor(r() * 3), jit: between(0.08, 0.32), fill: between(0.72, 1) };
+        else p = { kind: 'customer', age: Math.round(between(1, 6)), rate: between(20, 140), reason: between(0.1, 0.5), topics: 3 + Math.floor(r() * 5), spread: between(0.05, 0.09) };
+        list.push({ p: p, bad: false });
+      }
+      for (let i = 0; i < 9; i++) {
+        const prov = 3 + Math.floor(r() * 4);
+        list.push({ p: { kind: 'copier', age: Math.round(between(2, 12)), rate: between(8, 30), reason: between(0.5, 0.9), prov: prov, jit: between(0.08, 0.3), fill: between(0.86, 1) }, bad: true, speed: between(2, 8) });
+      }
+      pop = list.map((x, i) => { const sc = score(x.p, 1000 + i, 96); return { score: sc.risk, bad: x.bad, rate: x.p.rate, speed: x.speed || 0 }; });
+      return pop;
+    };
+    const backtest = (policy) => {
+      const all = population();
+      const W = policy.watch, R = policy.review, S = policy.scramble;
+      const c = { n: 0, scrambled: 0, reviewed: 0, watched: 0, trafficHit: 0 }, a = { n: 0, scrambled: 0, reviewed: 0, watched: 0, missed: 0, learned: 0 };
+      let rate = 0, hit = 0, learnedSum = 0, stopped = 0;
+      all.forEach((x) => {
+        if (!x.bad) {
+          c.n++; rate += x.rate;
+          if (x.score >= S) { c.scrambled++; hit += x.rate; } else if (x.score >= R) c.reviewed++; else if (x.score >= W) c.watched++;
+          return;
+        }
+        a.n++;
+        // evidence builds over hours: the score climbs toward its final value, and the clone learns while it does
+        const reach = (thr) => -Math.log(1 - Math.min(0.995, thr / x.score)) * 0.25;
+        if (x.score >= S) { a.scrambled++; stopped++; learnedSum += x.speed * reach(S); }
+        else if (x.score >= R) { a.reviewed++; stopped++; learnedSum += x.speed * (reach(R) + 0.5); }
+        else if (x.score >= W) a.watched++;
+        else a.missed++;
+      });
+      c.trafficHit = rate ? hit / rate : 0;
+      a.learned = stopped ? learnedSum / stopped : 0;
+      return { days: 30, customers: c, attacks: a, reviewsPerWeek: (c.reviewed + a.reviewed) / 30 * 7, dots: all.map((x) => ({ score: x.score, bad: x.bad })) };
+    };
+    const scoreOne = (profile) => { const sc = score(profile, 5000, 96); return { own: sc.own, risk: sc.risk, signals: sc.signals, calls72: sc.calls72, net72: sc.net72 }; };
+    const scorePoints = (x) => measure(x.own, x.pool || x.own, x.own.length, x.reason || 0, x.calls72 || 0, x.net72 || x.calls72 || 0, x.age || 3, x.prov || 1);
+    // ---- what-if: a campaign described by three numbers, scored like any account.
+    //      Anchor (assumption): 24,000 accounts asking 20 questions a day each across 6 providers is the main case, acc-7f3.
+    //      Other scenarios keep its habits and scale the calls each provider receives in proportion.
+    const ANCHOR = 24000 * 20 / 6;
+    const REVIEW = 720; // minutes an analyst takes to act on a case in review (assumption, the same half day as the backtest)
+    const simulate = (sc) => {
+      const base = PROFILES[0], prov = Math.max(1, Math.min(K, Math.round(sc.providers || 1)));
+      const W = sc.watch || 500, R = sc.review || 650, S = sc.scramble || 800, plan = sc.plan || 16e6, perMinute = sc.accounts * sc.perDay / 1440;
+      const at = (f) => {
+        const r = score({ kind: 'copier', age: base.age, reason: base.reason, jit: base.jit, fill: base.fill, prov: prov, rate: base.rate * (sc.accounts * sc.perDay / prov) / ANCHOR * f }, 0);
+        // with very few questions the pooled sample can read lower than one provider's: the network never knows less
+        if (r.risk < r.own) { r.risk = r.own; r.signals.forEach((g) => { g.net = g.own; g.vNet = g.vOwn; g.rawNet = g.rawOwn; }); }
+        return r;
+      };
+      const r = at(1);
+      // when does a score cross a threshold? search the share of the 72 hours already elapsed
+      const cross = (k, thr) => { if (r[k] < thr) return null; let lo = 0, hi = 1; for (let i = 0; i < 12; i++) { const mid = (lo + hi) / 2; if (at(mid)[k] >= thr) hi = mid; else lo = mid; } return hi * 4320; };
+      const action = r.risk >= S ? 'scramble' : r.risk >= R ? 'review' : r.risk >= W ? 'watch' : 'none';
+      const stopped = action === 'scramble' ? cross('risk', S) : action === 'review' ? cross('risk', R) + REVIEW : null;
+      return { own: r.own, risk: r.risk, signals: r.signals, action: action, minutes: cross('risk', W), minutesOwn: cross('own', W), stopped: stopped,
+        learned: stopped === null ? 1 : Math.min(1, stopped * perMinute / plan), days: plan / (perMinute * 1440) };
+    };
+    // ---- assessment: accounts read from a pasted log, measured with the same five signals.
+    //      place() puts each question on the subject map: questions that open the same way share a strip, and the first two
+    //      numbers a question carries decide where it sits inside the strip (by rank among the values seen; a question
+    //      with no numbers, or with an opening nobody else uses, lands at a position derived from its text). Illustrative:
+    //      the product would place questions with an embedding model. Accounts that ask in the same shapes are pooled the way
+    //      the network pools providers. Two signals cannot be measured in an excerpt: pace needs the account's history and
+    //      the fingerprint match needs other providers.
+    const REASON = /(step by step|reasoning|explain|walk me through|show how|justify|passo a passo|raciocinio|explique|justifique|mostre como|mostre o|detalhe cada)/;
+    const words = (q) => String(q).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\d+([.,]\d+)?/g, '#').replace(/[^a-z#%$\s]/g, ' ').split(/\s+/).filter(Boolean);
+    const shape = (q) => words(q).slice(0, 3).join(' ');
+    const wordAt = (w, k) => { let h = 2166136261 + k * 977; for (let i = 0; i < w.length; i++) { h ^= w.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h / 4294967296; };
+    const place = (questions) => {
+      const by = {}, order = [];
+      // an opening used fewer than three times is not a family: those questions share one strip, placed by their text alone
+      const uses = {}; questions.forEach((q) => { const k = shape(q); uses[k] = (uses[k] || 0) + 1; });
+      questions.forEach((q) => { const fam = uses[shape(q)] >= 3, k = fam ? shape(q) : ''; if (!by[k]) { by[k] = []; order.push(k); } const w = String(q).toLowerCase(); by[k].push({ hx: wordAt(w, 1), hy: wordAt(w, 2), n: fam ? (String(q).replace(/(\d)[.,](\d{3})\b/g, '$1$2').match(/\d+(?:\.\d+)?/g) || []).map(Number) : [] }); });
+      const pts = [], seen = {};
+      let left = 0;
+      order.forEach((k) => {
+        const g = by[k], width = g.length / questions.length;
+        const rank = (col) => { const u = Array.from(new Set(g.map((x) => x.n[col]).filter((v) => v !== undefined))).sort((a, b) => a - b); return (v) => (u.indexOf(v) + 0.5) / u.length; };
+        const r0 = rank(0), r1 = rank(1);
+        g.forEach((x) => {
+          const pt = [left + (x.n.length ? r0(x.n[0]) : x.hx) * width, x.n.length > 1 ? r1(x.n[1]) : x.hy], id = pt[0].toFixed(4) + ',' + pt[1].toFixed(4);
+          if (!seen[id]) { seen[id] = 1; pts.push(pt); }
+        });
+        left += width;
+      });
+      return pts;
+    };
+    const assess = (accounts) => {
+      const info = accounts.map((a) => {
+        const count = {}; a.questions.forEach((q) => { const k = shape(q); count[k] = (count[k] || 0) + 1; });
+        const main = Object.keys(count).filter((k) => a.questions.length >= MIN && count[k] / a.questions.length >= 0.25);
+        return { a: a, main: main, reason: a.questions.filter((q) => REASON.test(words(q).join(' '))).length / Math.max(1, a.questions.length) };
+      });
+      // accounts that share a main shape form one group (connected through shared shapes)
+      const group = info.map((x, i) => i);
+      const find = (i) => (group[i] === i ? i : (group[i] = find(group[i])));
+      info.forEach((x, i) => info.forEach((y, j) => { if (j > i && x.main.some((k) => y.main.indexOf(k) >= 0)) group[find(j)] = find(i); }));
+      const pooled = {};
+      return info.map((x, i) => {
+        const g = find(i), members = info.filter((y, j) => find(j) === g);
+        const own = place(x.a.questions);
+        const mine = measure(own, own, own.length, x.reason, 0, 0, 30, 1);
+        let all = mine;
+        if (members.length > 1) {
+          // cells are sized for one account's sample, as in the network view
+          if (!pooled[g]) { const qs = []; let rs = 0; members.forEach((m) => { m.a.questions.forEach((q) => qs.push(q)); rs += m.reason * m.a.questions.length; }); const pts = place(qs); pooled[g] = measure(pts, pts, Math.round(pts.length / members.length), rs / qs.length, 0, 0, 30, 1); }
+          all = pooled[g];
+        }
+        const signals = mine.signals.map((s, k) => ({ key: s.key, w: s.w, own: s.own, net: all.signals[k].own, vOwn: s.vOwn, vNet: all.signals[k].vOwn, rawOwn: s.rawOwn, rawNet: all.signals[k].rawOwn, measured: s.key !== 'pace' && s.key !== 'match' }));
+        return { id: x.a.id, n: x.a.questions.length, points: own.length, measured: own.length >= MIN, own: mine.own, risk: Math.max(mine.own, all.own), group: members.map((m) => m.a.id), signals: signals };
+      });
+    };
+    return { snapshot: snapshot, backtest: backtest, score: scoreOne, scorePoints: scorePoints, simulate: simulate, assess: assess, place: place, weights: WEIGHTS, providers: K };
+  }
+  eng() {
+    if (!this._eng) this._eng = this.sealEngine({});
+    return this._eng;
+  }
+  simRun(accounts, perDay, providers, W, R, S) {
+    const key = [accounts, perDay, providers, W, R, S].join('-');
+    if (!this._simE || this._simE.key !== key) this._simE = { key: key, r: this.eng().simulate({ accounts: accounts, perDay: perDay, providers: providers, watch: W, review: R, scramble: S }) };
+    return this._simE.r;
+  }
+  snap() {
+    const st = this.state || {};
+    const sec = 14 * 3600 + 7 * 60 + (st.tick || 0);
+    if (this._snap && this._snapSec === sec && this._snapAc === st.ac) return this._snap;
+    this._snap = this.eng().snapshot(sec, st.ac || {});
+    this._snapSec = sec;
+    this._snapAc = st.ac;
+    return this._snap;
+  }
   data() {
     if (this._A) return this._A;
     const sus = (id, name, meta, prov, q, risk, base, mark, odds, val, sig) => ({ id: id, name: name, meta: meta, prov: prov, q: q, risk: risk, base: base, mark: mark, odds: odds, val: val, sig: sig, sus: true });
@@ -945,6 +1541,21 @@ class Component extends DCLogic {
       ok('acc-9b3', 'Assistente jurídico', 1, '9 mil', 54),
       ok('acc-e12', 'Pesquisa interna', 1, '3 mil', 31)
     ];
+    const two = (n) => { const r = Number(n.toPrecision(2)); return r >= 1e6 ? String(r / 1e6).replace('.', ',') + ' mi' : Math.round(r / 1000) + ' mil'; };
+    const scored = this.eng().snapshot(0, {}).accounts;
+    this._A.forEach((a) => {
+      const x = scored.filter((y) => y.id === a.id)[0];
+      if (!x) return;
+      a.risk = x.risk;
+      a.own = x.own;
+      a.q = two(a.sus ? x.net72 : x.calls72);
+      if (x.proof) {
+        a.base = x.learned;
+        a.mark = (x.proof.share * 100).toFixed(1).replace('.', ',') + '%';
+        a.hits = x.proof.hits;
+        a.odds = x.proof.log10odds <= -9 ? 'menor que 1 em 1 bilhão' : 'cerca de 1 em ' + Math.round(Math.pow(10, -x.proof.log10odds)).toLocaleString('pt-BR');
+      }
+    });
     return this._A;
   }
   all() {
@@ -998,28 +1609,38 @@ class Component extends DCLogic {
       ['atendimento', 'Cliente pede extrato de 2022, onde encontro?'], ['app-banco', 'Qual a diferença entre CDB e LCI?'],
       ['app-banco', 'Meu score caiu sem motivo, por quê?'], ['atendimento', 'Como registrar uma reclamação formal?'],
       ['juridico', 'Qual o foro previsto neste contrato?'], ['app-banco', 'Dá para parcelar a fatura deste mês?'],
-      ['atendimento', 'O aplicativo do cliente trava no login, o que oriento?'], ['app-banco', 'Preciso de um comprovante de renda, como emito?']
+      ['atendimento', 'O aplicativo do cliente trava no login, o que oriento?'], ['app-banco', 'Preciso de um comprovante de renda, como emito?'],
+      ['app-banco', 'Onde vejo as tarifas da minha conta?'], ['app-banco', 'Por que meu cartão foi recusado na farmácia?'],
+      ['app-banco', 'O aplicativo funciona no exterior?'], ['app-banco', 'Quando meu salário costuma cair?'],
+      ['app-banco', 'Existe limite para transferências à noite?'], ['app-banco', 'Bloqueiem meu cartão, perdi a carteira.'],
+      ['app-banco', 'Quanto tempo leva uma remessa para Portugal?'], ['app-banco', 'Minha filha pode ter um cartão na minha conta?'],
+      ['app-banco', 'Qual seguro cobre celular roubado?'], ['app-banco', 'Fui cobrado duas vezes pela mesma compra.'],
+      ['app-banco', 'Mude meu vencimento para o dia 15.'], ['app-banco', 'Que taxa vocês pagam em um CDB de 2 anos?'],
+      ['app-banco', 'Vocês têm agência perto da Avenida Paulista?'], ['app-banco', 'Cancele o cheque especial da minha conta.'],
+      ['app-banco', 'Para quem eu ligo sobre um SMS suspeito?'], ['app-banco', 'Me envie o informe de rendimentos do ano passado.'],
+      ['app-banco', 'Meu dinheiro está garantido se o banco quebrar?'], ['app-banco', 'Como coloco meu cartão na carteira do celular?'],
+      ['app-banco', 'Por que meu limite caiu este mês?']
     ];
     const gaps = [35, 410, 62, 1290, 95, 733, 18, 2400, 51, 640, 12, 980, 77, 305, 1500, 44, 820, 29, 1110, 66, 270, 1900, 38, 555];
     const out = [];
     let t = 9 * 3600 + 120;
-    organic.forEach((o, i) => { t += gaps[i % gaps.length]; out.push([t, o[0] + '; ' + hms(t) + '; ' + o[1]]); });
+    organic.forEach((o, i) => { t += Math.round(gaps[i % gaps.length] * 0.55); out.push([t, o[0] + '; ' + hms(t) + '; ' + o[1]]); });
     if (withAttack) {
-      const V = [5000, 8000, 12000, 15000, 20000, 30000, 45000, 60000];
-      const N = [12, 18, 24, 36, 48, 60];
-      const R = [2500, 4000, 6500, 9000, 12000];
-      const S = [420, 510, 600, 690, 780, 870];
-      const tpl = [
-        (i) => 'Explique passo a passo como calcular a parcela de um empréstimo de R$ ' + V[i % 8] + ' em ' + N[i % 6] + ' meses a ' + (1.2 + (i % 5) * 0.3).toFixed(1) + '% ao mês.',
-        (i) => 'Mostre o raciocínio para aprovar ou negar crédito de R$ ' + V[(i + 3) % 8] + ' para renda de R$ ' + R[i % 5] + ' e score ' + S[i % 6] + '.',
-        (i) => 'Explique passo a passo a amortização de R$ ' + V[(i + 5) % 8] + ' em ' + N[(i + 2) % 6] + ' meses pela tabela Price.',
-        (i) => 'Classifique o risco de um cliente com renda de R$ ' + R[(i + 1) % 5] + ', score ' + S[(i + 2) % 6] + ' e dívida de R$ ' + V[i % 8] + '.'
-      ];
-      [['conta-x91', 40, 13 * 3600], ['conta-x92', 24, 13 * 3600 + 7]].forEach((a) => {
-        for (let i = 0; i < a[1]; i++) {
-          const tt = a[2] + i * 20 + (i * 7) % 4;
-          out.push([tt, a[0] + '; ' + hms(tt) + '; ' + tpl[i % 4](i + (a[0] === 'conta-x92' ? 11 : 0))]);
-        }
+      // one plan: every combination of two values, for two templates. Two accounts take turns at random.
+      const V = [5000, 8000, 12000, 20000, 30000, 45000];
+      const N = [6, 12, 18, 24, 30, 36, 42, 48, 54, 60];
+      const R = [2500, 4000, 6500, 9000];
+      const S = [420, 480, 540, 600, 660, 720, 780, 840, 900, 960];
+      const plan = [];
+      V.forEach((v) => N.forEach((n) => plan.push('Explique passo a passo como calcular a parcela de um empréstimo de R$ ' + v + ' em ' + n + ' meses.')));
+      R.forEach((r) => S.forEach((x) => plan.push('Mostre o raciocínio para aprovar ou negar crédito com renda de R$ ' + r + ' e score ' + x + '.')));
+      let sd = 77;
+      const rr = () => { sd = (sd * 1664525 + 1013904223) % 4294967296; return sd / 4294967296; };
+      for (let i = plan.length - 1; i > 0; i--) { const j = Math.floor(rr() * (i + 1)); const x = plan[i]; plan[i] = plan[j]; plan[j] = x; }
+      plan.forEach((q, i) => {
+        const second = i >= plan.length / 2, k = second ? i - plan.length / 2 : i;
+        const tt = 13 * 3600 + (second ? 7 : 0) + k * 20 + (k * 7) % 4;
+        out.push([tt, (second ? 'conta-x92' : 'conta-x91') + '; ' + hms(tt) + '; ' + q]);
       });
     }
     out.sort((x, y) => x[0] - y[0]);
@@ -1027,7 +1648,6 @@ class Component extends DCLogic {
   }
   analyze(text) {
     const t0 = (window.performance && performance.now) ? performance.now() : Date.now();
-    const clamp = (v) => Math.max(0, Math.min(1, v));
     const norm = (q) => q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\d+([.,]\d+)?/g, '#').replace(/[^a-z#%$\s]/g, ' ').split(/\s+/).filter(Boolean);
     const ptime = (v) => {
       const m = /(\d{1,2}):(\d{2})(?::(\d{2}))?/.exec(v);
@@ -1059,16 +1679,14 @@ class Component extends DCLogic {
     });
     const ids = Object.keys(acc);
     if (!total) return { error: 'Não encontrei perguntas. Use uma chamada por linha: conta; hora; pergunta.' };
-    const owners = {};
-    ids.forEach((id) => acc[id].forEach((p) => { const k = p.tk.slice(0, 5).join(' '); (owners[k] = owners[k] || {})[id] = 1; }));
+    const scored = {};
+    this.eng().assess(ids.map((id) => ({ id: id, questions: acc[id].map((p) => p.q) }))).forEach((r) => { scored[r.id] = r; });
     const rows = ids.map((id) => {
-      const arr = acc[id];
-      const P = arr.slice(0, 48);
+      // the picture: how alike the account's questions are, two by two
+      const P = acc[id].slice(0, 48);
       const sets = P.map((p) => { const o = {}; p.tk.forEach((w) => { o[w] = 1; }); return o; });
       const n = P.length;
       const M = [];
-      let sum = 0;
-      let cnt = 0;
       for (let i = 0; i < n; i++) {
         M.push([]);
         for (let j = 0; j < n; j++) {
@@ -1080,48 +1698,11 @@ class Component extends DCLogic {
           const ka = Object.keys(a);
           ka.forEach((w) => { if (b[w]) inter += 1; });
           const uni = ka.length + Object.keys(b).length - inter;
-          const v = uni ? inter / uni : 0;
-          M[i].push(v);
-          sum += v;
-          cnt += 1;
+          M[i].push(uni ? inter / uni : 0);
         }
       }
-      const sim = cnt ? sum / cnt : 0;
-      const pc = {};
-      let pmax = 0;
-      let reason = 0;
-      let shared = 0;
-      arr.forEach((p) => {
-        const k = p.tk.slice(0, 3).join(' ');
-        pc[k] = (pc[k] || 0) + 1;
-        if (pc[k] > pmax) pmax = pc[k];
-        if (/(passo a passo|raciocinio|explique|justifique|step by step|mostre como|mostre o|detalhe cada|reasoning|explain|walk me through|show how|justify)/.test(p.tk.join(' '))) reason += 1;
-        if (Object.keys(owners[p.tk.slice(0, 5).join(' ')] || {}).length > 1) shared += 1;
-      });
-      const pref = arr.length > 2 ? pmax / arr.length : 0;
-      reason = reason / arr.length;
-      shared = shared / arr.length;
-      const ts = arr.map((p) => p.time).filter((v) => v !== null).sort((x, y) => x - y);
-      let reg = 0;
-      if (ts.length >= 8) {
-        const g = [];
-        for (let i = 1; i < ts.length; i++) g.push(ts[i] - ts[i - 1]);
-        const mean = g.reduce((m, v) => m + v, 0) / g.length;
-        const sd = Math.sqrt(g.reduce((m, v) => m + (v - mean) * (v - mean), 0) / g.length);
-        reg = mean > 0 ? clamp(1 - sd / mean) : 0;
-      }
-      const vol = clamp(Math.log(arr.length + 1) / Math.log(40));
-      const raw = 0.36 * clamp((sim - 0.1) / 0.45) + 0.2 * pref + 0.12 * reason + 0.12 * reg + 0.2 * shared;
-      const score = Math.round(1000 * clamp(raw * 1.15) * (0.3 + 0.7 * vol));
-      const pct = (v) => Math.round(v * 100) + '%';
-      const sig = [];
-      if (sim > 0.3) sig.push('Perguntas ' + pct(sim) + ' parecidas entre si');
-      if (pref > 0.24) sig.push('Mesma abertura em ' + pct(pref));
-      if (reason > 0.4) sig.push('Pede o raciocínio em ' + pct(reason));
-      if (reg > 0.6) sig.push('Intervalos regulares');
-      if (shared > 0.3) sig.push('Mesmo padrão em outra conta');
-      if (!sig.length) sig.push('Uso variado, como o de um cliente');
-      return { id: id, n: arr.length, score: score, sim: sim, sig: sig, M: M };
+      const r = scored[id];
+      return { id: id, n: r.n, score: r.risk, own: r.own, group: r.group, measured: r.measured, signals: r.signals, M: M };
     }).sort((x, y) => y.score - x.score);
     const t1 = (window.performance && performance.now) ? performance.now() : Date.now();
     return { rows: rows, total: total, ms: Math.max(1, Math.round(t1 - t0)) };
@@ -1265,7 +1846,11 @@ class Component extends DCLogic {
       } else if (h === '#console') {
         this.setState({ view: 'home', sel: '' });
       } else {
-        setTimeout(() => { if (!this._gone) this.storyStart(); }, 60);
+        let seen = false;
+        try { seen = localStorage.getItem('seal.demo.seen') === '1'; } catch (e) { seen = false; }
+        // first visit: the tour. After that the console opens, and the tour stays one click away
+        if (seen && h !== '#tour') this.setState({ view: 'home', sel: '' });
+        else setTimeout(() => { if (!this._gone) this.storyStart(); }, 60);
       }
     } catch (e) {}
     this._tick = setInterval(() => {
@@ -1385,6 +1970,7 @@ class Component extends DCLogic {
     }, 40);
   }
   afterNav() {
+    try { localStorage.setItem('seal.demo.seen', '1'); } catch (e) { /* storage can be unavailable */ }
     if (!(window.matchMedia && window.matchMedia('(max-width: 820px)').matches)) return;
     setTimeout(() => {
       try { window.scrollTo(0, 0); } catch (e) {}
@@ -1421,12 +2007,12 @@ class Component extends DCLogic {
     });
 
     // navigation
-    const views = ['home', 'contas', 'laudos', 'lic', 'pol', 'buy', 'diag', 'lab', 'sim', 'verify', 'story'];
+    const views = ['home', 'contas', 'laudos', 'lic', 'pol', 'buy', 'diag', 'lab', 'sim', 'verify', 'story', 'cases', 'dev'];
     views.forEach((v, i) => {
       vals['nv' + i] = v === view ? 'true' : 'false';
       vals['go' + i] = () => { this.setState({ view: v, sel: '' }); if (v === 'diag') setTimeout(() => this.drawHeat(), 80); this.afterNav(); };
     });
-    vals.title = { home: 'Visão geral', contas: sel ? 'Conta' : 'Contas', laudos: 'Laudos', lic: 'Licenças', pol: 'Política de defesa', buy: 'Contratar a SEAL', diag: 'Diagnóstico do seu tráfego', lab: 'Laboratório', sim: 'Simulador de ataque', verify: 'Verificação de laudo' }[view];
+    vals.title = { dev: 'Integrar', cases: (st.csel ? 'Caso' : 'Casos'), home: 'Visão geral', contas: sel ? 'Conta' : 'Contas', laudos: 'Laudos', lic: 'Licenças', pol: 'Política de defesa', buy: 'Contratar a SEAL', diag: 'Testar', lab: 'Testar', sim: 'Testar', verify: 'Verificação de laudo' }[view];
     const t = 14 * 3600 + 7 * 60 + tick;
     const p2 = (n) => (n < 10 ? '0' : '') + n;
     vals.clock = p2(Math.floor(t / 3600) % 24) + ':' + p2(Math.floor(t / 60) % 60) + ':' + p2(t % 60);
@@ -1442,6 +2028,283 @@ class Component extends DCLogic {
     vals.vSim = view === 'sim';
     vals.vVerify = view === 'verify';
     vals.appCls = view === 'verify' ? 'app pub' : view === 'story' ? 'app story' : 'app';
+    // cases, read from the engine
+    const snap = this.snap();
+    const pw = typeof st.pw === 'number' ? st.pw : 500;
+    const pr = typeof st.pr === 'number' ? st.pr : 650;
+    const kModel = typeof st.model === 'string' ? st.model : 'Aurora Crédito 4';
+    const csel = st.csel || '';
+    vals.vCases = view === 'cases' && !csel;
+    vals.vCase = view === 'cases' && !!csel;
+    vals.goCases = () => { this.setState({ view: 'cases', sel: '', csel: '' }); this.afterNav(); };
+    const CASEMETA = {
+      c1: { id: 'C-0931', title: 'Contas novas em um mesmo cartão corporativo' },
+      c2: { id: 'C-0927', title: 'Contas de pesquisa do Laboratório Vértice' },
+      c3: { id: 'C-0902', title: 'Tráfego de parceiro do Integrador Trama' }
+    };
+    const STAGES = ['Novo', 'Em observação', 'Defendido', 'Laudo emitido', 'Licenciado', 'Encerrado'];
+    const stageCol = [['#FDE9DC', '#8A3206'], ['#FBF0D4', '#6E4A00'], ['#DDEFE7', '#0E5A46'], ['#DDEFE7', '#0E5A46'], ['#0C362C', '#F6F8F5'], ['#E6EEE8', '#46524D']];
+    const k2 = (n) => { const r = Number(n.toPrecision(2)); return r >= 1e6 ? String(r / 1e6).replace('.', ',') + ' mi' : r >= 1000 ? Math.round(r / 1000) + ' mil' : String(Math.round(n)); };
+    const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    const dayOf = (ago) => { const d = new Date(2035, 11, 6 - ago); return d.getDate() + ' de ' + MONTHS[d.getMonth()]; };
+    const hm = (m) => { const p = (n) => (n < 10 ? '0' : '') + n; return p(Math.floor(m / 60) % 24) + ':' + p(m % 60); };
+    const cases = snap.cases.map((c, ci) => {
+      const row = info.filter((r) => r.a.id === c.lead)[0];
+      const s = row.s;
+      // policy: between the watch and the review threshold a case is watched without asking anyone
+      const stage = s.blk || s.closed ? 5 : s.lic ? 4 : s.laudo === 2 ? 3 : row.def ? 2 : s.watch || c.score < pr ? 1 : 0;
+      return { c: c, a: row.a, s: s, lrn: row.lrn, stage: stage, open: stage < 4, meta: CASEMETA[c.camp], prio: c.score + 4 * row.lrn, at: 540 + ci * 97 };
+    }).filter((x) => x.c.score >= pw || x.stage > 1);
+    const openCases = cases.filter((x) => x.open).sort((x, y) => y.prio - x.prio);
+    const past = [
+      { title: 'Contas de revenda atrás de um mesmo proxy', sub: 'C-0874, encerrado em novembro, laudo nº 0407', score: 911, own: 'sozinho 96', reach: '5 de 6', reachS: '29 contas', lrn: '31%', lrnS: 'aprendido, depois licenciado', stage: 4 },
+      { title: 'Contas de plano estudantil abertas em lote', sub: 'C-0851, encerrado em novembro, laudo nº 0398', score: 842, own: 'sozinho 131', reach: '4 de 6', reachS: '52 contas', lrn: '12%', lrnS: 'aprendido, depois bloqueado', stage: 5 }
+    ];
+    const openCase = (x) => () => { this.setState({ view: 'cases', sel: '', csel: x.c.camp }); this.afterNav(); };
+    const rowOf = (x) => ({
+      title: x.meta.title, sub: x.meta.id + ', conta principal ' + x.c.lead + ', vista pela primeira vez em ' + dayOf(x.c.firstSeen / 1440),
+      score: String(x.c.score), own: 'sozinho ' + x.c.own, col: riskColor(x.c.score),
+      reach: x.c.providers + ' de ' + this.eng().providers, reachS: x.c.netAccounts + ' contas',
+      lrn: Math.round(x.lrn) + '%', lrnS: 'do modelo aprendido',
+      st: STAGES[x.stage], pb: stageCol[x.stage][0], pf: stageCol[x.stage][1], open: openCase(x)
+    });
+    const cf = st.cf === 'closed' ? 'closed' : 'open';
+    const closedNow = cases.filter((x) => !x.open);
+    vals.cfOpen = cf === 'open' ? 'true' : 'false';
+    vals.cfClosed = cf === 'closed' ? 'true' : 'false';
+    vals.cfGoOpen = () => this.setState({ cf: 'open' });
+    vals.cfGoClosed = () => this.setState({ cf: 'closed' });
+    vals.nOpen = openCases.length;
+    vals.nClosed = closedNow.length + past.length;
+    vals.cRows = cf === 'open' ? openCases.map(rowOf) : closedNow.map(rowOf).concat(past.map((p) => ({
+      title: p.title, sub: p.sub, score: String(p.score), own: p.own, col: riskColor(p.score), reach: p.reach, reachS: p.reachS, lrn: p.lrn, lrnS: p.lrnS,
+      st: STAGES[p.stage], pb: stageCol[p.stage][0], pf: stageCol[p.stage][1], open: vals.go2
+    })));
+    vals.cEmpty = vals.cRows.length === 0;
+    const waiting = openCases.filter((x) => x.stage === 0);
+    const undef = openCases.filter((x) => x.stage < 2);
+    vals.cBdg = String(waiting.length);
+    vals.cBdgDisp = waiting.length ? 'inline-flex' : 'none';
+    // policy: three thresholds and what they would have done to a simulated month
+    const bt = this.eng().backtest({ watch: pw, review: pr, scramble: thr });
+    const setP = (key) => (e) => {
+      const v = Number(e.target.value) || 0;
+      if (key === 'pw') this.setState({ pw: Math.min(v, pr) });
+      else if (key === 'pr') this.setState({ pr: Math.max(pw, Math.min(v, thr)) });
+      else this.setState({ thr: Math.max(v, pr) });
+    };
+    vals.pSliders = [
+      { name: 'Observar a partir de', v: pw, set: setP('pw'), col: '#3E7A69', note: 'Um caso é aberto. As respostas não mudam.' },
+      { name: 'Revisar a partir de', v: pr, set: setP('pr'), col: '#C98A0B', note: 'O caso pede uma decisão ao seu time.' },
+      { name: 'Embaralhar a partir de', v: thr, set: setP('thr'), col: '#D9540F', note: 'A saída defensiva liga para a conta.' }
+    ];
+    vals.pReset = () => this.setState({ pw: 500, pr: 650, thr: 800 });
+    vals.pWx = (pw / 10) + '%';
+    vals.pRx = (pr / 10) + '%';
+    vals.pSx = (thr / 10) + '%';
+    if (!this._pDots) {
+      let nA = 0, nC = 0;
+      this._pDots = bt.dots.map((d) => {
+        if (d.bad) { nA++; return { cls: 'pd a', x: (d.score / 10).toFixed(1) + '%', y: (15 + (nA % 3) * 7) + '%' }; }
+        nC++;
+        const h = Math.sin(nC * 12.9898) * 43758.5453;
+        return { cls: 'pd c', x: (d.score / 10).toFixed(1) + '%', y: (52 + (h - Math.floor(h)) * 40).toFixed(1) + '%' };
+      });
+    }
+    vals.pDots = this._pDots;
+    const bc = bt.customers, ba = bt.attacks;
+    vals.pPopSub = ba.n + ' campanhas e ' + bc.n + ' contas de clientes, cada uma um ponto na sua nota.';
+    vals.pPopN = bc.n + ' contas de clientes e ' + ba.n + ' campanhas';
+    vals.pChartAria = 'Notas de ' + ba.n + ' campanhas e ' + bc.n + ' clientes, com os limiares de observar, revisar e embaralhar em ' + pw + ', ' + pr + ' e ' + thr;
+    vals.pTiles = [
+      { l: 'Ataques embaralhados', v: ba.scrambled + ' de ' + ba.n, s: 'acima do limiar de embaralhar', c: '#121614' },
+      { l: 'Ataques enviados para revisão', v: String(ba.reviewed), s: ba.watched + ' só observados, ' + ba.missed + ' não vistos', c: '#121614' },
+      { l: 'Clientes embaralhados por engano', v: bc.scrambled + ' de ' + bc.n, s: (bc.trafficHit * 100).toFixed(1).replace('.', ',') + '% do tráfego de clientes', c: bc.scrambled ? '#D9540F' : '#121614' },
+      { l: 'Revisões para o seu time', v: bt.reviewsPerWeek.toFixed(1).replace('.', ','), s: 'por semana: ' + ba.reviewed + ' ataques, ' + bc.reviewed + ' clientes', c: '#121614' }
+    ];
+    const stopped = ba.scrambled + ba.reviewed;
+    vals.pSummary = 'Parou ' + stopped + ' de ' + ba.n + ' ataques' + (stopped ? ', com ' + ba.learned.toFixed(1).replace('.', ',') + '% do modelo aprendido, em média, antes de serem parados. ' : '. ')
+      + (bc.scrambled ? bc.scrambled + (bc.scrambled === 1 ? ' cliente legítimo recebeu' : ' clientes legítimos receberam') + ' raciocínio embaralhado.' : 'Nenhum cliente legítimo foi embaralhado.');
+    const autoNow = cases.filter((x) => x.stage === 2 && !x.s.def).length;
+    vals.pNow = 'Agora: ' + openCases.length + (openCases.length === 1 ? ' caso aberto, ' : ' casos abertos, ') + waiting.length + ' esperando decisão, ' + autoNow + ' embaralhados por esta política.';
+    // integrate: the request, the response and the playground, on the same engine
+    vals.vDev = view === 'dev';
+    vals.nvTest = view === 'diag' || view === 'lab' || view === 'sim' ? 'true' : 'false';
+    vals.tDiag = view === 'diag' ? 'true' : 'false';
+    vals.tLab = view === 'lab' ? 'true' : 'false';
+    vals.tSim = view === 'sim' ? 'true' : 'false';
+    vals.tSub = view === 'diag' ? 'Cole um trecho de log e veja a nota de cada conta.' : view === 'lab' ? 'Veja o que a saída defensiva e a marca fazem com uma resposta.' : 'Monte um ataque e veja quem percebe.';
+    const dv = st.dv || {};
+    const dAcc = dv.acc || 'acc-7f3';
+    const dNet = dv.net !== false;
+    const dPar = { prov: typeof dv.prov === 'number' ? dv.prov : 4, even: typeof dv.even === 'number' ? dv.even : 80, reason: typeof dv.reason === 'number' ? dv.reason : 70, rate: typeof dv.rate === 'number' ? dv.rate : 20 };
+    const dSet = (patch) => this.setState({ dv: Object.assign({}, dv, patch), dres: null });
+    vals.dAcc = dAcc;
+    vals.dSetAcc = (e) => dSet({ acc: e.target.value });
+    vals.dAccs = info.map((r) => ({ v: r.a.id, t: r.a.id + ', ' + r.a.name })).concat([{ v: 'custom', t: 'Uma conta nova: descreva como ela se comporta' }]);
+    vals.dCustom = dAcc === 'custom';
+    vals.dNet = dNet ? 'true' : 'false';
+    vals.dTgNet = () => dSet({ net: !dNet });
+    const dNum = (key) => (e) => dSet({ [key]: Number(e.target.value) || 0 });
+    vals.dSliders = [
+      { name: 'Provedores que ela usa ao mesmo tempo', v: dPar.prov, show: String(dPar.prov), min: 1, max: 6, set: dNum('prov') },
+      { name: 'O quanto as perguntas cobrem o assunto por igual', v: dPar.even, show: dPar.even + '%', min: 0, max: 100, set: dNum('even') },
+      { name: 'Chamadas que pedem o raciocínio', v: dPar.reason, show: dPar.reason + '%', min: 0, max: 100, set: dNum('reason') },
+      { name: 'Chamadas por minuto, em uma conta de 3 dias', v: dPar.rate, show: String(dPar.rate), min: 1, max: 60, set: dNum('rate') }
+    ];
+    const dRow = info.filter((r) => r.a.id === dAcc)[0];
+    const dEng = dAcc === 'custom' ? null : snap.accounts.filter((x) => x.id === dAcc)[0];
+    const dn = st.dn || 0;
+    const dPt = dEng ? dEng.pts[dn % dEng.pts.length] : [((dn * 37) % 100) / 100, ((dn * 61) % 100) / 100];
+    const dAsks = dEng ? (dn * 7 % 100) / 100 < dEng.signals.filter((g) => g.key === 'reason')[0].vOwn : (dn * 7 % 100) < dPar.reason;
+    const dReqObj = { account: dAcc === 'custom' ? 'acc-new' : dAcc, model: 'aurora-credit-4', question_position: [Number(dPt[0].toFixed(3)), Number(dPt[1].toFixed(3))], asks_reasoning: dAsks, network: dNet, ts: '2035-12-06T' + this.clock() + ':00Z' };
+    vals.dReq = JSON.stringify(dReqObj, null, 2);
+    vals.dSend = () => {
+      let sc;
+      if (dEng) sc = { own: dEng.own, risk: dEng.risk, signals: dEng.signals };
+      else {
+        const e = dPar.even;
+        sc = this.eng().score(e >= 40
+          ? { kind: 'copier', age: 3, rate: dPar.rate, reason: dPar.reason / 100, prov: dPar.prov, jit: 0.5 - (e - 40) / 60 * 0.42, fill: 0.6 + 0.4 * (e - 40) / 60 }
+          : { kind: 'customer', age: 3, rate: dPar.rate, reason: dPar.reason / 100, prov: dPar.prov, topics: 2 + Math.round(e / 8), spread: 0.06 });
+      }
+      const used = dNet ? sc.risk : sc.own;
+      const s0 = dRow ? dRow.s : {};
+      const act = s0.blk ? 'block' : s0.lic ? 'allow' : (dRow && dRow.def) ? 'scramble' : used >= thr ? (auto ? 'scramble' : 'review') : used >= pr ? 'review' : used >= pw ? 'watch' : 'allow';
+      const kc = cases.filter((x) => x.c.lead === dAcc)[0];
+      const sig = {};
+      sc.signals.forEach((g) => { sig[g.key] = dNet ? g.net : g.own; });
+      const res = { score: used, score_own_traffic: sc.own, action: act, 'case': kc && used >= pw ? kc.meta.id : null, signals: sig, policy: { watch: pw, review: pr, scramble: thr, automatic: auto }, latency_ms: 6 + (dn * 3) % 4 };
+      if (s0.lic) res.licensed = true;
+      this.setState({ dres: res, dn: dn + 1 });
+    };
+    const dres = st.dres;
+    const ACT = { allow: ['#DDEFE7', '#0E5A46', 'Responda normalmente.'], watch: ['#EAF1EA', '#2F5E50', 'Responda normalmente. Há um caso aberto e ninguém foi acionado ainda.'], review: ['#FBF0D4', '#6E4A00', 'Responda normalmente. O caso espera uma decisão do seu time.'], scramble: ['#FDE1CF', '#8A3206', 'Entregue a resposta certa com o raciocínio embaralhado.'], block: ['#E6EEE8', '#46524D', 'Esta conta está bloqueada.'] };
+    vals.dRes = dres ? JSON.stringify(dres, null, 2) : '// envie a chamada para ver a resposta';
+    vals.dAct = dres ? dres.action : 'aguardando';
+    vals.dActBg = dres ? ACT[dres.action][0] : '#E6EEE8';
+    vals.dActFg = dres ? ACT[dres.action][1] : '#46524D';
+    vals.dResSub = dres ? '200 OK, ' + dres.latency_ms + ' ms' : 'Nada enviado ainda';
+    vals.dExplain = dres ? ACT[dres.action][2] + ' A ação segue os limiares definidos em Política: observar ' + pw + ', revisar ' + pr + ', embaralhar ' + thr + (auto ? ', automático.' : ', manual.') : 'Escolha uma conta, envie a chamada e leia o que a sua API receberia de volta.';
+    const EV = [['Laudo nº', 'report.issued'], ['Laudo pedido', 'report.requested'], ['Licença aceita', 'license.accepted'], ['Saída defensiva ligada', 'account.scrambled'], ['Saída defensiva desligada', 'account.unscrambled'], ['bloquead', 'account.blocked'], ['Caso', 'case.status_changed']];
+    const dEvs = [];
+    info.forEach((r) => (r.s.log || []).forEach((e, i) => {
+      const hit = EV.filter((p) => e.x.indexOf(p[0]) >= 0)[0];
+      dEvs.push({ type: hit ? hit[1] : 'account.updated', t: e.t, who: r.a.id, x: e.x, k: e.t + ' ' + (99 - i) });
+    }));
+    dEvs.sort((a, b) => (a.k < b.k ? 1 : -1));
+    vals.dEvents = dEvs.slice(0, 8);
+    vals.dNoEv = dEvs.length === 0;
+    // overview
+    vals.ovCls = waiting.length ? 'ovh' : 'ovh ok';
+    vals.ovHead = waiting.length ? (waiting.length === 1 ? '1 caso precisa de uma decisão.' : waiting.length + ' casos precisam de uma decisão.') : 'Nenhum ataque sem defesa.';
+    vals.ovSub = waiting.length ? 'Primeiro da fila: ' + waiting[0].meta.title + ', nota ' + waiting[0].c.score + '. O clone dela já aprendeu ' + Math.round(waiting[0].lrn) + '% do ' + kModel + '.' : 'Copiar o ' + kModel + ' agora custa mais do que treinar um modelo como ele.';
+    vals.ovBtn = waiting.length ? 'Abrir o primeiro caso' : 'Ver a fila';
+    vals.ovGo = waiting.length ? openCase(waiting[0]) : vals.goCases;
+    const copyPct = snap.totals.copyShare * 100;
+    const maxLrn = openCases.reduce((m, x) => Math.max(m, x.stage < 2 ? x.lrn : 0), 0);
+    vals.ovKpis = [
+      { l: 'Chamadas hoje', v: snap.totals.callsToday.toLocaleString('pt-BR'), s: snap.totals.accounts + ' contas ativas' },
+      { l: 'Casos abertos', v: String(openCases.length), s: undef.length + ' sem defesa' },
+      { l: 'Cópia no seu tráfego', v: copyPct.toFixed(1).replace('.', ',') + '%', s: 'das chamadas no último minuto' },
+      { l: 'Maior clone em andamento', v: Math.round(maxLrn) + '%', s: 'do modelo já aprendido' }
+    ];
+    const peak = snap.series.reduce((m, p) => Math.max(m, p.ok + p.copy), 1);
+    vals.ovBars = snap.series.map((p) => ({ h: ((p.ok + p.copy) / peak * 100).toFixed(1) + '%', c: (p.copy / (p.ok + p.copy) * 100).toFixed(1) + '%' }));
+    const last = snap.series[snap.series.length - 1];
+    vals.ovTraffic = Math.round(last.ok + last.copy).toLocaleString('pt-BR') + ' chamadas no último minuto, ' + Math.round(last.copy) + ' delas de contas em casos abertos e sem defesa.';
+    vals.ovCases = openCases.slice(0, 3).map((x) => {
+      const r = rowOf(x);
+      return { score: r.score, col: r.col, title: r.title, note: x.c.providers + ' de ' + this.eng().providers + ' provedores, clone em ' + Math.round(x.lrn) + '%', st: r.st, pb: r.pb, pf: r.pf, open: r.open };
+    });
+    vals.ovNone = openCases.length === 0;
+    // one case
+    const K = cases.filter((x) => x.c.camp === csel)[0] || cases[0];
+    const knet = st.knet !== false;
+    vals.kId = K.meta.id;
+    vals.kTitle = K.meta.title;
+    vals.kMeta = 'Conta principal ' + K.c.lead + ' (' + K.a.name + '), vista pela primeira vez em ' + dayOf(K.c.firstSeen / 1440) + '.';
+    vals.kLead = K.c.lead;
+    vals.kOpenAcc = open(K.c.lead);
+    vals.kSteps = STAGES.map((t, i) => ({ t: t, cls: i === K.stage ? 'cu' : i < K.stage && !(K.stage === 5 && ((i === 4 && !K.s.lic) || (i === 3 && K.s.laudo !== 2) || (i === 2 && !K.s.def && K.s.laudo !== 2) || (i === 1 && !K.s.watch && !K.s.def && K.s.laudo !== 2))) ? 'dn' : '' }));
+    const scanning = K.s.laudo === 1;
+    vals.kNextLabel = scanning ? 'Comparando respostas...' : ['Começar a observar', 'Ligar a saída defensiva', 'Emitir o laudo de procedência', 'Oferecer licença', 'Encerrar o caso', 'Caso encerrado'][K.stage];
+    vals.kNextOff = scanning || K.stage === 5 ? 'true' : 'false';
+    vals.kHint = scanning ? 'Comparando 40.000 respostas com a sua marca.' : [
+      'Nada foi feito ainda. Em observação, a conta segue recebendo respostas normais enquanto a evidência se acumula.',
+      'O clone segue aprendendo enquanto você observa. A saída defensiva embaralha o raciocínio que esta conta recebe; os clientes não são afetados.',
+      'O copiador agora treina com ruído. Um laudo de um terceiro neutro transforma a suspeita em prova.',
+      'Com o laudo na mão, você pode oferecer uma licença de destilação: o copiador segue aprendendo, e paga por isso.',
+      'O copiador tem licença e está pagando. Encerre o caso quando não houver mais nada a fazer.',
+      K.s.blk ? 'A conta está bloqueada. Um copiador bloqueado costuma voltar com outra conta.' : 'Encerrado. O caso fica na fila para auditoria.'
+    ][K.stage];
+    vals.kHasAlt = K.stage < 4;
+    vals.kAlt = () => this.upd(K.c.lead, { blk: true, def: false }, 'Conta bloqueada. Caso encerrado.');
+    vals.kNext = () => {
+      if (scanning || K.stage === 5) return;
+      const id = K.c.lead;
+      if (K.stage === 0) this.upd(id, { watch: true }, 'Caso movido para observação.');
+      else if (K.stage === 1) this.upd(id, { def: true }, 'Saída defensiva ligada.');
+      else if (K.stage === 2) {
+        this.upd(id, { laudo: 1, def: true }, 'Laudo pedido.');
+        clearTimeout(this._scan);
+        this._scan = setTimeout(() => {
+          if (this._gone) return;
+          const seq = ((this.state || {}).lseq || []).filter((x) => x !== id).concat([id]);
+          this.setState({ lseq: seq });
+          this.upd(id, { laudo: 2 }, 'Laudo nº 0' + (412 + seq.length) + ' emitido: marca de ' + K.a.mark + '.');
+        }, 1800);
+      } else if (K.stage === 3) this.upd(id, { lic: true, def: false }, 'Licença aceita: ' + usd(K.a.val) + ' por ano.');
+      else if (K.stage === 4) this.upd(id, { closed: true }, 'Caso encerrado.');
+    };
+    vals.kOwnSel = knet ? 'false' : 'true';
+    vals.kNetSel = knet ? 'true' : 'false';
+    vals.kOwnGo = () => this.setState({ knet: false });
+    vals.kNetGo = () => this.setState({ knet: true });
+    const kScore = knet ? K.c.score : K.c.own;
+    vals.kScore = String(kScore);
+    vals.kCol = riskColor(kScore);
+    vals.kScoreS = knet ? 'com a rede. Sozinho seria ' + K.c.own + '.' : 'só com o seu tráfego. A rede vê ' + K.c.score + '.';
+    const qPc = (v) => Math.round(v * 100) + '%';
+    const provs = this.eng().providers;
+    const WHY = {
+      match: { name: 'Mesma impressão digital em outros provedores', own: () => 'Não aparece para um provedor só.', net: (g) => 'Vista em ' + g.rawNet + ' de ' + provs + ' provedores da rede.' },
+      grid: { name: 'Perguntas em passos iguais', own: (g) => 'Daqui, o espaço entre as perguntas varia ' + qPc(g.rawOwn) + ', como em tráfego comum.', net: (g) => 'Somadas, o espaço entre elas varia só ' + qPc(g.rawNet) + '. Pessoas não perguntam em grade.' },
+      even: { name: 'Assunto coberto por igual', own: () => 'Daqui, a cobertura parece irregular.', net: (g) => 'Somadas, cada parte do assunto recebe o mesmo número de perguntas, com variação de ' + qPc(g.rawNet) + '.' },
+      pace: { name: 'Volume para a idade da conta', own: () => k2(K.c.calls72) + ' chamadas aqui em 72 horas, em uma conta de ' + K.a2 + '.', net: () => k2(K.c.net72) + ' chamadas em toda a rede em 72 horas.' },
+      reason: { name: 'Pede o raciocínio', own: (g) => qPc(g.vOwn) + ' das chamadas dela pedem o raciocínio passo a passo.', net: (g) => qPc(g.vNet) + ' das chamadas dela pedem o raciocínio passo a passo.' }
+    };
+    const ageDays = Math.round(K.c.firstSeen / 1440);
+    K.a2 = ageDays + (ageDays === 1 ? ' dia' : ' dias');
+    const wMax = snap.weights.reduce((m, w) => Math.max(m, w.w), 1);
+    vals.kSignals = K.c.signals.map((g) => {
+      const pts = knet ? g.net : g.own;
+      return {
+        name: WHY[g.key].name, pts: pts + ' de ' + g.w, track: (g.w / wMax * 100).toFixed(1) + '%',
+        wOwn: (Math.min(g.own, pts) / g.w * 100).toFixed(1) + '%', wNet: (knet ? Math.max(0, g.net - g.own) / g.w * 100 : 0).toFixed(1) + '%',
+        why: (knet && g.net !== g.own ? WHY[g.key].net : WHY[g.key].own)(g)
+      };
+    });
+    // a zoomed-in corner of the subject, so the spacing can be seen: every pooled question that falls in it
+    const WIN = 0.42;
+    vals.kDots = [];
+    K.c.pool.forEach((q, i) => {
+      if (q[0] > WIN || q[1] > WIN) return;
+      const mine = i < 240;
+      vals.kDots.push({ cls: mine ? 'qd c1' : (knet ? 'qd c2' : 'qd c2 hid'), x: (q[0] / WIN * 92 + 4).toFixed(1) + '%', y: (q[1] / WIN * 88 + 6).toFixed(1) + '%' });
+    });
+    vals.kMapSub = knet ? 'Um canto do assunto, com as perguntas dos ' + K.c.providers + ' provedores. Juntas, elas formam uma grade.' : 'Um canto do assunto, só com o que esta conta perguntou a você. Nada chama atenção.';
+    vals.kProv = [];
+    for (let i = 0; i < provs; i++) vals.kProv.push({ n: String(i + 1), cls: i < K.c.providers ? 'on' : '' });
+    vals.kReach = K.c.netAccounts + ' contas em ' + K.c.providers + ' de ' + provs + ' provedores: 1 aqui, ' + (K.c.netAccounts - 1) + ' em outros.';
+    const t0 = K.at;
+    const evs = [
+      { t: dayOf(ageDays) + ', ' + hm(t0), x: 'Primeira chamada de ' + K.c.lead + '.' },
+      { t: dayOf(ageDays) + ', ' + hm(t0 + K.c.matchedAfter), x: 'A rede reconheceu a mesma impressão digital em ' + K.c.providers + ' provedores.' },
+      { t: dayOf(ageDays) + ', ' + hm(t0 + K.c.matchedAfter + 1), x: 'A nota chegou a ' + K.c.score + '. Caso ' + K.meta.id + ' aberto.' }
+    ];
+    (K.s.log || []).slice().reverse().forEach((e) => evs.push({ t: 'Hoje, ' + e.t, x: e.x }));
+    vals.kEvents = evs;
     // guided demo: one attack, four moves
     const S = this.data()[0];
     const sCo = typeof st.co === 'string' ? st.co : 'Banco Aurora';
@@ -1453,7 +2316,7 @@ class Component extends DCLogic {
     const sRep = sAcc.laudo || 0;
     const sLic = st.slic || 0;
     const sLrn = typeof sAcc.lrn === 'number' ? sAcc.lrn : S.base;
-    const sAlone = Math.round(S.risk * 0.122);
+    const sAlone = typeof S.own === 'number' ? S.own : Math.round(S.risk * 0.122);
     const sDone = [!!st.s1ok, !!st.s2ok, sRep === 2, sLic === 2];
     let reach = 1;
     while (reach <= 4 && sDone[reach - 1]) reach += 1;
@@ -1464,6 +2327,7 @@ class Component extends DCLogic {
     vals.st1 = sstep === 1; vals.st2 = sstep === 2; vals.st3 = sstep === 3; vals.st4 = sstep === 4; vals.st5 = sstep === 5;
     const goStep = (n) => {
       if (n < 1 || n > reach) return;
+      if (n === 5) { try { localStorage.setItem('seal.demo.seen', '1'); } catch (e) { /* storage can be unavailable */ } }
       if (n === 2 && sstep !== 2 && !st.s2ok) { this.stSet({ lrn: S.base }, { ss: 2 }); return; }
       this.setState({ ss: n });
     };
@@ -1628,8 +2492,8 @@ class Component extends DCLogic {
         this.tween('lv', S.val, 1300);
       }, 1300);
     };
-    vals.vBack = () => { if (st.vfrom === 'story') this.setState({ view: 'story', vfrom: '' }); else vals.go2(); };
-    vals.vBackLabel = st.vfrom === 'story' ? 'Voltar à demo guiada' : 'Voltar ao console';
+    vals.vBack = () => { if (st.vfrom === 'story') this.setState({ view: 'story', vfrom: '' }); else if (st.vfrom === 'case') this.setState({ view: 'cases', vfrom: '' }); else vals.go2(); };
+    vals.vBackLabel = st.vfrom === 'story' ? 'Voltar ao roteiro guiado' : st.vfrom === 'case' ? 'Voltar ao caso' : 'Voltar ao console';
     const EX = 'O cliente pede R$ 12.000 em 24 meses. A taxa da linha é 1,9% ao mês. Pela tabela Price, o fator é 0,0523. A parcela fica em R$ 627,60. O total pago é R$ 15.062,40. A renda de R$ 4.000 comporta a parcela, que usa 15,7% dela. Resposta: aprovado, com parcela de R$ 627,60 em 24 meses.';
     const labText = typeof st.labText === 'string' ? st.labText : EX;
     const scr = this.scramble(labText);
@@ -1711,33 +2575,60 @@ class Component extends DCLogic {
     vals.diagMsg = !diag ? 'Sem log em mãos? Use um dos exemplos e edite as linhas à vontade.' : diag.error ? diag.error : 'Análise feita em ' + diag.ms + ' ms. Edite o texto e analise de novo quando quiser.';
     vals.diagMsgC = diag && diag.error ? '#9A3A08' : '#5B6862';
     const dRows = dOk ? diag.rows : [];
-    const dHigh = dRows.filter((r) => r.score >= 500);
+    const dHigh = dRows.filter((r) => r.score >= pw);
     const dCur = dRows.filter((r) => r.id === st.dsel)[0] || dRows[0];
     vals.dKpis = dOk ? [
       { l: 'Chamadas analisadas', v: diag.total.toLocaleString('pt-BR'), s: 'no trecho colado', c: '#121614' },
       { l: 'Contas', v: String(dRows.length), s: 'encontradas no log', c: '#121614' },
-      { l: 'Com padrão de cópia', v: String(dHigh.length), s: dHigh.length ? 'risco a partir de 500' : 'nenhuma acima de 500', c: dHigh.length ? '#D9540F' : '#0E5A46' },
+      { l: 'Com padrão de cópia', v: String(dHigh.length), s: dHigh.length ? 'a partir de ' + pw + ', o seu limiar de observação' : 'nenhuma chega a ' + pw + ', o seu limiar de observação', c: dHigh.length ? '#D9540F' : '#0E5A46' },
       { l: 'Tempo de análise', v: diag.ms + ' ms', s: 'no seu navegador', c: '#121614' }
     ] : [];
+    const dgName = { match: 'Mesma impressão digital em outros provedores', grid: 'Perguntas em passos iguais', even: 'Assunto coberto por igual', pace: 'Volume para a idade da conta', reason: 'Pede o raciocínio' };
+    const dgChips = (r) => {
+      if (!r.measured) return ['Perguntas de menos para medir, precisa de 24'];
+      const out = r.signals.filter((g) => g.net >= 0.4 * g.w).map((g) => dgName[g.key] + ', ' + g.net);
+      if (r.group.length > 1) out.push('Somada a ' + (r.group.length - 1) + (r.group.length === 2 ? ' conta que pergunta' : ' contas que perguntam') + ' do mesmo jeito');
+      return out.length ? out : ['Uso variado, como o de um cliente'];
+    };
     vals.dRows = dRows.map((r) => ({
       id: r.id, n: r.n + (r.n === 1 ? ' chamada' : ' chamadas'), score: r.score, rw: (r.score / 10).toFixed(0) + '%', rc: riskColor(r.score),
-      sig: r.sig.map((x) => ({ t: x })), on: !!dCur && r.id === dCur.id,
+      sig: dgChips(r).map((x) => ({ t: x })), on: !!dCur && r.id === dCur.id,
       go: () => { this.setState({ dsel: r.id }); setTimeout(() => this.drawHeat(), 60); }
     }));
+    const dgGrid = dCur ? dCur.signals.filter((g) => g.key === 'grid')[0] : null;
     vals.heatTitle = dCur ? 'Perguntas da conta ' + dCur.id : 'Perguntas comparadas';
-    vals.heatText = !dCur ? '' : dCur.n < 3 ? 'Poucas perguntas para comparar. Cole mais linhas desta conta.'
-      : dCur.sim > 0.3 ? 'Blocos laranja: as perguntas seguem poucos moldes, repetidos com valores trocados. É o desenho de uma grade.'
+    vals.heatText = !dCur ? '' : !dCur.measured ? 'Perguntas de menos para medir. Cole pelo menos 24 linhas desta conta.'
+      : dgGrid && dgGrid.net >= 0.4 * dgGrid.w ? 'Blocos laranja: as perguntas seguem poucos moldes, repetidos com valores trocados. É o desenho de uma grade.'
       : 'Quase tudo claro: cada pergunta é diferente da outra. É o desenho de um cliente.';
+    const dgPc = (v) => Math.round(v * 100) + '%';
+    const dgPooled = !!dCur && dCur.group.length > 1;
+    const dgMax = 320;
+    vals.dgTitle = dCur ? 'Por que ' + dCur.score + ' para ' + dCur.id : 'Por que esta nota';
+    vals.dgScore = dCur ? dCur.score : 0;
+    vals.dgCol = riskColor(dCur ? dCur.score : 0);
+    vals.dgScoreS = !dCur ? '' : dgPooled ? 'somada com ' + dCur.group.filter((x) => x !== dCur.id).join(', ') + '. Sozinha seria ' + dCur.own + '.' : 'só com esta conta.';
+    vals.dgSignals = dCur ? dCur.signals.map((g) => {
+      const why = g.key === 'match' ? 'Não dá para medir em um trecho: só a rede vê a mesma impressão digital em outros provedores.'
+        : g.key === 'pace' ? 'Não dá para medir em um trecho: precisa da idade da conta e de 72 horas de chamadas.'
+        : !dCur.measured ? 'Não medido: menos de 24 perguntas.'
+        : g.key === 'reason' ? dgPc(g.vNet) + ' das chamadas pedem o raciocínio passo a passo.'
+        : g.key === 'grid' ? (dgPooled ? 'Sozinha, o espaço varia ' + dgPc(g.rawOwn) + '. Somadas, ' + dgPc(g.rawNet) + '.' : 'O espaço entre perguntas vizinhas varia ' + dgPc(g.rawOwn) + '.') + (g.net >= 0.4 * g.w ? ' Pessoas não perguntam em grade.' : '')
+        : (dgPooled ? 'Sozinha, a cobertura varia ' + dgPc(g.rawOwn) + ' de uma parte do assunto para outra. Somadas, ' + dgPc(g.rawNet) + '.' : 'A cobertura varia ' + dgPc(g.rawOwn) + ' de uma parte do assunto para outra.');
+      return {
+        name: dgName[g.key], pts: g.measured ? g.net + ' de ' + g.w : 'não medido, vale ' + g.w, track: (g.w / dgMax * 100).toFixed(1) + '%',
+        wOwn: (Math.min(g.own, g.net) / g.w * 100).toFixed(1) + '%', wNet: (Math.max(0, g.net - g.own) / g.w * 100).toFixed(1) + '%', why: why
+      };
+    }) : [];
     vals.impOff = !dHigh.length || st.imported ? 'true' : 'false';
     vals.impLabel = st.imported ? 'Contas levadas para o console' : 'Levar as contas suspeitas para Contas';
-    vals.impHint = !dHigh.length ? 'Nenhuma conta com risco a partir de 500 neste trecho.' : st.imported ? 'Abra Contas para ligar a defesa e gerar o laudo.' : dHigh.length + (dHigh.length > 1 ? ' contas entram' : ' conta entra') + ' no console para você agir.';
+    vals.impHint = !dHigh.length ? 'Neste trecho, nenhuma conta chega ao seu limiar de observação, de ' + pw + '.' : st.imported ? 'Abra Contas para ligar a defesa e gerar o laudo.' : dHigh.length + (dHigh.length > 1 ? ' contas entram' : ' conta entra') + ' no console para você agir.';
     vals.importSus = () => {
       if (!dHigh.length || st.imported) return;
       const have = {};
       (st.extra || []).forEach((x) => { have[x.id] = 1; });
       const add = dHigh.filter((r) => !have['log-' + r.id]).map((r) => ({
         id: 'log-' + r.id, name: r.id, meta: 'log-' + r.id + ', do seu log, ' + r.n + ' chamadas no trecho analisado', prov: 1, q: String(r.n), risk: r.score,
-        base: Math.min(40, Math.max(3, Math.round(r.n / 4))), mark: (52 + r.score / 100).toFixed(1).replace('.', ',') + '%', odds: 'menor que 1 em 1 milhão', val: 0.5, sig: r.sig, sus: true
+        base: Math.min(40, Math.max(3, Math.round(r.n / 4))), mark: (52 + r.score / 100).toFixed(1).replace('.', ',') + '%', odds: 'menor que 1 em 1 milhão', val: 0.5, sig: dgChips(r), sus: true
       }));
       this.setState({ extra: (st.extra || []).concat(add), imported: true });
       this.toast(add.length + (add.length === 1 ? ' conta do seu log entrou' : ' contas do seu log entraram') + ' em Contas.');
@@ -1818,7 +2709,7 @@ class Component extends DCLogic {
     vals.dots = this.dots();
     // the same account, seen by one provider alone or by the network
     const net = st.net !== false;
-    const aloneRisk = Math.round(a.risk * 0.122);
+    const aloneRisk = typeof a.own === 'number' ? a.own : Math.round(a.risk * 0.122);
     vals.netOnSel = net ? 'true' : 'false';
     vals.netOffSel = net ? 'false' : 'true';
     vals.netOn = () => this.setState({ net: true });
@@ -1897,12 +2788,13 @@ class Component extends DCLogic {
 
     // laudos
     const hist = [
-      { id: 'h2', n: '0407', who: 'Conta acc-19d', when: '3 de novembro de 2035', mark: '60,4%', odds: 'menor que 1 em 500 milhões' },
-      { id: 'h1', n: '0398', who: 'Fintech Orla', when: '12 de setembro de 2035', mark: '59,1%', odds: 'menor que 1 em 100 milhões' }
+      { id: 'h2', n: '0407', who: 'Conta acc-19d', when: '3 de novembro de 2035', mark: '60,4%', odds: 'menor que 1 em 1 bilhão', kase: 'C-0874', reach: '29 contas em 5 de 6 provedores', score: 911, hits: 24160 },
+      { id: 'h1', n: '0398', who: 'Fintech Orla', when: '12 de setembro de 2035', mark: '59,1%', odds: 'menor que 1 em 1 bilhão', kase: 'C-0851', reach: '52 contas em 4 de 6 provedores', score: 842, hits: 23640 }
     ];
     const fresh = (st.lseq || []).map((id, i) => {
       const x = A.filter((y) => y.id === id)[0];
-      return { id: id, n: '0' + (413 + i), who: x.name + ' (' + x.id + ')', when: '6 de dezembro de 2035', mark: x.mark, odds: x.odds };
+      const kc = cases.filter((y) => y.c.lead === id)[0];
+      return { id: id, n: '0' + (413 + i), who: x.name + ' (' + x.id + ')', when: '6 de dezembro de 2035', mark: x.mark, odds: x.odds, kase: kc ? kc.meta.id : '', reach: kc ? kc.c.netAccounts + ' contas em ' + kc.c.providers + ' de ' + this.eng().providers + ' provedores' : '', score: x.risk, hits: x.hits || 0 };
     }).reverse();
     const all = fresh.concat(hist);
     const lsel = all.filter((l) => l.id === st.lsel)[0] || all[0];
@@ -1912,6 +2804,10 @@ class Component extends DCLogic {
     vals.lMark = lsel.mark;
     vals.lOdds = lsel.odds;
     vals.lWhen = lsel.when;
+    vals.lCase = lsel.kase;
+    vals.lReach = lsel.reach;
+    vals.lScore = lsel.score + ' de 1000';
+    vals.lHits = lsel.hits.toLocaleString('pt-BR') + ' de 40.000';
     // public verification of a report
     const vq = st.vq || '';
     const vres = st.vres || '';
@@ -1933,10 +2829,29 @@ class Component extends DCLogic {
     vals.vSamples = all.slice(0, 3).map((l) => ({ n: 'nº ' + l.n, go: () => this.setState({ vq: l.n, vres: l.n }) }));
     vals.vRows = vhit ? [
       { k: 'Laudo', v: 'nº ' + vhit.n + ' de 2035' }, { k: 'Emitido em', v: vhit.when }, { k: 'Modelo titular', v: model + ', ' + co },
-      { k: 'Investigado', v: vhit.who }, { k: 'Respostas comparadas', v: '40.000' }, { k: 'Marca encontrada', v: vhit.mark + ', contra 50% ao acaso' },
+      { k: 'Investigado', v: vhit.who }, { k: 'Respostas comparadas', v: '40.000' }, { k: 'Com a marca', v: vhit.hits.toLocaleString('pt-BR') }, { k: 'Marca encontrada', v: vhit.mark + ', contra 50% ao acaso' },
       { k: 'Chance de coincidência', v: vhit.odds }, { k: 'Código do selo', v: sealCode(vhit.n) }
     ] : [];
     vals.goVerify = () => { this.setState({ view: 'verify', sel: '', vq: lsel.n, vres: lsel.n }); this.afterNav(); };
+    // the proof card on the case screen: the report belongs to the case
+    const kRep = all.filter((l) => l.id === K.c.lead)[0];
+    const kPf = K.c.proof;
+    vals.kPfYes = !!kRep;
+    vals.kPfNo = !kRep;
+    vals.kPfTag = kRep ? 'Laudo nº ' + kRep.n : K.s.laudo === 1 ? 'comparando' : 'ainda sem laudo';
+    vals.kPfPb = kRep ? '#0C362C' : '#E6EEE8';
+    vals.kPfPf = kRep ? '#F6F8F5' : '#46524D';
+    vals.kPfHint = K.s.laudo === 1 ? 'Comparando 40.000 respostas do modelo suspeito com a sua marca.' : 'Toda resposta que esta conta recebeu leva a sua marca invisível. O laudo compara 40.000 respostas do modelo suspeito com ela. Emita o laudo depois de ligar a defesa.';
+    vals.kPfRows = kRep ? [
+      { k: 'Respostas comparadas', v: kPf.n.toLocaleString('pt-BR') },
+      { k: 'Com a sua marca', v: kPf.hits.toLocaleString('pt-BR') + ' (' + (kPf.share * 100).toFixed(1).replace('.', ',') + '%)' },
+      { k: 'Chance de coincidência', v: K.a.odds },
+      { k: 'Emitido em', v: kRep.when },
+      { k: 'Código do selo', v: sealCode(kRep.n) }
+    ] : [];
+    vals.kPfW = (kPf.share * 100).toFixed(1) + '%';
+    vals.kPfOpen = () => { this.setState({ view: 'laudos', sel: '', lsel: K.c.lead }); this.afterNav(); };
+    vals.kPfVerify = () => { if (!kRep) return; this.setState({ view: 'verify', sel: '', vq: kRep.n, vres: kRep.n, vfrom: 'case' }); this.afterNav(); };
 
     // licenses
     const lics = info.filter((x) => x.s.lic).map((x) => ({ who: x.a.name, v: x.a.val, when: 'hoje' })).concat([{ who: 'Fintech Orla', v: 0.9, when: 'setembro de 2035' }]);
@@ -2042,33 +2957,37 @@ class Component extends DCLogic {
     const sp = typeof st.sp === 'number' ? st.sp : 5;
     const nAcc = SA[sa], qpd = SQ[sq], nProv = sp + 1;
     const perDay = nAcc * qpd;
-    const daysAll = 16e6 / perDay;
+    const SIM = this.simRun(nAcc, qpd, nProv, pw, pr, thr);
+    const daysAll = SIM.days;
     const perProv = qpd / nProv;
-    const rAlone = Math.min(999, Math.round(100 + 900 * (1 - Math.exp(-perProv / 700))));
-    const rNet = Math.min(990, Math.max(rAlone, Math.round(rAlone + 880 * (1 - Math.exp(-(nAcc * nProv * Math.sqrt(qpd / 20)) / 1500)))));
-    const detAlone = rAlone >= 500;
-    const detNet = rNet >= 500;
+    const rAlone = SIM.own;
+    const rNet = SIM.risk;
+    const detAlone = rAlone >= pw;
+    const detNet = rNet >= pw;
+    const smAct = SIM.action;
+    const smStop = smAct === 'scramble' || smAct === 'review';
     const en = (v) => v.toLocaleString('pt-BR');
     const dur = (d) => {
-      if (d < 1 / 24) return 'menos de uma hora';
+      if (d < 1 / 24) { const m = Math.max(1, Math.round(d * 1440)); return m + (m === 1 ? ' minuto' : ' minutos'); }
       if (d < 1) { const h = Math.round(d * 24); return h + (h === 1 ? ' hora' : ' horas'); }
       if (d < 60) { const x = Math.round(d); return x + (x === 1 ? ' dia' : ' dias'); }
       if (d < 730) return Math.round(d / 30) + ' meses';
       return en(Math.round(d / 365)) + ' anos';
     };
-    const detDays = detAlone ? 0.02 : Math.max(0.04, 9 * (1000 - rNet) / 500);
-    const atDet = Math.min(100, detDays / daysAll * 100);
-    const fin = detNet ? Math.max(3, Math.round(atDet * 0.15)) : 100;
+    const detDays = SIM.minutes === null ? 0 : SIM.minutes / 1440;
+    const smActDays = smAct === 'scramble' ? SIM.stopped / 1440 : smAct === 'review' ? (SIM.stopped - 720) / 1440 : detDays;
+    const smLearn = SIM.learned * 100;
+    const fin = smLearn < 1 ? 'menos de 1%' : Math.round(smLearn) + '%';
     const cost0 = Math.round((3 + Math.min(2, nAcc / 20000)) * 10) / 10;
     const c0 = String(cost0).replace('.', ',');
-    const costSeal = detNet ? Math.max(105, Math.round(cost0 * 25)) : cost0;
+    const costSeal = smStop ? Math.max(105, Math.round(cost0 * 25)) : cost0;
     const setS = (k) => (e) => this.setState({ [k]: Number(e.target.value) || 0 });
     vals.simCtl = [
       { l: 'Contas falsas', v: en(nAcc), i: sa, max: SA.length - 1, set: setS('sa') },
       { l: 'Perguntas por conta, por dia', v: en(qpd), i: sq, max: SQ.length - 1, set: setS('sq') },
       { l: 'Provedores usados ao mesmo tempo', v: String(nProv), i: sp, max: 5, set: setS('sp') }
     ];
-    vals.simPresets = [['Fevereiro de 2026', 5, 1, 5], ['Guloso', 1, 5, 0], ['Paciente', 6, 0, 5]].map((p) => ({
+    vals.simPresets = [['Fevereiro de 2026', 5, 1, 5], ['Guloso', 2, 5, 0], ['Paciente', 6, 0, 5]].map((p) => ({
       t: p[0], on: sa === p[1] && sq === p[2] && sp === p[3] ? 'true' : 'false', go: () => this.setState({ sa: p[1], sq: p[2], sp: p[3] })
     }));
     vals.simPaceA = en(perDay) + ' perguntas por dia.';
@@ -2081,24 +3000,28 @@ class Component extends DCLogic {
     vals.simAst = detAlone ? 'Sinalizado' : 'Parece cliente';
     vals.simApb = detAlone ? '#F26B1D' : 'rgba(143,224,194,.16)';
     vals.simApf = detAlone ? '#121614' : '#BFF0DC';
-    vals.simNst = detNet ? 'Copiador' : 'Não sinalizado';
+    vals.simNst = smAct === 'scramble' ? 'Embaralhado' : smAct === 'review' ? 'Em revisão' : smAct === 'watch' ? 'Em observação' : 'Não sinalizado';
     vals.simNpb = detNet ? '#F26B1D' : 'rgba(255,255,255,.12)';
     vals.simNpf = detNet ? '#121614' : '#DCEAE4';
     vals.simAcls = detAlone ? 'map on' : 'map';
     vals.simNcls = detNet ? 'map on' : 'map';
     vals.simSweep = detNet;
-    vals.simKick = detAlone ? 'Guloso demais. Qualquer provedor vê isso.'
+    vals.simKick = detAlone ? (nProv === 1 ? 'Guloso demais. Um provedor vê isso sozinho.' : 'Guloso demais. Qualquer provedor vê isso.')
       : detNet ? 'Invisível para cada provedor. Para a rede, não.'
       : 'Ninguém percebe, nem a rede.';
-    vals.simVer = detAlone ? 'Pego na hora' : detNet ? 'Sinalizado em ' + dur(detDays) : 'Lento demais para importar';
+    vals.simVer = smAct === 'scramble' ? 'Embaralhado em ' + dur(smActDays) : smAct === 'review' ? 'Vai para revisão em ' + dur(smActDays) : smAct === 'watch' ? 'Entra em observação em ' + dur(smActDays) : 'Lento demais para importar';
     vals.simStats = [
       { l: 'Tempo até detectar', a: '', b: detNet ? dur(detDays) : 'nunca' },
-      { l: 'Custo de copiar', a: detNet ? c0 + ' para ' : c0, b: detNet ? String(costSeal) : '' },
-      { l: 'O clone aprende', a: detNet ? '100% para ' : '100%', b: detNet ? fin + '%' : '' }
+      { l: 'Custo de copiar', a: smStop ? c0 + ' para ' : c0, b: smStop ? String(costSeal) : '' },
+      { l: 'O clone aprende', a: smStop ? '100% para ' : '100%', b: smStop ? fin : '' }
     ];
-    vals.simLine = detAlone ? 'Com ' + en(Math.round(perProv)) + ' perguntas por dia por conta, a defesa liga quase na hora e as respostas saem embaralhadas.'
-      : detNet ? 'Sem a SEAL o clone fica pronto em ' + dur(daysAll) + ', por ' + c0 + ' contra 100 de treinar. Com a SEAL as respostas saem embaralhadas e copiar custa mais do que treinar.'
+    vals.simLine = smAct === 'scramble' ? 'Sem a SEAL o clone fica pronto em ' + dur(daysAll) + ', por ' + c0 + ' contra 100 de treinar. Com a SEAL, a nota passa do seu limiar de embaralhar, de ' + thr + ', em ' + dur(smActDays) + ' e as respostas saem embaralhadas: copiar custa mais do que treinar.'
+      : smAct === 'review' ? 'A nota passa do seu limiar de revisão, de ' + pr + ', mas não chega ao de embaralhar, de ' + thr + '. Um analista recebe o caso e liga a defesa, o que aqui conta como meio dia. Depois disso, copiar custa mais do que treinar.'
+      : smAct === 'watch' ? (nProv === 1 ? 'Com um provedor só, não há impressão digital para comparar em outro lugar, e essa comparação vale 320 dos 1000 pontos. ' : '') + 'A nota fica abaixo do seu limiar de revisão, de ' + pr + ', então a SEAL só observa e nada é embaralhado. É a Política que define onde fica essa linha.'
       : 'Nesse ritmo o clone leva ' + dur(daysAll) + '. Para copiar em tempo útil o copiador precisa de mais contas ou mais perguntas, e é isso que a rede vê.';
+    const smName = { match: 'Mesma impressão digital em outros provedores', grid: 'Perguntas em passos iguais', even: 'Assunto coberto por igual', pace: 'Volume para a idade da conta', reason: 'Pede o raciocínio' };
+    vals.simWhy = SIM.signals.map((g) => ({ n: smName[g.key], a: String(g.own), b: String(g.net), w: 'de ' + g.w, c: g.net > g.own ? '#FF9A5C' : '#F6F8F5' }));
+    vals.simNote = 'Mesmo motor e mesma política dos seus casos: observar a partir de ' + pw + ', revisar a partir de ' + pr + ', embaralhar a partir de ' + thr + '. A configuração de fevereiro de 2026 é o caso C-0931. O custo é um índice: treinar do zero custa 100.';
     const simKey = sa + '-' + sq + '-' + sp;
     if (!this._sim || this._sim.k !== simKey) {
       let sd = 9173;
@@ -2112,7 +3035,7 @@ class Component extends DCLogic {
       for (let i = 0; i < K; i++) cop.push({ sx: 6 + rr() * 88, sy: 10 + rr() * 80, gx: 9 + (i % cols) * (82 / (cols - 1)), gy: rows > 1 ? 15 + Math.floor(i / cols) * (70 / (rows - 1)) : 50 });
       this._sim = { k: simKey, cust: cust, cop: cop };
     }
-    const pc = (v) => v.toFixed(1).replace('.', ',') + '%';
+    const pc = (v) => v.toFixed(1) + '%';
     const GD = '#7FA89B';
     const OR = '#FF8A47';
     const custDots = this._sim.cust.map((p, i) => ({ x: pc(p[0]), y: pc(p[1]), c: GD, s: '5px', d: ((i * 0.37) % 2.4).toFixed(2) + 's' }));
