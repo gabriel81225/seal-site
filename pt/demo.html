@@ -496,6 +496,40 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 .bk{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:6px 8px 6px 2px;border-radius:8px;color:#46524D;font-size:15px}
 .bk:hover{color:#121614;background:#E6EEE8}
 .bk svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.pha{display:flex;gap:8px;flex-wrap:wrap}
+.phb{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 12px;border-radius:999px;border:1px solid #C9D3CC;background:#FFFFFF;color:#46524D;font-size:14px}
+.phb:hover{border-color:#0C362C;color:#121614}
+.phb i{width:8px;height:8px;border-radius:50%;background:#F26B1D}
+.pg{display:flex;align-items:flex-start;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:16px 18px;border-radius:14px;background:#E3EEE8;border:1px solid #C6DCD1;animation:vin .26s ease both}
+.pgx{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1 1 420px;font-size:15px;color:#24302B}
+.pgx>b{font-weight:600;font-size:16px;color:#121614}
+.pgx ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.pgx li{padding-left:16px;position:relative}
+.pgx li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:#0C362C}
+.pgx li b{font-weight:600}
+.pga{display:flex;gap:8px;flex-wrap:wrap}
+.ob{gap:14px;border-color:#C6DCD1}
+.obr{display:flex;align-items:center;gap:12px}
+.obb{height:6px;border-radius:3px;background:#E6EEE8;overflow:hidden}
+.obb i{display:block;height:100%;border-radius:3px;background:#0C362C;transition:width .5s ease}
+.obl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.obl li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 10px;border-top:1px solid #EEF2EE;border-radius:10px}
+.obl li:first-child{border-top:0}
+.obc{width:26px;height:26px;border-radius:50%;border:1.5px solid #C9D3CC;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#5B6862;font-variant-numeric:tabular-nums}
+.obx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.obx b{font-weight:600;font-size:15px}
+.obl li.dn .obc{background:#0C362C;border-color:#0C362C;color:#F6F8F5}
+.obl li.dn .obx b{color:#5B6862;font-weight:500}
+.obl li.cu{background:#F0F6F2;border-top-color:transparent}
+.obl li.cu .obc{border-color:#F26B1D;color:#121614}
+.obl li.cu+li{border-top-color:transparent}
+.gls{margin:0;display:flex;flex-direction:column;max-height:min(60vh,520px);overflow-y:auto}
+.gls div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid #EEF2EE;font-size:15px}
+.gls div:first-child{border-top:0}
+.gls dt{font-weight:600}
+.gls dd{margin:0;color:#46524D}
+@media(max-width:820px){.obl li{grid-template-columns:30px minmax(0,1fr);row-gap:8px}.obl li>.btn,.obl li>.pl{grid-column:2;justify-self:start}.gls div{grid-template-columns:minmax(0,1fr);gap:2px}.popi.kbo{display:none}}
 @media(max-width:1100px){.tbl{display:none}}
 @media(max-width:820px){.tb{position:static;margin:0;padding:0;background:none;border:0;-webkit-backdrop-filter:none;-webkit-backdrop-filter:none;backdrop-filter:none}.bc{display:none}.tbr{flex:1}.tbs{flex:1}.tbs kbd,.tbi.hk{display:none}.pop{position:fixed;left:12px;right:12px;top:118px;width:auto}.ovl{padding:72px 12px 12px}.hlpg{grid-template-columns:minmax(0,1fr)}.pali kbd,.palf{display:none}.lvr{grid-template-columns:66px minmax(0,1fr) 44px 78px;gap:8px;font-size:13px}.cqs2{max-width:none;flex-basis:100%}}
 @media(max-width:420px){.tbr .btn.cta{padding:0 10px}}
@@ -542,18 +576,18 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 <div class="org hidem"><i>{{ coIni }}</i><div style="min-width: 0"><div style="font-weight: 600; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ co }}</div><div class="sub" style="font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ model }}</div></div></div>
 <nav class="nvs" aria-label="Console">
 <div class="nvg hidem">Monitorar</div>
-<button type="button" class="nv" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Visão geral</button>
-<button type="button" class="nv" aria-current="{{ nv11 }}" onClick="{{ goCases }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"></path></svg>Casos<span class="bdg" style="display: {{ cBdgDisp }}">{{ cBdg }}</span></button>
-<button type="button" class="nv" aria-current="{{ nv1 }}" onClick="{{ go1 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6M16 5.200a3.400 3.400 0 0 1 0 5.600M18 14.600c1.800.9 3 2.900 3 5.400"></path></svg>Contas<span class="bdg" style="display: {{ bdgDisp }}">{{ bdg }}</span></button>
+<button type="button" class="nv" title="O que está acontecendo agora" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Visão geral</button>
+<button type="button" class="nv" title="Campanhas de cópia aguardando uma decisão" aria-current="{{ nv11 }}" onClick="{{ goCases }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"></path></svg>Casos<span class="bdg" style="display: {{ cBdgDisp }}">{{ cBdg }}</span></button>
+<button type="button" class="nv" title="Todas as contas que chamam o seu modelo, por risco de cópia" aria-current="{{ nv1 }}" onClick="{{ go1 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6M16 5.200a3.400 3.400 0 0 1 0 5.600M18 14.600c1.800.9 3 2.900 3 5.400"></path></svg>Contas<span class="bdg" style="display: {{ bdgDisp }}">{{ bdg }}</span></button>
 <div class="nvg hidem">Evidência</div>
-<button type="button" class="nv" aria-current="{{ nv2 }}" onClick="{{ go2 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 14.500l2 2 4-4"></path></svg>Laudos</button>
-<button type="button" class="nv" aria-current="{{ nv3 }}" onClick="{{ go3 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M8 15h4"></path></svg>Licenças</button>
+<button type="button" class="nv" title="Laudos emitidos a partir dos seus casos" aria-current="{{ nv2 }}" onClick="{{ go2 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 14.500l2 2 4-4"></path></svg>Laudos</button>
+<button type="button" class="nv" title="Copiadores que escolheram pagar" aria-current="{{ nv3 }}" onClick="{{ go3 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M8 15h4"></path></svg>Licenças</button>
 <div class="nvg hidem">Configurar</div>
-<button type="button" class="nv" aria-current="{{ nv4 }}" onClick="{{ go4 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg>Política</button>
-<button type="button" class="nv" aria-current="{{ nv12 }}" onClick="{{ go12 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"></path></svg>Integrar</button>
+<button type="button" class="nv" title="Quando a SEAL age sozinha e quando ela pergunta a você" aria-current="{{ nv4 }}" onClick="{{ go4 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg>Política</button>
+<button type="button" class="nv" title="A chamada de API, para os seus engenheiros" aria-current="{{ nv12 }}" onClick="{{ go12 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"></path></svg>Integrar</button>
 <div class="nvg hidem">Explorar</div>
-<button type="button" class="nv" aria-current="{{ nvTest }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3M7.500 15h9"></path></svg>Testar</button>
-<button type="button" class="nv" aria-current="false" onClick="{{ goStory }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"></path></svg>Roteiro guiado</button>
+<button type="button" class="nv" title="Teste a SEAL com os seus próprios dados" aria-current="{{ nvTest }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3M7.500 15h9"></path></svg>Testar</button>
+<button type="button" class="nv" title="A SEAL em quatro movimentos" aria-current="false" onClick="{{ goStory }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"></path></svg>Roteiro guiado</button>
 </nav>
 <div class="hidem" style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 14px; background: #0C362C; color: #F6F8F5">
 <div style="font-weight: 600">Ambiente de demonstração</div>
@@ -574,7 +608,7 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 <button type="button" class="tbs" id="tbs" onClick="{{ palOpen }}" aria-label="Buscar ou ir para"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.500 4.500"></path></svg><span>Buscar ou ir para</span><kbd>{{ palKey }}</kbd></button>
 <span class="tbl"><span class="live" aria-hidden="true"></span>Ao vivo, <b>{{ clock }}</b></span>
 <button type="button" class="tbi" aria-label="{{ bellAria }}" aria-expanded="{{ bellOn }}" onClick="{{ bellGo }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 20.500h4"></path></svg><sc-if value="{{ bellHas }}" hint-placeholder-val="{{ true }}"><i>{{ bellN }}</i></sc-if></button>
-<button type="button" class="tbi hk" aria-label="Atalhos de teclado" onClick="{{ helpGo }}">?</button>
+<button type="button" class="tbi hk" aria-label="Ajuda" aria-expanded="{{ hmOn }}" onClick="{{ hmGo }}">?</button>
 <button type="button" class="btn cta" onClick="{{ go5 }}" style="min-height: 38px; padding: 0 14px; font-size: 14px">Contratar a SEAL</button>
 <button type="button" class="tba" aria-label="Seu menu" aria-expanded="{{ meOn }}" onClick="{{ meGo }}">MC</button>
 <sc-if value="{{ bellShow }}" hint-placeholder-val="{{ false }}">
@@ -586,11 +620,24 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 </sc-for>
 </div>
 </sc-if>
+<sc-if value="{{ hmShow }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="popbg" aria-label="Fechar" onClick="{{ popClose }}"></button>
+<div class="pop" role="dialog" aria-label="Ajuda" style="width: min(280px, calc(100vw - 32px))">
+<div class="poph"><span>Ajuda</span></div>
+<button type="button" class="popi one" onClick="{{ obOpen }}">Primeiros passos</button>
+<sc-if value="{{ pgHas }}" hint-placeholder-val="{{ true }}"><button type="button" class="popi one" onClick="{{ pgOpen }}">Explicar esta página</button></sc-if>
+<button type="button" class="popi one" onClick="{{ glGo }}">Glossário</button>
+<button type="button" class="popi one" onClick="{{ helpGo }}">Atalhos de teclado</button>
+<button type="button" class="popi one" onClick="{{ goStory }}">Rever o roteiro guiado</button>
+</div>
+</sc-if>
 <sc-if value="{{ meShow }}" hint-placeholder-val="{{ false }}">
 <button type="button" class="popbg" aria-label="Fechar" onClick="{{ popClose }}"></button>
 <div class="pop" role="dialog" aria-label="Seu menu" style="width: min(280px, calc(100vw - 32px))">
 <div class="popu"><div style="font-weight: 600">Marina Costa</div><div class="sub">Analista de fraude, {{ co }}</div></div>
-<button type="button" class="popi one" onClick="{{ helpGo }}">Atalhos de teclado</button>
+<button type="button" class="popi one" onClick="{{ obOpen }}">Primeiros passos</button>
+<button type="button" class="popi one" onClick="{{ glGo }}">Glossário</button>
+<button type="button" class="popi one kbo" onClick="{{ helpGo }}">Atalhos de teclado</button>
 <button type="button" class="popi one" onClick="{{ goStory }}">Rever o roteiro guiado</button>
 <button type="button" class="popi one" onClick="{{ resetAsk }}">Reiniciar a demo</button>
 <a class="popi one" href="./">Voltar ao site</a>
@@ -598,7 +645,19 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 </sc-if>
 </div>
 </div>
-<div class="{{ phCls }}"><div><h1>{{ title }}</h1><div class="sub">{{ titleSub }}</div></div></div>
+<div class="{{ phCls }}"><div><h1>{{ title }}</h1><div class="sub">{{ titleSub }}</div></div><div class="pha"><sc-if value="{{ obChip }}" hint-placeholder-val="{{ false }}"><button type="button" class="phb" onClick="{{ obOpen }}"><i></i>{{ obChipT }}</button></sc-if><sc-if value="{{ pgChip }}" hint-placeholder-val="{{ false }}"><button type="button" class="phb" onClick="{{ pgOpen }}">Explicar esta página</button></sc-if></div></div>
+<sc-if value="{{ pgShow }}" hint-placeholder-val="{{ false }}">
+<div class="pg" role="note">
+<div class="pgx"><b>{{ pgT }}</b><span>{{ pgB }}</span>
+<ul>
+<sc-for list="{{ pgItems }}" as="i" hint-placeholder-count="3">
+<li><b>{{ i.k }}</b> {{ i.v }}</li>
+</sc-for>
+</ul>
+</div>
+<div class="pga"><button type="button" class="btn sm" onClick="{{ glGo }}">Glossário</button><button type="button" class="btn sm pri" onClick="{{ pgHide }}">Entendi</button></div>
+</div>
+</sc-if>
 
 <sc-if value="{{ vStory }}" hint-placeholder-val="{{ true }}">
 <div class="stb">
@@ -747,6 +806,17 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 
 <sc-if value="{{ vHome }}" hint-placeholder-val="{{ false }}">
 <div class="col">
+<sc-if value="{{ obShow }}" hint-placeholder-val="{{ true }}">
+<div class="card ob">
+<div class="rw" style="align-items: center"><div><div class="ct">{{ obT }}</div><div class="sub">{{ obS }}</div></div><div class="obr"><span class="sub">{{ obP }}</span><button type="button" class="btn sm" onClick="{{ obHide }}">Ocultar</button></div></div>
+<div class="obb" aria-hidden="true"><i style="width: {{ obW }}"></i></div>
+<ol class="obl">
+<sc-for list="{{ obRows }}" as="r" hint-placeholder-count="5">
+<li class="{{ r.cls }}"><span class="obc" aria-hidden="true">{{ r.mark }}</span><div class="obx"><b>{{ r.t }}</b><span class="sub">{{ r.s }}</span></div><sc-if value="{{ r.hasBtn }}" hint-placeholder-val="{{ true }}"><button type="button" class="{{ r.bcls }}" onClick="{{ r.go }}">{{ r.b }}</button></sc-if><sc-if value="{{ r.isDone }}" hint-placeholder-val="{{ false }}"><span class="pl" style="background: #DDEFE7; color: #0E5A46">Feito</span></sc-if></li>
+</sc-for>
+</ol>
+</div>
+</sc-if>
 <div class="{{ ovCls }}" role="status"><div><div class="ovt">{{ ovHead }}</div><div class="sub" style="font-size: 15px; color: #46524D">{{ ovSub }}</div></div><button type="button" class="btn pri" onClick="{{ ovGo }}">{{ ovBtn }}</button></div>
 <div class="k4">
 <sc-for list="{{ ovKpis }}" as="k" hint-placeholder-count="4">
@@ -1393,6 +1463,19 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 </div>
 </div>
 </sc-if>
+<sc-if value="{{ glShow }}" hint-placeholder-val="{{ false }}">
+<div class="ovl mid">
+<button type="button" class="ovb" aria-label="Fechar" onClick="{{ glGo }}"></button>
+<div class="dlg hlp" role="dialog" aria-label="Glossário">
+<div class="rw" style="align-items: center"><div><h2>Glossário</h2><div class="sub">As palavras que este console usa, em uma linha cada.</div></div><button type="button" class="btn sm" onClick="{{ glGo }}">Fechar</button></div>
+<dl class="gls">
+<sc-for list="{{ glRows }}" as="g" hint-placeholder-count="8">
+<div><dt>{{ g.k }}</dt><dd>{{ g.v }}</dd></div>
+</sc-for>
+</dl>
+</div>
+</div>
+</sc-if>
 <sc-if value="{{ dlgShow }}" hint-placeholder-val="{{ false }}">
 <div class="ovl mid">
 <button type="button" class="ovb" aria-label="Cancelar" onClick="{{ dlgNo }}"></button>
@@ -1409,8 +1492,8 @@ kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-heig
 </main>
 </div>
 </template>
-<script src="../assets/preact.min.js?v=17"></script>
-<script src="../assets/dc.js?v=17"></script>
+<script src="../assets/preact.min.js?v=18"></script>
+<script src="../assets/dc.js?v=18"></script>
 <script>
 class Component extends DCLogic {
   // SEAL demo engine v0 (illustrative). Pure functions: no DOM, no timers, no clock of its own.
@@ -1858,7 +1941,7 @@ class Component extends DCLogic {
       return;
     }
     if (k === 'Escape') {
-      if (st.dlg || st.help || st.bell || st.me) { eat(); this.setState({ dlg: null, help: false, bell: false, me: false }); return; }
+      if (st.dlg || st.help || st.bell || st.me || st.gl || st.hm) { eat(); this.setState({ dlg: null, help: false, bell: false, me: false, gl: false, hm: false }); return; }
       if (typing && tg.blur) { eat(); tg.blur(); return; }
       const go = this._go || {};
       if (view === 'cases' && st.csel && go.c) { eat(); go.c(); }
@@ -1866,7 +1949,7 @@ class Component extends DCLogic {
       return;
     }
     if (tg.id === 'knote' && k === 'Enter') { eat(); if (this._note) this._note(); return; }
-    if (typing || e.metaKey || e.ctrlKey || e.altKey || st.dlg) return;
+    if (typing || e.metaKey || e.ctrlKey || e.altKey || st.dlg || st.gl) return;
     if (k === '/') { eat(); this.palSet(true); return; }
     if (k === '?') { eat(); this.setState({ help: !st.help, bell: false, me: false }); return; }
     if (st.help) return;
@@ -2107,7 +2190,7 @@ class Component extends DCLogic {
   persist() {
     const st = this.state || {};
     let snap = '';
-    try { snap = JSON.stringify({ co: st.co, model: st.model, thr: st.thr, auto: st.auto, extra: st.extra || [], ac: st.ac || {}, lseq: st.lseq || [] }); } catch (e) { return; }
+    try { snap = JSON.stringify({ co: st.co, model: st.model, thr: st.thr, auto: st.auto, extra: st.extra || [], ac: st.ac || {}, lseq: st.lseq || [], ob: st.ob || {} }); } catch (e) { return; }
     if (snap === this._snap) return;
     this._snap = snap;
     try { localStorage.setItem('seal.demo.v1', snap); } catch (e) {}
@@ -2123,7 +2206,7 @@ class Component extends DCLogic {
       if (raw) {
         const sv = JSON.parse(raw);
         this._snap = raw;
-        this.setState({ co: sv.co, model: sv.model, thr: sv.thr, auto: sv.auto, extra: sv.extra || [], ac: sv.ac || {}, lseq: sv.lseq || [] });
+        this.setState({ co: sv.co, model: sv.model, thr: sv.thr, auto: sv.auto, extra: sv.extra || [], ac: sv.ac || {}, lseq: sv.lseq || [], ob: sv.ob || {} });
       }
     } catch (e) {}
     try {
@@ -2311,7 +2394,7 @@ class Component extends DCLogic {
     const views = ['home', 'contas', 'laudos', 'lic', 'pol', 'buy', 'diag', 'lab', 'sim', 'verify', 'story', 'cases', 'dev'];
     views.forEach((v, i) => {
       vals['nv' + i] = v === view ? 'true' : 'false';
-      vals['go' + i] = () => { this.setState({ view: v, sel: '' }); if (v === 'diag') setTimeout(() => this.drawHeat(), 80); this.afterNav(); };
+      vals['go' + i] = () => { this.setState(v === 'pol' ? { view: v, sel: '', ob: Object.assign({}, st.ob || {}, { p: true }) } : { view: v, sel: '' }); if (v === 'diag') setTimeout(() => this.drawHeat(), 80); this.afterNav(); };
     });
     vals.title = { dev: 'Integrar', cases: (st.csel ? 'Caso' : 'Casos'), home: 'Visão geral', contas: sel ? 'Conta' : 'Contas', laudos: 'Laudos', lic: 'Licenças', pol: 'Política de defesa', buy: 'Contratar a SEAL', diag: 'Testar', lab: 'Testar', sim: 'Testar', verify: 'Verificação de laudo' }[view];
     const t = 14 * 3600 + 7 * 60 + tick;
@@ -2361,7 +2444,7 @@ class Component extends DCLogic {
       { title: 'Contas de revenda atrás de um mesmo proxy', sub: 'C-0874, encerrado em novembro, laudo nº 0407', score: 911, own: 'sozinho 96', reach: '5 de 6', reachS: '29 contas', lrn: '31%', lrnS: 'aprendido, depois licenciado', stage: 4 },
       { title: 'Contas de plano estudantil abertas em lote', sub: 'C-0851, encerrado em novembro, laudo nº 0398', score: 842, own: 'sozinho 131', reach: '4 de 6', reachS: '52 contas', lrn: '12%', lrnS: 'aprendido, depois bloqueado', stage: 5 }
     ];
-    const openCase = (x) => () => { this.setState({ view: 'cases', sel: '', csel: x.c.camp }); this.afterNav(); };
+    const openCase = (x) => () => { this.setState({ view: 'cases', sel: '', csel: x.c.camp, ob: Object.assign({}, st.ob || {}, { c: true }) }); this.afterNav(); };
     const rowOf = (x) => ({
       title: x.meta.title, sub: x.meta.id + ', conta principal ' + x.c.lead + ', vista pela primeira vez em ' + dayOf(x.c.firstSeen / 1440),
       score: String(x.c.score), own: 'sozinho ' + x.c.own, col: riskColor(x.c.score),
@@ -2895,7 +2978,7 @@ class Component extends DCLogic {
     vals.resetAll = () => {
       try { localStorage.removeItem('seal.demo.v1'); } catch (e) {}
       this._snap = '';
-      this.setState({ tour: 0, net: true, sa: 5, sq: 1, sp: 5, vq: '', vres: '', view: 'home', sel: '', ac: {}, extra: [], lseq: [], thr: 800, auto: false, co: undefined, model: undefined, diag: null, logText: '', imported: false, tick: 0, sent: false, dlg: null, pal: false, bell: false, me: false, help: false, evSeen: 0, cs: '', cd: -1, cq: '', cqi: undefined, csel: '', cf: 'open', toastUndo: false, pw: undefined, pr: undefined, labText: undefined, labTab: 'a', wmId: undefined, wmText: undefined, wmCheck: '', toast: '' });
+      this.setState({ tour: 0, net: true, sa: 5, sq: 1, sp: 5, vq: '', vres: '', view: 'home', sel: '', ac: {}, extra: [], lseq: [], thr: 800, auto: false, co: undefined, model: undefined, diag: null, logText: '', imported: false, tick: 0, sent: false, ob: {}, gl: false, hm: false, dlg: null, pal: false, bell: false, me: false, help: false, evSeen: 0, cs: '', cd: -1, cq: '', cqi: undefined, csel: '', cf: 'open', toastUndo: false, pw: undefined, pr: undefined, labText: undefined, labTab: 'a', wmId: undefined, wmText: undefined, wmCheck: '', toast: '' });
     };
     const co = typeof st.co === 'string' ? st.co : 'Banco Aurora';
     const model = typeof st.model === 'string' ? st.model : 'Aurora Crédito 4';
@@ -2935,13 +3018,13 @@ class Component extends DCLogic {
     vals.bellSub = uxEv.length + (uxEv.length === 1 ? ' evento' : ' eventos');
     vals.bellOn = st.bell ? 'true' : 'false';
     vals.bellShow = !!st.bell;
-    vals.bellGo = () => this.setState({ bell: !st.bell, me: false, evSeen: uxEv.length });
+    vals.bellGo = () => this.setState({ bell: !st.bell, me: false, hm: false, evSeen: uxEv.length });
     vals.meOn = st.me ? 'true' : 'false';
     vals.meShow = !!st.me;
-    vals.meGo = () => this.setState({ me: !st.me, bell: false });
-    vals.popClose = () => this.setState({ bell: false, me: false });
+    vals.meGo = () => this.setState({ me: !st.me, bell: false, hm: false });
+    vals.popClose = () => this.setState({ bell: false, me: false, hm: false });
     vals.helpShow = !!st.help;
-    vals.helpGo = () => this.setState({ help: !st.help, me: false, bell: false });
+    vals.helpGo = () => this.setState({ help: !st.help, me: false, bell: false, hm: false });
     const uxKb = (t, keys) => ({ t: t, k: keys.map((c) => ({ c: c })) });
     vals.helpRows = [
       uxKb('Buscar ou ir para', [vals.palKey]), uxKb('Buscar, alternativa', ['/']), uxKb('Visão geral', ['g', 'o']), uxKb('Casos', ['g', 'c']), uxKb('Contas', ['g', 'a']), uxKb('Laudos', ['g', 'r']),
@@ -2949,6 +3032,81 @@ class Component extends DCLogic {
       uxKb('Abrir o caso selecionado', ['Enter']), uxKb('Voltar, ou fechar um painel', ['Esc']), uxKb('Esta lista', ['?'])
     ];
     vals.resetAsk = () => this.setState({ me: false, dlg: { k: 'reset' } });
+    // guidance: a getting-started list on the overview, a short explanation on each page, a glossary
+    const gdOb = st.ob || {};
+    const gdSet = (patch, more) => this.setState(Object.assign({ ob: Object.assign({}, gdOb, patch), hm: false, me: false }, more || {}));
+    const gdTop = openCases[0] || cases[0];
+    const gdDef = cases.filter((x) => x.stage === 2)[0] || gdTop;
+    const gdDone = [true, !!gdOb.c, cases.some((x) => x.stage >= 2), cases.some((x) => x.s.laudo === 2), !!gdOb.p];
+    const gdN = gdDone.filter((x) => x).length;
+    const gdCur = gdDone.indexOf(false);
+    const gdSteps = [
+      ['Ver o que está acontecendo', 'Esta página mostra o seu tráfego e quanto dele é alguém copiando o ' + model + '.', '', null],
+      ['Abrir um caso', 'Um caso é uma campanha de cópia. Abra o mais urgente para ver por que a SEAL o sinalizou.', 'Abrir o primeiro caso', gdTop ? openCase(gdTop) : vals.goCases],
+      ['Defender o seu modelo', 'No caso, ligue a saída defensiva: o copiador continua recebendo respostas, com o raciocínio embaralhado.', 'Ir para o caso', gdTop ? openCase(gdTop) : vals.goCases],
+      ['Obter a prova', 'Emita um laudo de procedência: uma verificação neutra de que um modelo suspeito aprendeu com o seu.', 'Ir para o caso', gdDef ? openCase(gdDef) : vals.goCases],
+      ['Definir as regras', 'Na Política, escolha quando a SEAL age sozinha e quando ela pergunta a você.', 'Abrir a Política', vals.go4]
+    ];
+    vals.obShow = view === 'home' && !gdOb.h;
+    vals.obT = gdCur < 0 ? 'Você viu o essencial da SEAL' : 'Novo por aqui? Veja o que a SEAL faz em cinco passos';
+    vals.obS = gdCur < 0 ? 'Ver, decidir, defender, provar e definir as regras. Agora teste com o seu próprio tráfego em Testar.' : 'Cada passo usa as telas reais. Faça em qualquer ordem, ou pule.';
+    vals.obP = gdN + ' de 5 feitos';
+    vals.obW = (gdN / 5 * 100) + '%';
+    vals.obRows = gdSteps.map((g, i) => ({
+      t: g[0], s: g[1], b: g[2], go: g[3] || (() => {}), mark: gdDone[i] ? '\u2713' : String(i + 1), cls: gdDone[i] ? 'dn' : i === gdCur ? 'cu' : '',
+      hasBtn: !gdDone[i] && !!g[3], bcls: i === gdCur ? 'btn sm pri' : 'btn sm', isDone: gdDone[i]
+    }));
+    vals.obHide = () => gdSet({ h: true });
+    vals.obOpen = () => gdSet({ h: false }, { view: 'home', sel: '', csel: '' });
+    vals.obChip = view === 'home' && !!gdOb.h;
+    vals.obChipT = gdCur < 0 ? 'Primeiros passos, concluído' : 'Primeiros passos, ' + gdN + ' de 5';
+    const gdKey = view === 'cases' ? (st.csel ? 'case' : 'cases') : view === 'contas' ? (sel ? '' : 'contas') : view === 'diag' || view === 'lab' || view === 'sim' ? 'test' : view;
+    const gdPg = {
+      cases: ['Para que serve a fila', 'Cada linha é uma campanha de cópia: todas as contas com a mesma impressão digital. A SEAL ordena por urgência. Abra uma linha para decidir o que fazer.',
+        [['Nota', 'o quanto a SEAL tem certeza, de 0 a 1000.'], ['Alcance', 'quantos provedores viram a mesma campanha.'], ['Clone', 'quanto do ' + model + ' o copiador já aprendeu.']]],
+      'case': ['Como trabalhar um caso', 'Esta tela tem tudo sobre uma campanha e sempre oferece o próximo passo.',
+        [['Ler', 'por que a nota é alta, com a rede e sem ela.'], ['Agir', 'use o botão escuro para observar, defender, provar, licenciar e encerrar.'], ['Bloquear', 'só se você não quiser uma licença deste copiador.']]],
+      contas: ['Para que serve esta lista', 'Todas as contas que chamam o ' + model + ', uma por linha, em ordem de risco de cópia. Os casos agrupam contas em campanhas; aqui você vê uma a uma.',
+        [['Risco de cópia', 'a mesma nota de 0 a 1000 usada nos casos.'], ['Estado', 'o que a SEAL está fazendo com a conta agora.']]],
+      laudos: ['Para que serve um laudo', 'O laudo de procedência é a prova: um terceiro neutro compara um modelo suspeito com a marca invisível nas suas respostas.',
+        [['Emitido', 'a partir de um caso, depois que a defesa está ligada.'], ['Conferido', 'por qualquer pessoa, em uma página pública, com o número do laudo.']]],
+      lic: ['Para que serve uma licença', 'Uma licença de destilação transforma um copiador em cliente: ele continua aprendendo com o ' + model + ', e paga por isso.',
+        [['Oferecida', 'a partir de um caso, quando um laudo prova a cópia.'], ['Listada aqui', 'quem paga, quanto e desde quando.']]],
+      pol: ['Para que serve a Política', 'Aqui você define as regras: a partir de que nota a SEAL observa uma conta, pergunta ao seu time ou embaralha as respostas sozinha.',
+        [['Mover', 'mude um limiar e o gráfico mostra o que ele teria feito nos últimos 30 dias.'], ['Manter', 'clientes embaralhados por engano em zero.']]],
+      dev: ['Para que serve esta página', 'Esta página é para os seus engenheiros. A SEAL se conecta com uma chamada antes de cada resposta e devolve uma nota e uma ação.',
+        [['Testar', 'no playground, escolha uma conta, envie a chamada e leia a resposta.'], ['Conferir', 'o que sai dos seus sistemas, só posições e contagens, nunca o texto.']]],
+      test: ['Para que serve esta área', 'Um lugar seguro para testar a SEAL sem mexer em nada real.',
+        [['O seu tráfego', 'cole um trecho de log e veja a nota de cada conta.'], ['Embaralhar e marcar', 'veja o que a defesa faz com uma resposta.'], ['Fazer o papel do copiador', 'monte um ataque e veja quem percebe.']]]
+    }[gdKey];
+    const gdTips = gdOb.t || {};
+    vals.pgHas = !!gdPg;
+    vals.pgShow = !!gdPg && !gdTips[gdKey];
+    vals.pgChip = !!gdPg && !!gdTips[gdKey];
+    vals.pgT = gdPg ? gdPg[0] : '';
+    vals.pgB = gdPg ? gdPg[1] : '';
+    vals.pgItems = gdPg ? gdPg[2].map((x) => ({ k: x[0] + ':', v: x[1] })) : [];
+    vals.pgHide = () => gdSet({ t: Object.assign({}, gdTips, { [gdKey]: true }) });
+    vals.pgOpen = () => gdSet({ t: Object.assign({}, gdTips, { [gdKey]: false }) });
+    vals.hmOn = st.hm ? 'true' : 'false';
+    vals.hmShow = !!st.hm;
+    vals.hmGo = () => this.setState({ hm: !st.hm, bell: false, me: false });
+    vals.glShow = !!st.gl;
+    vals.glGo = () => this.setState({ gl: !st.gl, hm: false, me: false });
+    vals.glRows = [
+      ['Nota', 'O quanto a SEAL tem certeza de que uma conta está copiando o seu modelo, de 0 a 1000. Soma cinco sinais.'],
+      ['Impressão digital', 'O padrão que uma campanha deixa no jeito de perguntar. A SEAL o reconhece entre provedores sem ver o texto.'],
+      ['Caso', 'Uma campanha de cópia: todas as contas com a mesma impressão digital.'],
+      ['Rede', 'Os provedores que compartilham impressões digitais pela SEAL. Uma campanha dividida entre eles é invisível para cada um sozinho.'],
+      ['Alcance', 'Quantos provedores da rede viram a mesma campanha.'],
+      ['Clone', 'O modelo que o copiador está treinando. O avanço do clone é quanto do seu modelo ele já aprendeu.'],
+      ['Em observação', 'O caso está aberto e as respostas não mudam, enquanto a evidência se acumula.'],
+      ['Saída defensiva', 'A conta continua recebendo a resposta certa, com o raciocínio embaralhado. Um clone treinado nela aprende ruído.'],
+      ['Marca invisível', 'Vai em cada resposta que você entrega. É o que permite ao laudo provar onde um modelo aprendeu.'],
+      ['Laudo de procedência', 'Prova, conferida por um terceiro neutro, de que um modelo suspeito aprendeu com o seu.'],
+      ['Licença de destilação', 'Um contrato que permite ao copiador continuar aprendendo com o seu modelo, pagando por isso.'],
+      ['Política', 'Os seus limiares: a partir de que nota a SEAL observa, pergunta a você ou embaralha sozinha.']
+    ].map((g) => ({ k: g[0], v: g[1] }));
     const uxDlg = st.dlg || null;
     vals.dlgShow = !!uxDlg;
     vals.dlgNo = () => this.setState({ dlg: null });
