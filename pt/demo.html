@@ -380,6 +380,126 @@ button.tr:hover{background:#F7F9F7}
 @keyframes scan{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes stamp{from{opacity:0;transform:scale(2.6) rotate(-28deg)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.pulse,.live,.fade,.scan,.stamp{animation:none}.bars span,.bars span i{transition:none}}
+:focus-visible{outline:2px solid #F26B1D;outline-offset:2px}
+.mn>.col{animation:vin .26s ease both}
+@keyframes vin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.tb{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;margin:-20px calc(-1*clamp(16px,2.6vw,34px)) 0;padding:10px clamp(16px,2.6vw,34px);background:rgba(243,246,243,.88);-webkit-backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #E1E8E3}
+.bc{display:flex;align-items:center;gap:2px;min-width:0;font-size:14px;color:#5B6862}
+.bcb{border:0;background:none;padding:6px 8px;border-radius:8px;color:#5B6862;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:240px}
+.bcb:hover{background:#E6EEE8;color:#121614}
+.bcb[aria-current="page"]{color:#121614;font-weight:600;pointer-events:none}
+.bcb+.bcb::before{content:"/";color:#A9B5AE;margin-right:10px;font-weight:400}
+.tbr{display:flex;align-items:center;gap:8px;position:relative;min-width:0}
+.tbs{display:inline-flex;align-items:center;gap:10px;height:38px;padding:0 10px 0 12px;border-radius:10px;border:1px solid #C9D3CC;background:#FFFFFF;color:#5B6862;font-size:14px;min-width:0}
+.tbs:hover{border-color:#0C362C;color:#121614}
+.tbs svg,.tbi svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tbs span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+kbd{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;line-height:1;padding:4px 6px;border-radius:6px;border:1px solid #D5DDD7;background:#F3F6F3;color:#46524D;white-space:nowrap}
+.tbl{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#5B6862;white-space:nowrap;padding:0 4px}
+.tbl b{font-weight:400;font-variant-numeric:tabular-nums;color:#121614}
+.tbi{position:relative;width:38px;height:38px;border-radius:10px;border:1px solid transparent;background:transparent;color:#46524D;display:inline-flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;flex:none}
+.tbi:hover,.tbi[aria-expanded="true"]{background:#E6EEE8;color:#121614}
+.tbi i{position:absolute;top:2px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#F26B1D;color:#121614;font-size:11px;font-weight:700;font-style:normal;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.tba{width:36px;height:36px;border-radius:50%;border:0;background:#0C362C;color:#F6F8F5;font-size:13px;font-weight:600;flex:none}
+.tba:hover,.tba[aria-expanded="true"]{background:#17584A}
+.ph{display:flex;align-items:flex-end;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+.ph h1{margin:0;font-weight:500;font-size:26px;letter-spacing:-.02em}
+.ph.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.app.story .ph,.app.pub .tb{display:none!important}
+.popbg{position:fixed;inset:0;z-index:44;border:0;background:transparent;cursor:default}
+.pop{position:absolute;right:0;top:calc(100% + 10px);z-index:45;width:min(380px,calc(100vw - 32px));background:#FFFFFF;border:1px solid #D5DDD7;border-radius:14px;box-shadow:0 24px 50px -24px rgba(12,54,44,.55);padding:6px;display:flex;flex-direction:column;animation:vin .16s ease both}
+.poph{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 10px 8px;font-weight:600}
+.popi{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;align-items:start;width:100%;text-align:left;border:0;background:transparent;border-radius:10px;padding:9px 10px;font-size:14px;color:#121614;text-decoration:none;box-sizing:border-box}
+.popi:hover{background:#F3F6F3}
+.popi>i{width:8px;height:8px;border-radius:50%;margin-top:6px}
+.popi.one{grid-template-columns:minmax(0,1fr);font-size:15px;min-height:40px;align-items:center}
+.popu{padding:10px 10px 12px;border-bottom:1px solid #E1E8E3;margin-bottom:6px}
+.ovl{position:fixed;inset:0;z-index:80;display:flex;justify-content:center;align-items:flex-start;padding:12vh 16px 16px;box-sizing:border-box}
+.ovl.mid{align-items:center;padding:16px}
+.ovb{position:absolute;inset:0;border:0;background:rgba(8,38,32,.44);-webkit-backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);cursor:default;animation:ovin .16s ease both}
+@keyframes ovin{from{opacity:0}to{opacity:1}}
+.pal,.dlg{position:relative;width:min(640px,100%);background:#FFFFFF;border-radius:16px;box-shadow:0 40px 80px -30px rgba(8,38,32,.75);display:flex;flex-direction:column;overflow:hidden;animation:vin .18s ease both}
+.palq{display:flex;align-items:center;gap:12px;padding:0 16px;border-bottom:1px solid #E1E8E3;color:#5B6862}
+.palq svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
+.palq input{flex:1;min-width:0;height:56px;border:0;outline:0;background:transparent;font:inherit;font-size:18px;color:#121614}
+.pall{max-height:min(52vh,430px);overflow-y:auto;padding:6px;display:flex;flex-direction:column}
+.palg{font-size:13px;color:#5B6862;padding:10px 10px 4px}
+.pali{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;width:100%;text-align:left;border:0;background:transparent;border-radius:10px;padding:9px 10px;font-size:15px;color:#121614;border-left:3px solid transparent}
+.pali span.sub{grid-column:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pali b{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pali kbd{grid-column:2;grid-row:1 / span 2}
+.pali:hover{background:#F3F6F3}
+.pali[aria-selected="true"]{background:#E6EEE8;border-left-color:#0C362C}
+.palf{display:flex;gap:16px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid #E1E8E3;font-size:13px;color:#5B6862;background:#F7F9F7}
+.palf span{display:inline-flex;align-items:center;gap:6px}
+.dlg{width:min(460px,100%);padding:22px;gap:14px}
+.dlg h2{margin:0;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.dlga{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;padding-top:6px}
+.btn.dngf{background:#B84408;border-color:#B84408;color:#FFFFFF}
+.btn.dngf:hover{background:#9A3A08}
+.hlp{width:min(560px,100%);padding:22px;gap:16px}
+.hlpg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px}
+.hlpg div{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:6px 0;border-bottom:1px solid #EEF2EE}
+.hlpg span{display:inline-flex;gap:4px}
+.toast{display:flex;align-items:center;gap:14px}
+.toast button{border:0;background:rgba(255,255,255,.14);color:#F6F8F5;border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600;flex:none}
+.toast button:hover{background:rgba(255,255,255,.26)}
+.nvg{font-size:12px;color:#7C8983;padding:12px 12px 4px;letter-spacing:.01em}
+.nvg:first-child{padding-top:0}
+.nv{min-height:40px;font-size:15px}
+.kpi{position:relative;gap:6px;overflow:hidden}
+.spk{display:block;width:100%;height:30px;margin-top:6px}
+.spk polyline{fill:none;stroke:#0C362C;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.spk.or polyline{stroke:#F26B1D}
+.kpb{height:6px;border-radius:3px;background:#E6EEE8;margin-top:18px;overflow:hidden}
+.kpb i{display:block;height:100%;border-radius:3px;background:#F26B1D;transition:width .9s ease}
+.kps{display:flex;gap:4px;margin-top:18px;height:6px}
+.kps i{flex:1;border-radius:3px;background:#E6EEE8}
+.bars span{position:relative}
+.bars span b{display:none;position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);z-index:5;background:#0C362C;color:#F6F8F5;font-weight:400;font-size:13px;line-height:1.35;padding:7px 10px;border-radius:8px;white-space:nowrap;pointer-events:none;font-variant-numeric:tabular-nums}
+.bars span:hover{filter:brightness(.93)}
+.bars span:hover b{display:block}
+.bars span.tl b{left:0;transform:none}
+.bars span.tr2 b{left:auto;right:0;transform:none}
+.bax{display:flex;justify-content:space-between;font-size:12px;color:#7C8983;font-variant-numeric:tabular-nums;margin-top:-4px}
+.lvt{display:flex;flex-direction:column}
+.lvr{display:grid;grid-template-columns:74px minmax(0,1fr) 52px 86px;gap:10px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid #EEF2EE;background:transparent;padding:8px 2px;font-size:14px;color:#121614;font-variant-numeric:tabular-nums}
+.lvr:hover{background:#F7F9F7}
+.lvr span:first-child{color:#5B6862}
+.lvr b{font-weight:500;text-align:right}
+.lvr .pl{justify-self:end;font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:12px}
+.lvr.n0,.lvr.n1{animation:lvin0 .5s ease both}
+.lvr.n1{animation-name:lvin1}
+@keyframes lvin0{from{background:#E6EEE8}to{background:transparent}}
+@keyframes lvin1{from{background:#E6EEE8}to{background:transparent}}
+.plc{display:flex;flex-direction:column}
+.plc div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #EEF2EE;font-size:15px}
+.plc div:first-child{border-top:0}
+.plc b{font-weight:500;font-variant-numeric:tabular-nums}
+.ovc{display:flex;flex-direction:column;gap:16px;min-width:0}
+.cqtb{display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap}
+.cqs2{position:relative;flex:1;min-width:200px;max-width:380px}
+.cqs2 svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);fill:none;stroke:#5B6862;stroke-width:1.9;stroke-linecap:round;pointer-events:none}
+.cqs2 input{width:100%;height:44px;box-sizing:border-box;border-radius:10px;border:1px solid #C9D3CC;background:#FFFFFF;padding:0 12px 0 38px;font:inherit;font-size:15px;color:#121614}
+.cqh button{border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.cqh button:hover{color:#121614}
+.cqh button[aria-sort="ascending"],.cqh button[aria-sort="descending"]{color:#121614;font-weight:600}
+.cqh button i{font-style:normal;font-size:11px;width:10px}
+.cqr.on{background:#EEF4EF;box-shadow:inset 3px 0 0 #0C362C}
+.cqr .av,.asg .av{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#0C362C;color:#F6F8F5;font-size:10px;font-weight:600;margin-left:6px;vertical-align:middle}
+.asg{display:inline-flex;align-items:center;gap:8px;border:1px solid #C9D3CC;background:#FFFFFF;border-radius:999px;padding:5px 12px 5px 6px;font-size:14px;color:#121614;margin-top:10px}
+.asg:hover{background:#F3F6F3}
+.asg .av{margin:0}
+.asg .av.no{background:#E6EEE8;color:#5B6862}
+.knt{display:flex;gap:8px;padding-top:4px}
+.knt input{flex:1;min-width:0;height:44px;box-sizing:border-box;border-radius:10px;border:1px solid #C9D3CC;background:#FFFFFF;padding:0 12px;font:inherit;font-size:15px}
+.bk{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:6px 8px 6px 2px;border-radius:8px;color:#46524D;font-size:15px}
+.bk:hover{color:#121614;background:#E6EEE8}
+.bk svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1100px){.tbl{display:none}}
+@media(max-width:820px){.tb{position:static;margin:0;padding:0;background:none;border:0;-webkit-backdrop-filter:none;-webkit-backdrop-filter:none;backdrop-filter:none}.bc{display:none}.tbr{flex:1}.tbs{flex:1}.tbs kbd,.tbi.hk{display:none}.pop{position:fixed;left:12px;right:12px;top:118px;width:auto}.ovl{padding:72px 12px 12px}.hlpg{grid-template-columns:minmax(0,1fr)}.pali kbd,.palf{display:none}.lvr{grid-template-columns:66px minmax(0,1fr) 44px 78px;gap:8px;font-size:13px}.cqs2{max-width:none;flex-basis:100%}}
+@media(max-width:420px){.tbr .btn.cta{padding:0 10px}}
+@media(prefers-reduced-motion:reduce){.mn>.col,.pop,.pal,.dlg,.ovb,.lvr.n0,.lvr.n1{animation:none}}
 @media(max-width:1000px){.k4{grid-template-columns:repeat(2,minmax(0,1fr))}.g21,.g21a,.g21b,.g2{grid-template-columns:minmax(0,1fr)}.lab2{grid-template-columns:minmax(0,1fr)}.larr{padding:0;transform:rotate(90deg)}.g3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.sb{position:sticky;top:0;z-index:30;height:auto;flex-direction:row;align-items:center;gap:4px;padding:8px 0 8px 10px;border-right:0;border-bottom:1px solid #E1E8E3}.sb .hidem{display:none!important}.sbl{flex:none}.sbl span{display:none}.nvs{flex-direction:row;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;padding:2px 28px 2px 0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent)}.nvs::-webkit-scrollbar{display:none}.nv{width:auto;white-space:nowrap;flex:none;min-height:40px;padding:0 12px;font-size:15px;gap:8px}.nv svg{width:18px;height:18px}.bdg{margin-left:2px}.g3{grid-template-columns:minmax(0,1fr)}.mn{padding:16px 16px 32px}.inp,.ta{font-size:16px}.toast{left:16px;right:16px;bottom:16px;max-width:none}}
 @media(max-width:700px){.tr{grid-template-columns:minmax(0,1fr) 56px 112px;min-width:0;gap:10px;padding:12px 14px}.tr>:nth-child(2),.tr>:nth-child(3),.tr>:nth-child(6){display:none}.tr .rkb{display:none}.tr .rk{justify-content:flex-end}.tr.tr4{grid-template-columns:minmax(0,1.2fr) 1fr 1fr;min-width:0}.tr.tr4>:nth-child(2),.tr.tr4>:nth-child(3){display:block}.tr.tr4>:nth-child(4){display:none}.kv{font-size:25px}.ldg{font-size:16px}.card{padding:16px}}
@@ -421,13 +541,17 @@ button.tr:hover{background:#F7F9F7}
 <nav class="lsw lt" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"></circle><path d="M3.4 12h17.2M12 3.4c2.7 2.9 2.7 14.300 0 17.200M12 3.400c-2.700 2.900-2.700 14.300 0 17.200"></path></svg><a lang="en" hreflang="en" href="../demo.html" aria-label="English">EN</a><span lang="pt-BR" aria-current="true" aria-label="Português (Brasil)">PT</span></nav>
 <div class="org hidem"><i>{{ coIni }}</i><div style="min-width: 0"><div style="font-weight: 600; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ co }}</div><div class="sub" style="font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ model }}</div></div></div>
 <nav class="nvs" aria-label="Console">
+<div class="nvg hidem">Monitorar</div>
 <button type="button" class="nv" aria-current="{{ nv0 }}" onClick="{{ go0 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"></path></svg>Visão geral</button>
 <button type="button" class="nv" aria-current="{{ nv11 }}" onClick="{{ goCases }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"></path></svg>Casos<span class="bdg" style="display: {{ cBdgDisp }}">{{ cBdg }}</span></button>
 <button type="button" class="nv" aria-current="{{ nv1 }}" onClick="{{ go1 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6M16 5.200a3.400 3.400 0 0 1 0 5.600M18 14.600c1.800.9 3 2.900 3 5.400"></path></svg>Contas<span class="bdg" style="display: {{ bdgDisp }}">{{ bdg }}</span></button>
+<div class="nvg hidem">Evidência</div>
 <button type="button" class="nv" aria-current="{{ nv2 }}" onClick="{{ go2 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 14.500l2 2 4-4"></path></svg>Laudos</button>
 <button type="button" class="nv" aria-current="{{ nv3 }}" onClick="{{ go3 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M8 15h4"></path></svg>Licenças</button>
+<div class="nvg hidem">Configurar</div>
 <button type="button" class="nv" aria-current="{{ nv4 }}" onClick="{{ go4 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg>Política</button>
 <button type="button" class="nv" aria-current="{{ nv12 }}" onClick="{{ go12 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"></path></svg>Integrar</button>
+<div class="nvg hidem">Explorar</div>
 <button type="button" class="nv" aria-current="{{ nvTest }}" onClick="{{ go6 }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3M7.500 15h9"></path></svg>Testar</button>
 <button type="button" class="nv" aria-current="false" onClick="{{ goStory }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"></path></svg>Roteiro guiado</button>
 </nav>
@@ -440,10 +564,41 @@ button.tr:hover{background:#F7F9F7}
 </aside>
 
 <main class="mn">
-<div class="mnh" style="display: flex; align-items: center; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap">
-<h1 style="margin: 0; font-weight: 500; font-size: 26px; letter-spacing: -0.02em">{{ title }}</h1>
-<div style="display: flex; align-items: center; gap: 16px; font-size: 14px; color: #5B6862"><span style="display: inline-flex; align-items: center; gap: 8px"><span class="live" aria-hidden="true"></span>Ao vivo, <span style="font-variant-numeric: tabular-nums; color: #121614">{{ clock }}</span></span><button type="button" class="btn cta" onClick="{{ go5 }}" style="min-height: 38px; padding: 0 14px; font-size: 14px">Contratar a SEAL</button></div>
+<div class="mnh tb">
+<nav class="bc" aria-label="Caminho">
+<sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="2">
+<button type="button" class="bcb" aria-current="{{ c.cur }}" onClick="{{ c.go }}">{{ c.t }}</button>
+</sc-for>
+</nav>
+<div class="tbr">
+<button type="button" class="tbs" id="tbs" onClick="{{ palOpen }}" aria-label="Buscar ou ir para"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.500 4.500"></path></svg><span>Buscar ou ir para</span><kbd>{{ palKey }}</kbd></button>
+<span class="tbl"><span class="live" aria-hidden="true"></span>Ao vivo, <b>{{ clock }}</b></span>
+<button type="button" class="tbi" aria-label="{{ bellAria }}" aria-expanded="{{ bellOn }}" onClick="{{ bellGo }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 20.500h4"></path></svg><sc-if value="{{ bellHas }}" hint-placeholder-val="{{ true }}"><i>{{ bellN }}</i></sc-if></button>
+<button type="button" class="tbi hk" aria-label="Atalhos de teclado" onClick="{{ helpGo }}">?</button>
+<button type="button" class="btn cta" onClick="{{ go5 }}" style="min-height: 38px; padding: 0 14px; font-size: 14px">Contratar a SEAL</button>
+<button type="button" class="tba" aria-label="Seu menu" aria-expanded="{{ meOn }}" onClick="{{ meGo }}">MC</button>
+<sc-if value="{{ bellShow }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="popbg" aria-label="Fechar" onClick="{{ popClose }}"></button>
+<div class="pop" role="dialog" aria-label="Atividade">
+<div class="poph"><span>Atividade</span><span class="sub" style="font-weight: 400">{{ bellSub }}</span></div>
+<sc-for list="{{ bellRows }}" as="e" hint-placeholder-count="4">
+<button type="button" class="popi" onClick="{{ e.go }}"><i style="background: {{ e.col }}"></i><span><span style="display: block">{{ e.x }}</span><span class="sub" style="font-size: 13px">{{ e.s }}</span></span></button>
+</sc-for>
 </div>
+</sc-if>
+<sc-if value="{{ meShow }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="popbg" aria-label="Fechar" onClick="{{ popClose }}"></button>
+<div class="pop" role="dialog" aria-label="Seu menu" style="width: min(280px, calc(100vw - 32px))">
+<div class="popu"><div style="font-weight: 600">Marina Costa</div><div class="sub">Analista de fraude, {{ co }}</div></div>
+<button type="button" class="popi one" onClick="{{ helpGo }}">Atalhos de teclado</button>
+<button type="button" class="popi one" onClick="{{ goStory }}">Rever o roteiro guiado</button>
+<button type="button" class="popi one" onClick="{{ resetAsk }}">Reiniciar a demo</button>
+<a class="popi one" href="./">Voltar ao site</a>
+</div>
+</sc-if>
+</div>
+</div>
+<div class="{{ phCls }}"><div><h1>{{ title }}</h1><div class="sub">{{ titleSub }}</div></div></div>
 
 <sc-if value="{{ vStory }}" hint-placeholder-val="{{ true }}">
 <div class="stb">
@@ -595,19 +750,35 @@ button.tr:hover{background:#F7F9F7}
 <div class="{{ ovCls }}" role="status"><div><div class="ovt">{{ ovHead }}</div><div class="sub" style="font-size: 15px; color: #46524D">{{ ovSub }}</div></div><button type="button" class="btn pri" onClick="{{ ovGo }}">{{ ovBtn }}</button></div>
 <div class="k4">
 <sc-for list="{{ ovKpis }}" as="k" hint-placeholder-count="4">
-<div class="card" style="gap: 6px"><div class="lbl">{{ k.l }}</div><div class="kv">{{ k.v }}</div><div class="sub">{{ k.s }}</div></div>
+<div class="card kpi"><div class="lbl">{{ k.l }}</div><div class="kv">{{ k.v }}</div><div class="sub">{{ k.s }}</div>
+<sc-if value="{{ k.hasSp }}" hint-placeholder-val="{{ true }}"><svg class="{{ k.spCls }}" viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><polyline points="{{ k.sp }}"></polyline></svg></sc-if>
+<sc-if value="{{ k.hasPb }}" hint-placeholder-val="{{ false }}"><div class="kpb" aria-hidden="true"><i style="width: {{ k.pb }}"></i></div></sc-if>
+<sc-if value="{{ k.hasSeg }}" hint-placeholder-val="{{ false }}"><div class="kps" aria-hidden="true"><sc-for list="{{ k.seg }}" as="g" hint-placeholder-count="3"><i style="background: {{ g.c }}"></i></sc-for></div></sc-if>
+</div>
 </sc-for>
 </div>
 <div class="g21">
+<div class="ovc">
 <div class="card">
 <div class="rw"><div><div class="ct">Tráfego do {{ model }}</div><div class="sub">chamadas por minuto, últimos 30 minutos</div></div><div class="lgd"><span><i style="background: #8FD3BF"></i>clientes</span><span><i style="background: #F26B1D"></i>copiando, sem defesa</span></div></div>
-<div class="bars" aria-hidden="true">
+<div class="bars">
 <sc-for list="{{ ovBars }}" as="b" hint-placeholder-count="30">
-<span style="height: {{ b.h }}"><i style="height: {{ b.c }}"></i></span>
+<span class="{{ b.cls }}" style="height: {{ b.h }}"><i style="height: {{ b.c }}"></i><b>{{ b.t }}<br>{{ b.n }}</b></span>
 </sc-for>
 </div>
+<div class="bax" aria-hidden="true"><span>{{ ovAx0 }}</span><span>{{ ovAx1 }}</span><span>agora</span></div>
 <div class="sub">{{ ovTraffic }}</div>
 </div>
+<div class="card" style="gap: 6px">
+<div class="rw" style="align-items: center"><div><div class="ct">Decisões ao vivo</div><div class="sub">O que a SEAL responde à sua API, chamada a chamada.</div></div><span class="tbl" style="padding: 0"><span class="live" aria-hidden="true"></span>ao vivo</span></div>
+<div class="lvt">
+<sc-for list="{{ ovLive }}" as="r" hint-placeholder-count="6">
+<button type="button" class="{{ r.cls }}" onClick="{{ r.go }}"><span>{{ r.t }}</span><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ r.id }}</span><b style="color: {{ r.col }}">{{ r.score }}</b><span class="pl" style="background: {{ r.pb }}; color: {{ r.pf }}">{{ r.act }}</span></button>
+</sc-for>
+</div>
+</div>
+</div>
+<div class="ovc">
 <div class="card" style="gap: 4px">
 <div class="ct" style="padding-bottom: 8px">Casos que precisam de você</div>
 <sc-for list="{{ ovCases }}" as="c" hint-placeholder-count="3">
@@ -616,6 +787,15 @@ button.tr:hover{background:#F7F9F7}
 <sc-if value="{{ ovNone }}" hint-placeholder-val="{{ false }}"><div class="sub" style="padding: 12px 2px">Nada esperando. Casos encerrados ficam na fila.</div></sc-if>
 <div style="padding-top: 10px"><button type="button" class="btn" onClick="{{ goCases }}">Abrir a fila</button></div>
 </div>
+<div class="card" style="gap: 8px">
+<div class="rw" style="align-items: center"><div class="ct">Política em vigor</div><button type="button" class="btn" onClick="{{ go4 }}" style="min-height: 36px; padding: 0 12px; font-size: 14px">Alterar</button></div>
+<div class="plc">
+<sc-for list="{{ ovPol }}" as="p" hint-placeholder-count="4">
+<div><span>{{ p.l }}</span><b>{{ p.v }}</b></div>
+</sc-for>
+</div>
+</div>
+</div>
 </div>
 <div class="rw" style="align-items: center"><div class="ill">Todos os números desta página são calculados a partir de um mesmo fluxo simulado de chamadas. Dados ilustrativos.</div><div style="display: flex; gap: 8px; flex-wrap: wrap"><button type="button" class="btn" onClick="{{ goStory }}">Rever o roteiro guiado</button><button type="button" class="btn" onClick="{{ go6 }}">Testar o seu tráfego</button></div></div>
 </div>
@@ -623,13 +803,17 @@ button.tr:hover{background:#F7F9F7}
 
 <sc-if value="{{ vCases }}" hint-placeholder-val="{{ false }}">
 <div class="col">
-<div class="rw" style="align-items: center"><div class="seg" role="tablist" aria-label="Quais casos"><button type="button" role="tab" aria-selected="{{ cfOpen }}" onClick="{{ cfGoOpen }}">Abertos ({{ nOpen }})</button><button type="button" role="tab" aria-selected="{{ cfClosed }}" onClick="{{ cfGoClosed }}">Encerrados ({{ nClosed }})</button></div><div class="sub">Um caso é uma campanha: todas as contas com a mesma impressão digital. Em ordem de prioridade.</div></div>
+<div class="cqtb"><div class="seg" role="tablist" aria-label="Quais casos"><button type="button" role="tab" aria-selected="{{ cfOpen }}" onClick="{{ cfGoOpen }}">Abertos ({{ nOpen }})</button><button type="button" role="tab" aria-selected="{{ cfClosed }}" onClick="{{ cfGoClosed }}">Encerrados ({{ nClosed }})</button></div><label class="cqs2"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.500 4.500"></path></svg><input id="cqq" type="search" placeholder="Filtre por caso, conta ou status" aria-label="Filtrar casos" autocomplete="off"></label><span class="sub">{{ cqInfo }}</span></div>
 <div class="card cqt">
-<div class="cqh" aria-hidden="true"><span>Caso</span><span>Nota</span><span>Alcance</span><span>Clone</span><span>Estado</span></div>
-<sc-for list="{{ cRows }}" as="c" hint-placeholder-count="3">
-<button type="button" class="cqr" onClick="{{ c.open }}"><span class="cqm"><b>{{ c.title }}</b><span class="sub">{{ c.sub }}</span></span><span class="cqn"><b style="color: {{ c.col }}">{{ c.score }}</b><span class="sub">{{ c.own }}</span></span><span class="cqn"><b>{{ c.reach }}</b><span class="sub">{{ c.reachS }}</span></span><span class="cqn"><b>{{ c.lrn }}</b><span class="sub">{{ c.lrnS }}</span></span><span><span class="pl" style="background: {{ c.pb }}; color: {{ c.pf }}">{{ c.st }}</span></span></button>
+<div class="cqh">
+<sc-for list="{{ cHead }}" as="h" hint-placeholder-count="5">
+<span><button type="button" aria-sort="{{ h.sort }}" onClick="{{ h.go }}">{{ h.t }}<i aria-hidden="true">{{ h.ar }}</i></button></span>
 </sc-for>
-<sc-if value="{{ cEmpty }}" hint-placeholder-val="{{ false }}"><div class="sub" style="padding: 18px 2px">Nenhum caso aqui.</div></sc-if>
+</div>
+<sc-for list="{{ cRows }}" as="c" hint-placeholder-count="3">
+<button type="button" class="{{ c.cls }}" onClick="{{ c.open }}"><span class="cqm"><b>{{ c.title }}</b><span class="sub">{{ c.sub }}</span></span><span class="cqn"><b style="color: {{ c.col }}">{{ c.score }}</b><span class="sub">{{ c.own }}</span></span><span class="cqn"><b>{{ c.reach }}</b><span class="sub">{{ c.reachS }}</span></span><span class="cqn"><b>{{ c.lrn }}</b><span class="sub">{{ c.lrnS }}</span></span><span><span class="pl" style="background: {{ c.pb }}; color: {{ c.pf }}">{{ c.st }}</span><sc-if value="{{ c.mine }}" hint-placeholder-val="{{ false }}"><span class="av" title="Atribuído a você">MC</span></sc-if></span></button>
+</sc-for>
+<sc-if value="{{ cEmpty }}" hint-placeholder-val="{{ false }}"><div class="sub" style="padding: 18px 2px">{{ cEmptyT }}</div></sc-if>
 </div>
 <div class="ill">Notas, alcance e avanço do clone vêm do mesmo fluxo simulado da visão geral. Dados ilustrativos.</div>
 </div>
@@ -637,9 +821,9 @@ button.tr:hover{background:#F7F9F7}
 
 <sc-if value="{{ vCase }}" hint-placeholder-val="{{ false }}">
 <div class="col">
-<div><button type="button" class="btn" onClick="{{ goCases }}" style="min-height: 40px">Todos os casos</button></div>
+<div><button type="button" class="bk" onClick="{{ goCases }}"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>Todos os casos</button></div>
 <div class="card">
-<div class="rw"><div style="min-width: 0"><div class="sub">{{ kId }}</div><h2 class="cth">{{ kTitle }}</h2><div class="sub">{{ kMeta }}</div></div><div class="cta2"><button type="button" class="btn pri" aria-disabled="{{ kNextOff }}" onClick="{{ kNext }}">{{ kNextLabel }}</button><sc-if value="{{ kHasAlt }}" hint-placeholder-val="{{ true }}"><button type="button" class="btn" onClick="{{ kAlt }}">Bloquear a conta</button></sc-if></div></div>
+<div class="rw"><div style="min-width: 0"><div class="sub">{{ kId }}</div><h2 class="cth">{{ kTitle }}</h2><div class="sub">{{ kMeta }}</div><button type="button" class="asg" onClick="{{ kAsgGo }}"><span class="{{ kAsgAv }}">{{ kAsgIni }}</span>{{ kAsgT }}</button></div><div class="cta2"><button type="button" class="btn pri" aria-disabled="{{ kNextOff }}" onClick="{{ kNext }}">{{ kNextLabel }}</button><sc-if value="{{ kHasAlt }}" hint-placeholder-val="{{ true }}"><button type="button" class="btn" onClick="{{ kAlt }}">Bloquear a conta</button></sc-if></div></div>
 <ol class="stp6" aria-label="Status do caso">
 <sc-for list="{{ kSteps }}" as="p" hint-placeholder-count="6">
 <li class="{{ p.cls }}"><i></i><span>{{ p.t }}</span></li>
@@ -687,6 +871,7 @@ button.tr:hover{background:#F7F9F7}
 <li><span class="sub">{{ e.t }}</span><span>{{ e.x }}</span></li>
 </sc-for>
 </ol>
+<div class="knt"><input id="knote" type="text" placeholder="Adicione uma nota para o seu time" aria-label="Adicionar uma nota" autocomplete="off" maxlength="160"><button type="button" class="btn" onClick="{{ kNoteGo }}">Adicionar nota</button></div>
 </div>
 </div>
 </div>
@@ -1177,14 +1362,55 @@ button.tr:hover{background:#F7F9F7}
 <button type="button" class="btn cta" onClick="{{ tourNext }}">{{ tourNextLabel }}</button></div></div>
 </div>
 </sc-if>
+<sc-if value="{{ palShow }}" hint-placeholder-val="{{ false }}">
+<div class="ovl">
+<button type="button" class="ovb" aria-label="Fechar" onClick="{{ palClose }}"></button>
+<div class="pal" role="dialog" aria-label="Buscar ou ir para">
+<label class="palq"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.500 4.500"></path></svg><input id="palq" type="text" placeholder="Busque casos, contas e telas" aria-label="Busque casos, contas e telas" autocomplete="off" spellcheck="false"></label>
+<div class="pall" id="pall">
+<sc-for list="{{ palGroups }}" as="g" hint-placeholder-count="3">
+<div class="palg">{{ g.t }}</div>
+<sc-for list="{{ g.items }}" as="r" hint-placeholder-count="3">
+<button type="button" class="pali" aria-selected="{{ r.sel }}" onClick="{{ r.run }}"><b>{{ r.t }}</b><span class="sub">{{ r.s }}</span><sc-if value="{{ r.hasK }}" hint-placeholder-val="{{ false }}"><kbd>{{ r.k }}</kbd></sc-if></button>
+</sc-for>
+</sc-for>
+<sc-if value="{{ palNone }}" hint-placeholder-val="{{ false }}"><div class="sub" style="padding: 18px 10px">{{ palNoneT }}</div></sc-if>
+</div>
+<div class="palf"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd>mover</span><span><kbd>Enter</kbd>abrir</span><span><kbd>Esc</kbd>fechar</span></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ helpShow }}" hint-placeholder-val="{{ false }}">
+<div class="ovl mid">
+<button type="button" class="ovb" aria-label="Fechar" onClick="{{ helpGo }}"></button>
+<div class="dlg hlp" role="dialog" aria-label="Atalhos de teclado">
+<div class="rw" style="align-items: center"><h2>Atalhos de teclado</h2><button type="button" class="btn" onClick="{{ helpGo }}" style="min-height: 36px; padding: 0 12px; font-size: 14px">Fechar</button></div>
+<div class="hlpg">
+<sc-for list="{{ helpRows }}" as="h" hint-placeholder-count="8">
+<div>{{ h.t }}<span><sc-for list="{{ h.k }}" as="x" hint-placeholder-count="2"><kbd>{{ x.c }}</kbd></sc-for></span></div>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ dlgShow }}" hint-placeholder-val="{{ false }}">
+<div class="ovl mid">
+<button type="button" class="ovb" aria-label="Cancelar" onClick="{{ dlgNo }}"></button>
+<div class="dlg" role="alertdialog" aria-label="{{ dlgT }}">
+<h2>{{ dlgT }}</h2>
+<div style="font-size: 15px; color: #46524D">{{ dlgB }}</div>
+<div class="dlga"><button type="button" class="btn" onClick="{{ dlgNo }}">Cancelar</button><button type="button" class="{{ dlgCls }}" id="dlgok" onClick="{{ dlgYes }}">{{ dlgOk }}</button></div>
+</div>
+</div>
+</sc-if>
 <sc-if value="{{ hasToast }}" hint-placeholder-val="{{ false }}">
-<div class="toast" role="status">{{ toast }}</div>
+<div class="toast" role="status"><span>{{ toast }}</span><sc-if value="{{ toastUndo }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ undoGo }}">Desfazer</button></sc-if></div>
 </sc-if>
 </main>
 </div>
 </template>
-<script src="../assets/preact.min.js?v=15"></script>
-<script src="../assets/dc.js?v=15"></script>
+<script src="../assets/preact.min.js?v=17"></script>
+<script src="../assets/dc.js?v=17"></script>
 <script>
 class Component extends DCLogic {
   // SEAL demo engine v0 (illustrative). Pure functions: no DOM, no timers, no clock of its own.
@@ -1586,13 +1812,78 @@ class Component extends DCLogic {
     const cur = this.acc(id);
     const next = Object.assign({}, cur, patch);
     if (text) next.log = [{ t: this.clock(), x: text }].concat(cur.log || []);
+    // what can be taken back: everything except a report, which is already with the third party
+    const undo = !!text && !('laudo' in patch) && !(st.tour > 0);
+    if (undo) this._undo = { ac: st.ac || {} };
     this.setState({ ac: Object.assign({}, st.ac || {}, { [id]: next }) });
-    if (text) this.toast(text);
+    if (text) this.toast(text, undo);
   }
-  toast(text) {
-    this.setState({ toast: text });
+  toast(text, undo) {
+    this.setState({ toast: text, toastUndo: !!undo });
     clearTimeout(this._toastT);
-    this._toastT = setTimeout(() => { if (!this._gone) this.setState({ toast: '' }); }, 3200);
+    this._toastT = setTimeout(() => { if (!this._gone) this.setState({ toast: '', toastUndo: false }); }, undo ? 6000 : 3200);
+  }
+  palSet(on, back) {
+    this.setState({ pal: !!on, pq: '', pi: 0, bell: false, me: false, help: false });
+    if (on) setTimeout(() => { const el = document.getElementById('palq'); if (el) { el.value = ''; el.focus(); } }, 30);
+    else if (back) setTimeout(() => { const el = document.getElementById('tbs'); if (el && el.offsetParent) el.focus(); }, 30);
+  }
+  onInp(e) {
+    const tg = e.target || {};
+    if (tg.id === 'palq') this.setState({ pq: tg.value || '', pi: 0 });
+    else if (tg.id === 'cqq') this.setState({ cq: tg.value || '', cqi: undefined });
+  }
+  onKey(e) {
+    const st = this.state || {};
+    const view = st.view || 'story';
+    if (view === 'story' || view === 'verify') return;
+    const tg = e.target || {};
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName || '') || !!tg.isContentEditable;
+    const k = e.key;
+    // handled keys stop here, so a page that embeds the demo does not also act on them
+    const eat = () => { e.preventDefault(); e.stopPropagation(); };
+    if ((e.metaKey || e.ctrlKey) && (k === 'k' || k === 'K')) { eat(); this.palSet(!st.pal); return; }
+    if (st.pal) {
+      const list = this._pal || [];
+      const n = list.length;
+      const move = (d) => {
+        const i = n ? ((st.pi || 0) + d + n) % n : 0;
+        this.setState({ pi: i });
+        setTimeout(() => { const el = document.querySelector('#pall [aria-selected="true"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'nearest' }); }, 20);
+      };
+      if (k === 'Escape') { eat(); this.palSet(false, true); }
+      else if (k === 'ArrowDown') { eat(); move(1); }
+      else if (k === 'ArrowUp') { eat(); move(-1); }
+      else if (k === 'Enter') { eat(); const it = list[st.pi || 0]; if (it) { this.palSet(false); it.go(); } }
+      return;
+    }
+    if (k === 'Escape') {
+      if (st.dlg || st.help || st.bell || st.me) { eat(); this.setState({ dlg: null, help: false, bell: false, me: false }); return; }
+      if (typing && tg.blur) { eat(); tg.blur(); return; }
+      const go = this._go || {};
+      if (view === 'cases' && st.csel && go.c) { eat(); go.c(); }
+      else if (view === 'contas' && st.sel && go.a) { eat(); go.a(); }
+      return;
+    }
+    if (tg.id === 'knote' && k === 'Enter') { eat(); if (this._note) this._note(); return; }
+    if (typing || e.metaKey || e.ctrlKey || e.altKey || st.dlg) return;
+    if (k === '/') { eat(); this.palSet(true); return; }
+    if (k === '?') { eat(); this.setState({ help: !st.help, bell: false, me: false }); return; }
+    if (st.help) return;
+    if (this._g && Date.now() - this._g < 1200) {
+      this._g = 0;
+      const f = (this._go || {})[String(k).toLowerCase()];
+      if (f) { eat(); f(); }
+      return;
+    }
+    if (k === 'g') { eat(); this._g = Date.now(); return; }
+    if (view === 'cases' && !st.csel) {
+      const rows = this._rows || [];
+      const cur = typeof st.cqi === 'number' ? st.cqi : -1;
+      if (k === 'j' || k === 'ArrowDown') { eat(); this.setState({ cqi: Math.min(rows.length - 1, cur + 1) }); }
+      else if (k === 'k' || k === 'ArrowUp') { eat(); this.setState({ cqi: Math.max(0, cur - 1) }); }
+      else if (k === 'Enter' && cur >= 0 && rows[cur] && tg.tagName !== 'BUTTON' && tg.tagName !== 'A') rows[cur].open();
+    }
   }
   sample(withAttack) {
     const pad = (n) => (n < 10 ? '0' : '') + n;
@@ -1853,6 +2144,13 @@ class Component extends DCLogic {
         else setTimeout(() => { if (!this._gone) this.storyStart(); }, 60);
       }
     } catch (e) {}
+    this._onKey = (e) => { if (!this._gone) this.onKey(e); };
+    this._onInp = (e) => { if (!this._gone) this.onInp(e); };
+    // inside an embedding page a click on plain content may not give this frame the keyboard: take it, so shortcuts work
+    this._onPtr = () => { try { if (!document.hasFocus()) window.focus(); } catch (e) { /* not allowed here */ } };
+    window.addEventListener('keydown', this._onKey, true);
+    document.addEventListener('input', this._onInp);
+    document.addEventListener('pointerdown', this._onPtr);
     this._tick = setInterval(() => {
       if (this._gone) return;
       const st = this.state || {};
@@ -1873,6 +2171,9 @@ class Component extends DCLogic {
   }
   componentWillUnmount() {
     this._gone = true;
+    window.removeEventListener('keydown', this._onKey, true);
+    document.removeEventListener('input', this._onInp);
+    document.removeEventListener('pointerdown', this._onPtr);
     clearInterval(this._tick);
     clearTimeout(this._scan);
     clearTimeout(this._toastT);
@@ -2076,11 +2377,31 @@ class Component extends DCLogic {
     vals.cfGoClosed = () => this.setState({ cf: 'closed' });
     vals.nOpen = openCases.length;
     vals.nClosed = closedNow.length + past.length;
-    vals.cRows = cf === 'open' ? openCases.map(rowOf) : closedNow.map(rowOf).concat(past.map((p) => ({
-      title: p.title, sub: p.sub, score: String(p.score), own: p.own, col: riskColor(p.score), reach: p.reach, reachS: p.reachS, lrn: p.lrn, lrnS: p.lrnS,
-      st: STAGES[p.stage], pb: stageCol[p.stage][0], pf: stageCol[p.stage][1], open: vals.go2
-    })));
+    const uxRows = cf === 'open'
+      ? openCases.map((x) => Object.assign(rowOf(x), { mine: !!x.s.asg, sv: { score: x.c.score, reach: x.c.providers * 1000 + x.c.netAccounts, lrn: x.lrn, stage: x.stage } }))
+      : closedNow.map((x) => Object.assign(rowOf(x), { mine: !!x.s.asg, sv: { score: x.c.score, reach: x.c.providers * 1000 + x.c.netAccounts, lrn: x.lrn, stage: x.stage } })).concat(past.map((p) => ({
+        title: p.title, sub: p.sub, score: String(p.score), own: p.own, col: riskColor(p.score), reach: p.reach, reachS: p.reachS, lrn: p.lrn, lrnS: p.lrnS,
+        st: STAGES[p.stage], pb: stageCol[p.stage][0], pf: stageCol[p.stage][1], open: vals.go2, mine: false,
+        sv: { score: p.score, reach: parseInt(p.reach, 10) * 1000 + parseInt(p.reachS, 10), lrn: parseInt(p.lrn, 10), stage: p.stage }
+      })));
+    // sort and filter: the default order is priority (score plus how far the clone got)
+    const uxSort = st.cs || '';
+    const uxDir = st.cd === 1 ? 1 : -1;
+    const uxQ = String(st.cq || '').trim().toLowerCase();
+    let uxShown = uxRows.filter((r) => !uxQ || uxQ.split(/\s+/).every((w) => (r.title + ' ' + r.sub + ' ' + r.st).toLowerCase().indexOf(w) >= 0));
+    if (uxSort) uxShown = uxShown.slice().sort((x, y) => (x.sv[uxSort] - y.sv[uxSort]) * uxDir);
+    const uxCk = typeof st.cqi === 'number' ? Math.min(st.cqi, uxShown.length - 1) : -1;
+    uxShown.forEach((r, i) => { r.cls = i === uxCk ? 'cqr on' : 'cqr'; });
+    vals.cRows = uxShown;
+    this._rows = uxShown;
+    vals.cHead = [['Caso', ''], ['Nota', 'score'], ['Alcance', 'reach'], ['Clone', 'lrn'], ['Estado', 'stage']].map((h) => ({
+      t: h[0], sort: h[1] && uxSort === h[1] ? (uxDir === 1 ? 'ascending' : 'descending') : 'none',
+      ar: h[1] && uxSort === h[1] ? (uxDir === 1 ? '\u2191' : '\u2193') : '',
+      go: () => { if (!h[1]) this.setState({ cs: '', cd: -1 }); else this.setState({ cs: h[1], cd: uxSort === h[1] && uxDir === -1 ? 1 : -1, cqi: undefined }); }
+    }));
+    vals.cqInfo = uxQ ? uxShown.length + ' de ' + uxRows.length + ' exibidos' : uxSort ? 'Ordenado por ' + { score: 'nota', reach: 'alcance', lrn: 'avanço do clone', stage: 'status' }[uxSort] + '. Clique em Caso para voltar à prioridade.' : 'Em ordem de prioridade.';
     vals.cEmpty = vals.cRows.length === 0;
+    vals.cEmptyT = uxQ ? 'Nenhum caso corresponde a esse filtro.' : 'Nenhum caso aqui.';
     const waiting = openCases.filter((x) => x.stage === 0);
     const undef = openCases.filter((x) => x.stage < 2);
     vals.cBdg = String(waiting.length);
@@ -2186,7 +2507,7 @@ class Component extends DCLogic {
     vals.dActFg = dres ? ACT[dres.action][1] : '#46524D';
     vals.dResSub = dres ? '200 OK, ' + dres.latency_ms + ' ms' : 'Nada enviado ainda';
     vals.dExplain = dres ? ACT[dres.action][2] + ' A ação segue os limiares definidos em Política: observar ' + pw + ', revisar ' + pr + ', embaralhar ' + thr + (auto ? ', automático.' : ', manual.') : 'Escolha uma conta, envie a chamada e leia o que a sua API receberia de volta.';
-    const EV = [['Laudo nº', 'report.issued'], ['Laudo pedido', 'report.requested'], ['Licença aceita', 'license.accepted'], ['Saída defensiva ligada', 'account.scrambled'], ['Saída defensiva desligada', 'account.unscrambled'], ['bloquead', 'account.blocked'], ['Caso', 'case.status_changed']];
+    const EV = [['Nota: ', 'case.note_added'], ['Laudo nº', 'report.issued'], ['Laudo pedido', 'report.requested'], ['Licença aceita', 'license.accepted'], ['Saída defensiva ligada', 'account.scrambled'], ['Saída defensiva desligada', 'account.unscrambled'], ['bloquead', 'account.blocked'], ['Caso', 'case.status_changed']];
     const dEvs = [];
     info.forEach((r) => (r.s.log || []).forEach((e, i) => {
       const hit = EV.filter((p) => e.x.indexOf(p[0]) >= 0)[0];
@@ -2203,14 +2524,37 @@ class Component extends DCLogic {
     vals.ovGo = waiting.length ? openCase(waiting[0]) : vals.goCases;
     const copyPct = snap.totals.copyShare * 100;
     const maxLrn = openCases.reduce((m, x) => Math.max(m, x.stage < 2 ? x.lrn : 0), 0);
+    const uxLine = (arr) => { const lo = Math.min.apply(null, arr), hi = Math.max.apply(null, arr), d = hi - lo || 1; return arr.map((v, i) => (i / (arr.length - 1) * 100).toFixed(1) + ',' + (25 - (v - lo) / d * 22).toFixed(1)).join(' '); };
+    const uxKpi = (o) => Object.assign({ hasSp: false, sp: '', spCls: 'spk', hasPb: false, pb: '0%', hasSeg: false, seg: [] }, o);
     vals.ovKpis = [
-      { l: 'Chamadas hoje', v: snap.totals.callsToday.toLocaleString('pt-BR'), s: snap.totals.accounts + ' contas ativas' },
-      { l: 'Casos abertos', v: String(openCases.length), s: undef.length + ' sem defesa' },
-      { l: 'Cópia no seu tráfego', v: copyPct.toFixed(1).replace('.', ',') + '%', s: 'das chamadas no último minuto' },
-      { l: 'Maior clone em andamento', v: Math.round(maxLrn) + '%', s: 'do modelo já aprendido' }
+      uxKpi({ l: 'Chamadas hoje', v: snap.totals.callsToday.toLocaleString('pt-BR'), s: snap.totals.accounts + ' contas ativas', hasSp: true, sp: uxLine(snap.series.map((p) => p.ok + p.copy)) }),
+      uxKpi({ l: 'Casos abertos', v: String(openCases.length), s: undef.length + ' sem defesa', hasSeg: openCases.length > 0, seg: openCases.map((x) => ({ c: x.stage === 0 ? '#F26B1D' : x.stage === 1 ? '#E0A526' : '#0C362C' })) }),
+      uxKpi({ l: 'Cópia no seu tráfego', v: copyPct.toFixed(1).replace('.', ',') + '%', s: 'das chamadas no último minuto', hasSp: true, spCls: 'spk or', sp: uxLine(snap.series.map((p) => p.copy / (p.ok + p.copy))) }),
+      uxKpi({ l: 'Maior clone em andamento', v: Math.round(maxLrn) + '%', s: 'do modelo já aprendido', hasPb: true, pb: Math.round(maxLrn) + '%' })
     ];
     const peak = snap.series.reduce((m, p) => Math.max(m, p.ok + p.copy), 1);
-    vals.ovBars = snap.series.map((p) => ({ h: ((p.ok + p.copy) / peak * 100).toFixed(1) + '%', c: (p.copy / (p.ok + p.copy) * 100).toFixed(1) + '%' }));
+    const uxHm = (min) => p2(Math.floor(min / 60) % 24) + ':' + p2(((min % 60) + 60) % 60);
+    vals.ovBars = snap.series.map((p, i) => ({
+      h: ((p.ok + p.copy) / peak * 100).toFixed(1) + '%', c: (p.copy / (p.ok + p.copy) * 100).toFixed(1) + '%',
+      cls: i < 4 ? 'tl' : i > 25 ? 'tr2' : '', t: uxHm(p.m), n: Math.round(p.ok + p.copy).toLocaleString('pt-BR') + ' chamadas, ' + Math.round(p.copy) + ' copiando'
+    }));
+    vals.ovAx0 = uxHm(snap.series[0].m);
+    vals.ovAx1 = uxHm(snap.series[15].m);
+    // live decisions: one call a second, picked by each account's 72-hour volume, answered by the policy in force
+    const uxTot = snap.accounts.reduce((m, x) => m + x.calls72, 0) || 1;
+    const uxAct = (row, score) => (row.s.blk ? 'block' : row.s.lic ? 'allow' : row.def ? 'scramble' : score >= thr ? (auto ? 'scramble' : 'review') : score >= pr ? 'review' : score >= pw ? 'watch' : 'allow');
+    vals.ovLive = [0, 1, 2, 3, 4, 5].map((i) => {
+      const sec = t - i;
+      let pick = (Math.imul(sec, 2654435761) >>> 0) % uxTot;
+      let acc = snap.accounts[0];
+      for (let j = 0; j < snap.accounts.length; j++) { acc = snap.accounts[j]; if (pick < acc.calls72) break; pick -= acc.calls72; }
+      const row = info.filter((r) => r.a.id === acc.id)[0];
+      const act = uxAct(row, acc.risk);
+      return { t: p2(Math.floor(sec / 3600) % 24) + ':' + p2(Math.floor(sec / 60) % 60) + ':' + p2(sec % 60), id: acc.id + ', ' + row.a.name, score: String(acc.risk), col: riskColor(acc.risk), act: act, pb: ACT[act][0], pf: ACT[act][1], cls: i === 0 ? 'lvr n' + (sec % 2) : 'lvr', go: open(acc.id) };
+    });
+    vals.ovPol = [
+      { l: 'Observar a partir de', v: String(pw) }, { l: 'Revisar a partir de', v: String(pr) }, { l: 'Embaralhar a partir de', v: String(thr) }, { l: 'Embaralhar automaticamente', v: auto ? 'Ligado' : 'Desligado' }
+    ];
     const last = snap.series[snap.series.length - 1];
     vals.ovTraffic = Math.round(last.ok + last.copy).toLocaleString('pt-BR') + ' chamadas no último minuto, ' + Math.round(last.copy) + ' delas de contas em casos abertos e sem defesa.';
     vals.ovCases = openCases.slice(0, 3).map((x) => {
@@ -2239,7 +2583,19 @@ class Component extends DCLogic {
       K.s.blk ? 'A conta está bloqueada. Um copiador bloqueado costuma voltar com outra conta.' : 'Encerrado. O caso fica na fila para auditoria.'
     ][K.stage];
     vals.kHasAlt = K.stage < 4;
-    vals.kAlt = () => this.upd(K.c.lead, { blk: true, def: false }, 'Conta bloqueada. Caso encerrado.');
+    vals.kAlt = () => this.setState({ dlg: { k: 'block', id: K.c.lead, cid: K.meta.id } });
+    vals.kAsgGo = () => this.upd(K.c.lead, { asg: !K.s.asg }, K.s.asg ? 'Caso sem responsável.' : 'Caso atribuído a você.');
+    vals.kAsgT = K.s.asg ? 'Atribuído a você' : 'Sem responsável. Atribuir a mim';
+    vals.kAsgIni = K.s.asg ? 'MC' : '?';
+    vals.kAsgAv = K.s.asg ? 'av' : 'av no';
+    this._note = () => {
+      const el = document.getElementById('knote');
+      const v = el ? String(el.value || '').trim().slice(0, 160) : '';
+      if (!v) { if (el) el.focus(); return; }
+      el.value = '';
+      this.upd(K.c.lead, {}, 'Nota: ' + v);
+    };
+    vals.kNoteGo = () => this._note();
     vals.kNext = () => {
       if (scanning || K.stage === 5) return;
       const id = K.c.lead;
@@ -2255,7 +2611,7 @@ class Component extends DCLogic {
           this.upd(id, { laudo: 2 }, 'Laudo nº 0' + (412 + seq.length) + ' emitido: marca de ' + K.a.mark + '.');
         }, 1800);
       } else if (K.stage === 3) this.upd(id, { lic: true, def: false }, 'Licença aceita: ' + usd(K.a.val) + ' por ano.');
-      else if (K.stage === 4) this.upd(id, { closed: true }, 'Caso encerrado.');
+      else if (K.stage === 4) this.setState({ dlg: { k: 'close', id: id, cid: K.meta.id } });
     };
     vals.kOwnSel = knet ? 'false' : 'true';
     vals.kNetSel = knet ? 'true' : 'false';
@@ -2539,7 +2895,7 @@ class Component extends DCLogic {
     vals.resetAll = () => {
       try { localStorage.removeItem('seal.demo.v1'); } catch (e) {}
       this._snap = '';
-      this.setState({ tour: 0, net: true, sa: 5, sq: 1, sp: 5, vq: '', vres: '', view: 'home', sel: '', ac: {}, extra: [], lseq: [], thr: 800, auto: false, co: undefined, model: undefined, diag: null, logText: '', imported: false, tick: 0, sent: false, labText: undefined, labTab: 'a', wmId: undefined, wmText: undefined, wmCheck: '', toast: '' });
+      this.setState({ tour: 0, net: true, sa: 5, sq: 1, sp: 5, vq: '', vres: '', view: 'home', sel: '', ac: {}, extra: [], lseq: [], thr: 800, auto: false, co: undefined, model: undefined, diag: null, logText: '', imported: false, tick: 0, sent: false, dlg: null, pal: false, bell: false, me: false, help: false, evSeen: 0, cs: '', cd: -1, cq: '', cqi: undefined, csel: '', cf: 'open', toastUndo: false, pw: undefined, pr: undefined, labText: undefined, labTab: 'a', wmId: undefined, wmText: undefined, wmCheck: '', toast: '' });
     };
     const co = typeof st.co === 'string' ? st.co : 'Banco Aurora';
     const model = typeof st.model === 'string' ? st.model : 'Aurora Crédito 4';
@@ -2548,6 +2904,105 @@ class Component extends DCLogic {
     vals.coIni = (co.trim().split(/\s+/).map((w) => w.charAt(0)).join('').slice(0, 2) || 'S').toUpperCase();
     vals.onCoName = (e) => this.setState({ co: e.target.value });
     vals.onModel = (e) => this.setState({ model: e.target.value });
+    // shell: breadcrumb, page subtitle, search palette, activity, menu, dialogs
+    const uxSec = { home: ['Visão geral', vals.go0], cases: ['Casos', vals.goCases], contas: ['Contas', vals.go1], laudos: ['Laudos', vals.go2], lic: ['Licenças', vals.go3], pol: ['Política', vals.go4], dev: ['Integrar', vals.go12], diag: ['Testar', vals.go6], lab: ['Testar', vals.go6], sim: ['Testar', vals.go6], buy: ['Contratar a SEAL', vals.go5], verify: ['Verificação de laudo', vals.go9] }[view] || ['Visão geral', vals.go0];
+    const uxLeaf = view === 'cases' && st.csel ? (CASEMETA[st.csel] || {}).id : view === 'contas' && sel ? sel : view === 'diag' ? 'O seu tráfego' : view === 'lab' ? 'Embaralhar e marcar' : view === 'sim' ? 'Fazer o papel do copiador' : '';
+    vals.crumbs = [{ t: co, go: vals.go0, cur: 'false' }, { t: uxSec[0], go: uxSec[1], cur: uxLeaf ? 'false' : 'page' }].concat(uxLeaf ? [{ t: uxLeaf, go: () => {}, cur: 'page' }] : []);
+    vals.titleSub = {
+      home: 'O que está acontecendo no seu tráfego agora.', cases: st.csel ? '' : 'Um caso é uma campanha: todas as contas com a mesma impressão digital.',
+      contas: sel ? '' : 'Todas as contas que chamam o ' + model + ', por risco de cópia.', laudos: 'Laudos de procedência emitidos a partir dos seus casos.', lic: 'Licenças de destilação e quanto elas pagam.',
+      pol: 'O que a SEAL faz sozinha, e quando ela pergunta a você.', dev: 'Como a SEAL se conecta à sua API.', diag: 'Teste a SEAL com os seus próprios dados. Nada sai do seu navegador.', lab: 'Teste a SEAL com os seus próprios dados. Nada sai do seu navegador.', sim: 'Teste a SEAL com os seus próprios dados. Nada sai do seu navegador.'
+    }[view] || '';
+    vals.phCls = view === 'cases' && st.csel ? 'ph sr' : 'ph';
+    let uxMac = false;
+    try { uxMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent || ''); } catch (e) { uxMac = false; }
+    vals.palKey = uxMac ? '\u2318K' : 'Ctrl K';
+    vals.palOpen = () => this.palSet(true);
+    vals.palClose = () => this.palSet(false);
+    vals.palShow = !!st.pal;
+    this._go = { o: vals.go0, c: vals.goCases, a: vals.go1, r: vals.go2, l: vals.go3, p: vals.go4, i: vals.go12, t: vals.go6 };
+    const uxEv = dEvs.map((e) => {
+      const kc = cases.filter((x) => x.c.lead === e.who)[0];
+      return { x: e.x, s: (kc ? kc.meta.id + ', ' : '') + e.who + ', hoje ' + e.t, col: /blocked|Report No/.test(e.x) ? '#F26B1D' : '#0C362C', go: () => { this.setState({ bell: false }); (kc ? openCase(kc) : open(e.who))(); } };
+    }).concat(cases.slice().sort((x, y) => x.c.firstSeen - y.c.firstSeen).map((x) => ({
+      x: 'Caso ' + x.meta.id + ' aberto com nota ' + x.c.score + '.', s: x.meta.title + ', ' + dayOf(x.c.firstSeen / 1440), col: '#E0A526', go: () => { this.setState({ bell: false }); openCase(x)(); }
+    })));
+    const uxUnread = Math.max(0, uxEv.length - (st.evSeen || 0));
+    vals.bellRows = uxEv.slice(0, 8);
+    vals.bellHas = uxUnread > 0;
+    vals.bellN = uxUnread > 9 ? '9+' : String(uxUnread);
+    vals.bellAria = uxUnread ? 'Atividade, ' + uxUnread + ' novas' : 'Atividade';
+    vals.bellSub = uxEv.length + (uxEv.length === 1 ? ' evento' : ' eventos');
+    vals.bellOn = st.bell ? 'true' : 'false';
+    vals.bellShow = !!st.bell;
+    vals.bellGo = () => this.setState({ bell: !st.bell, me: false, evSeen: uxEv.length });
+    vals.meOn = st.me ? 'true' : 'false';
+    vals.meShow = !!st.me;
+    vals.meGo = () => this.setState({ me: !st.me, bell: false });
+    vals.popClose = () => this.setState({ bell: false, me: false });
+    vals.helpShow = !!st.help;
+    vals.helpGo = () => this.setState({ help: !st.help, me: false, bell: false });
+    const uxKb = (t, keys) => ({ t: t, k: keys.map((c) => ({ c: c })) });
+    vals.helpRows = [
+      uxKb('Buscar ou ir para', [vals.palKey]), uxKb('Buscar, alternativa', ['/']), uxKb('Visão geral', ['g', 'o']), uxKb('Casos', ['g', 'c']), uxKb('Contas', ['g', 'a']), uxKb('Laudos', ['g', 'r']),
+      uxKb('Licenças', ['g', 'l']), uxKb('Política', ['g', 'p']), uxKb('Integrar', ['g', 'i']), uxKb('Testar', ['g', 't']), uxKb('Próximo caso da fila', ['j']), uxKb('Caso anterior', ['k']),
+      uxKb('Abrir o caso selecionado', ['Enter']), uxKb('Voltar, ou fechar um painel', ['Esc']), uxKb('Esta lista', ['?'])
+    ];
+    vals.resetAsk = () => this.setState({ me: false, dlg: { k: 'reset' } });
+    const uxDlg = st.dlg || null;
+    vals.dlgShow = !!uxDlg;
+    vals.dlgNo = () => this.setState({ dlg: null });
+    vals.dlgT = !uxDlg ? '' : uxDlg.k === 'block' ? 'Bloquear ' + uxDlg.id + '?' : uxDlg.k === 'close' ? 'Encerrar o caso ' + uxDlg.cid + '?' : 'Reiniciar a demo?';
+    vals.dlgB = !uxDlg ? '' : uxDlg.k === 'block' ? 'A conta para de receber respostas na hora e o caso ' + uxDlg.cid + ' é encerrado. Um copiador bloqueado costuma voltar com outra conta, e uma conta bloqueada não pode ser licenciada.'
+      : uxDlg.k === 'close' ? 'O caso sai da fila de abertos e fica em Encerrados para auditoria. A licença continua valendo.'
+      : 'Todos os casos, laudos, licenças e mudanças de política que você fez aqui voltam ao início. Não dá para desfazer.';
+    vals.dlgOk = !uxDlg ? '' : uxDlg.k === 'block' ? 'Bloquear a conta' : uxDlg.k === 'close' ? 'Encerrar o caso' : 'Reiniciar a demo';
+    vals.dlgCls = uxDlg && uxDlg.k === 'close' ? 'btn pri' : 'btn dngf';
+    vals.dlgYes = () => {
+      if (!uxDlg) return;
+      this.setState({ dlg: null });
+      if (uxDlg.k === 'block') this.upd(uxDlg.id, { blk: true, def: false }, 'Conta bloqueada. Caso encerrado.');
+      else if (uxDlg.k === 'close') this.upd(uxDlg.id, { closed: true }, 'Caso encerrado.');
+      else vals.resetAll();
+    };
+    vals.toastUndo = !!st.toastUndo && !!this._undo;
+    vals.undoGo = () => { const u = this._undo; this._undo = null; if (u) this.setState({ ac: u.ac }); this.toast('Desfeito.'); };
+    // search palette
+    const uxPal = [];
+    if (st.pal) {
+      const add = (g, t, sub, go, k) => uxPal.push({ g: g, t: t, s: sub || '', go: go, k: k || '' });
+      add('Ir para', 'Visão geral', 'O que está acontecendo agora', vals.go0, 'g o');
+      add('Ir para', 'Casos', 'Abertos: ' + openCases.length, vals.goCases, 'g c');
+      add('Ir para', 'Contas', info.length + ' contas', vals.go1, 'g a');
+      add('Ir para', 'Laudos', 'Laudos de procedência', vals.go2, 'g r');
+      add('Ir para', 'Licenças', 'Licenças de destilação', vals.go3, 'g l');
+      add('Ir para', 'Política', 'Limiares e embaralhamento automático', vals.go4, 'g p');
+      add('Ir para', 'Integrar', 'Chamada de API, resposta e eventos de webhook', vals.go12, 'g i');
+      add('Ir para', 'Testar: o seu tráfego', 'Cole um log e veja a nota de cada conta', vals.go6, 'g t');
+      add('Ir para', 'Testar: embaralhar e marcar', 'O que a defesa faz com uma resposta', vals.go7);
+      add('Ir para', 'Testar: fazer o papel do copiador', 'Monte um ataque e veja quem percebe', vals.go8);
+      add('Ir para', 'Roteiro guiado', 'A SEAL em quatro movimentos', vals.goStory);
+      add('Ir para', 'Contratar a SEAL', 'Pedir diagnóstico', vals.go5);
+      cases.forEach((x) => add('Casos', x.meta.id + ' ' + x.meta.title, 'Nota ' + x.c.score + ', ' + STAGES[x.stage].toLowerCase() + ', conta principal ' + x.c.lead, openCase(x)));
+      info.forEach((r) => add('Contas', r.a.id + ' ' + r.a.name, 'Risco de cópia ' + r.a.risk + ', ' + r.st.toLowerCase(), open(r.a.id)));
+      add('Ações', auto ? 'Desligar o embaralhamento automático' : 'Ligar o embaralhamento automático', 'Política', () => this.setState({ auto: !auto }));
+      add('Ações', 'Atalhos de teclado', '', vals.helpGo, '?');
+      add('Ações', 'Reiniciar a demo', 'Recomeçar do zero', vals.resetAsk);
+    }
+    const uxPq = String(st.pq || '').trim().toLowerCase();
+    const uxHits = uxPal.filter((r) => !uxPq || uxPq.split(/\s+/).every((w) => (r.g + ' ' + r.t + ' ' + r.s).toLowerCase().indexOf(w) >= 0));
+    const uxFlat = uxPq ? uxHits : uxHits.filter((r) => r.g !== 'Contas');
+    this._pal = uxFlat;
+    const uxPi = Math.min(st.pi || 0, Math.max(0, uxFlat.length - 1));
+    const uxGroups = [];
+    uxFlat.forEach((r, i) => {
+      let g = uxGroups.filter((x) => x.t === r.g)[0];
+      if (!g) { g = { t: r.g, items: [] }; uxGroups.push(g); }
+      g.items.push({ t: r.t, s: r.s, k: r.k, hasK: !!r.k, sel: i === uxPi ? 'true' : 'false', run: () => { this.palSet(false); r.go(); } });
+    });
+    vals.palGroups = uxGroups;
+    vals.palNone = !!st.pal && uxFlat.length === 0;
+    vals.palNoneT = 'Nada corresponde a "' + String(st.pq || '').trim().slice(0, 40) + '". Tente o número de um caso, uma conta ou uma tela.';
     vals.hasToast = !!st.toast && !(st.tour > 0);
     vals.toast = st.toast || '';
 
